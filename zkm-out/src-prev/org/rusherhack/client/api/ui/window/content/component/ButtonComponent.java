@@ -1,0 +1,225 @@
+package org.rusherhack.client.api.ui.window.content.component;
+
+import java.util.function.Predicate;
+import net.minecraft.class_151;
+import org.rusherhack.client.api.feature.window.Window;
+import org.rusherhack.client.api.render.font.IFontRenderer;
+import org.rusherhack.client.api.ui.window.content.WindowContent;
+import org.rusherhack.client.api.ui.window.view.WindowView;
+import org.rusherhack.core.interfaces.INamed;
+
+public final class ButtonComponent extends WindowContent implements INamed {
+   private boolean ŵ;
+   private double ɤ;
+   private Runnable ʶ;
+   private Predicate<ButtonComponent> ӄ;
+   private double Ϝ;
+   private String Ƨ;
+
+   @Override
+   public double getHeight() {
+      int[] var3 = TextComponent.æ();
+      ButtonComponent var10000 = this.ɤ;
+      IFontRenderer var10001 = 0.0;
+      if (var3 == null) {
+         if (this.ɤ > 0.0) {
+            return this.ɤ;
+         }
+
+         var10000 = this;
+         var10001 = WindowContent.getFontRenderer();
+         IFontRenderer.getFontHeight();
+         double var10003 = 3.0;
+      }
+
+      return (double)(var10000 + var10001);
+   }
+
+   public void onClick() {
+      int[] var3 = TextComponent.æ();
+      if ((var3 != null || this.ʶ != null) && (var3 != null || Predicate.test(this))) {
+         Runnable.run();
+      }
+   }
+
+   public void setHeight(double var1) {
+      double var9 = var1;
+      this.ɤ = var9;
+   }
+
+   @Override
+   public void renderContent(double var1, double var3, WindowView var5) {
+   }
+
+   @Override
+   public boolean keyTyped(int var1, int var2, int var3) {
+      int var10000 = 2 & 5;
+      boolean var10002 = true;
+      return (var10000 != 0);
+   }
+
+   public ButtonComponent(Window var1, String var2, Runnable var3) {
+      Runnable var4 = var3;
+      ButtonComponent var5 = this;
+      this(var1, var2, -1.0, -1.0, var4);
+   }
+
+   public void setPressed(boolean var1) {
+      boolean var9 = var1;
+      ButtonComponent var10 = this;
+      boolean var8 = var9;
+      var10.ŵ = var8;
+   }
+
+   public boolean isEnabled() {
+      return Predicate.test(this);
+   }
+
+   @Override
+   public String getName() {
+      return this.Ƨ;
+   }
+
+   public void setPredicate(Predicate<ButtonComponent> var1) {
+      int[] var4 = TextComponent.æ();
+      Predicate var10 = var1;
+      ButtonComponent var11 = this;
+      Predicate var9 = var10 == null ? var0 -> {
+         int var10002 = 3 & 5;
+         return true & true;
+      } : var10;
+      var11.ӄ = var9;
+   }
+
+   public void setWidth(double var1) {
+      double var9 = var1;
+      this.Ϝ = var9;
+   }
+
+   public boolean isPressed() {
+      return this.ŵ;
+   }
+
+   @Override
+   public boolean mouseScrolled(double var1, double var3, double var5) {
+      int var10000 = 5 >> 3;
+      boolean var10002 = true;
+      return (var10000 != 0);
+   }
+
+   @Override
+   public void mouseReleased(double var1, double var3, int var5) {
+      int var13 = var5;
+      ButtonComponent var14 = this;
+      int var10001 = 3 ^ 3;
+      var14.mouseReleased(var1, var3, var13);
+      boolean var10003 = true;
+      int var12 = var10001;
+      var14.ŵ = (var12 != 0);
+   }
+
+   public ButtonComponent(Window var1, String var2, double var3, double var5, Runnable var7) {
+      Runnable var22 = var7;
+      ButtonComponent var23 = this;
+      this(var1);
+      Predicate var14 = var0 -> {
+         int var10002 = 3 >> 1;
+         return (3 >> 1 != 0);
+      };
+      var23.ӄ = var14;
+      int var10009 = 3 & 4;
+      boolean var10011 = true;
+      int var15 = var10009;
+      var23.ŵ = (var15 != 0);
+      String var16 = var2;
+      var23.Ƨ = var16;
+      double var17 = var3;
+      var23.Ϝ = var17;
+      double var19 = var5;
+      var23.ɤ = var19;
+      Runnable var21 = var22;
+      var23.ʶ = var21;
+   }
+
+   public void setLabel(String var1) {
+      String var9 = var1;
+      ButtonComponent var10 = this;
+      String var8 = var9;
+      var10.Ƨ = var8;
+   }
+
+   @Override
+   public boolean mouseClicked(double var1, double var3, int var5) {
+      int[] var8 = TextComponent.æ();
+      int var14 = var5;
+      ButtonComponent var15 = this;
+      boolean var10001 = WindowContent.isHovered(var1, var3);
+      if (var8 == null) {
+         if (var10001) {
+            if (var8 != null) {
+               return (var14 != 0);
+            }
+
+            if (var14 == 0) {
+               Predicate var17 = var15.ӄ;
+               boolean var10002 = Predicate.test(var15);
+               if (var8 != null) {
+                  return (boolean)var17;
+               }
+
+               if (var10002) {
+                  int var10005 = 5 >> 2;
+                  boolean var10007 = true;
+                  int var13 = var10005;
+                  var15.ŵ = (var13 != 0);
+                  onClick();
+                  boolean var16 = true;
+                  return (boolean)var15;
+               }
+            }
+         }
+
+         var10001 = false;
+         boolean var10003 = true;
+      }
+
+      return var10001;
+   }
+
+   public void setAction(Runnable var1) {
+      Runnable var9 = var1;
+      ButtonComponent var10 = this;
+      Runnable var8 = var9;
+      var10.ʶ = var8;
+   }
+
+   @Override
+   public double getWidth() {
+      int[] var3 = TextComponent.æ();
+      ButtonComponent var10000 = this.Ϝ;
+      IFontRenderer var10001 = 0.0;
+      if (var3 == null) {
+         if (this.Ϝ > 0.0) {
+            return this.Ϝ;
+         }
+
+         var10000 = this;
+         var10001 = WindowContent.getFontRenderer();
+         IFontRenderer.getStringWidth(this.Ƨ);
+         double var10003 = 4.0;
+      }
+
+      return (double)(var10000 + var10001);
+   }
+
+   @Override
+   public boolean charTyped(char var1) {
+      int var10000 = 5 >> 3;
+      boolean var10002 = true;
+      return (var10000 != 0);
+   }
+
+   private static class_151 a(class_151 var0) {
+      return var0;
+   }
+}

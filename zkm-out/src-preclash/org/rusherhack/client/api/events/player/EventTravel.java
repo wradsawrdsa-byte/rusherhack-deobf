@@ -1,0 +1,57 @@
+package org.rusherhack.client.api.events.player;
+
+import net.minecraft.world.phys.Vec2;
+import org.rusherhack.core.event.stage.Stage;
+import org.rusherhack.core.event.type.Event;
+
+public final class EventTravel extends Event {
+   private float ColorSetting$8;
+   private float field_0174;
+   private final EventTravel$Action g;
+
+   public Vec2 getRotationVector() {
+      return new Vec2(this.ColorSetting$8, this.field_0174);
+   }
+
+   public float getYaw() {
+      return this.field_0174;
+   }
+
+   public EventTravel(Vec2 var1, EventTravel$Action var2) {
+      EventTravel$Action var11 = var2;
+      EventTravel var12 = this;
+      super();
+      float var9 = var1.y;
+      var12.field_0174 = var9;
+      float var10 = var1.x;
+      var12.ColorSetting$8 = var10;
+      var12.g = var11;
+   }
+
+   public EventTravel$Action getAction() {
+      return this.g;
+   }
+
+   public void setYaw(float var1) {
+      float var9 = var1;
+      EventTravel var10 = this;
+      float var8 = var9;
+      var10.field_0174 = var8;
+   }
+
+   @Override
+   public Stage getPreferredStage() {
+      return Stage.PRE;
+   }
+
+   public void setPitch(float var1) {
+      float var9 = var1;
+      EventTravel var10 = this;
+      float var8 = var9;
+      var10.ColorSetting$8 = var8;
+   }
+
+   public float getPitch() {
+      return this.ColorSetting$8;
+   }
+}

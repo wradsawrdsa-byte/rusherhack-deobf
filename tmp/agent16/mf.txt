@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Premain-Class: SiteHook
+Agent-Class: SiteHook
+Can-Redefine-Classes: false
+Can-Retransform-Classes: false

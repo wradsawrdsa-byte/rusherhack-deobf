@@ -1,0 +1,33 @@
+package org.rusherhack.client.impl.events.game;
+
+import net.minecraft.class_1309;
+import org.rusherhack.core.event.stage.Stage;
+import org.rusherhack.core.event.type.Event;
+
+public class EventImpl5 extends Event {
+   public float C_039B;
+   public final class_1309 R;
+
+   public float Rusherhack$134() {
+      return this.C_039B;
+   }
+
+   public EventImpl5(class_1309 var1, float var2) {
+      float var11 = var2;
+      EventImpl5 var12 = this;
+      EventImpl10.C_01B3();
+      super();
+      var12.R = var1;
+      float var10 = var11;
+      var12.C_039B = var10;
+   }
+
+   public class_1309 Rusherhack$9() {
+      return this.R;
+   }
+
+   @Override
+   public Stage getPreferredStage() {
+      return Stage.PRE;
+   }
+}

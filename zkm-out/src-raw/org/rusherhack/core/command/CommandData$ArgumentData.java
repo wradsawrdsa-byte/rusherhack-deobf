@@ -1,0 +1,45 @@
+package org.rusherhack.core.command;
+
+import java.lang.runtime.ObjectMethods;
+
+public record CommandData$ArgumentData() {
+   private final Class<?> Խ;
+   private final String Ϧ;
+   private final int Ǯ;
+   private final boolean Α;
+
+   @Override
+   public final boolean equals(Object var1) {
+      Object var2 = var1;
+      var1 = this;
+      return ObjectMethods.bootstrap<"equals",CommandData$ArgumentData,"Ǯ;Ϧ;Խ;Α",CommandData$ArgumentData::Ǯ,CommandData$ArgumentData::Ϧ,CommandData$ArgumentData::Խ,CommandData$ArgumentData::Α>(
+         var1, var2
+      );
+   }
+
+   public Class<?> type() {
+      return this.Խ;
+   }
+
+   public int index() {
+      return this.Ǯ;
+   }
+
+   public CommandData$ArgumentData(int var1, String var2, Class<?> var3, boolean var4) {
+      boolean var5 = var4;
+      CommandData$ArgumentData var6 = this;
+      var6./* $VF: Unable to resugar constructor */<init>();
+      var6.Ǯ = var1;
+      var6.Ϧ = var2;
+      var6.Խ = var3;
+      var6.Α = var5;
+   }
+
+   public boolean optional() {
+      return this.Α;
+   }
+
+   public String name() {
+      return this.Ϧ;
+   }
+}

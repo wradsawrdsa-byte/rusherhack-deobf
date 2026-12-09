@@ -1,0 +1,206 @@
+package org.rusherhack.client.api.utils.objects;
+
+import java.lang.runtime.ObjectMethods;
+import net.minecraft.class_10185;
+import net.minecraft.class_151;
+import net.minecraft.class_241;
+import net.minecraft.class_746;
+
+public record PlayerInput() {
+   private final boolean ɾ;
+   private final boolean Ǒ;
+   private final boolean ё;
+   private final boolean ά;
+   private final boolean ϲ;
+   private final boolean Ǽ;
+   private static String ʫ;
+
+   public boolean right() {
+      return this.ɾ;
+   }
+
+   public float y() {
+      PlayerInput var4 = this;
+      String var10000 = Օ();
+      float var5 = 0.0F;
+      String var3 = var10000;
+      PlayerInput var10001 = forward();
+      if (var3 == null) {
+         if (var10001 != false) {
+            var5++;
+         }
+
+         var10001 = var4;
+         backwards();
+      }
+
+      if (var10001 != false) {
+         var5--;
+      }
+
+      return var5;
+   }
+
+   public boolean backwards() {
+      return this.Ǽ;
+   }
+
+   @Override
+   public final boolean equals(Object var1) {
+      Object var2 = var1;
+      var1 = this;
+      return ObjectMethods.bootstrap<"equals",PlayerInput,"ά;Ǽ;ё;ɾ;Ǒ;ϲ",PlayerInput::ά,PlayerInput::Ǽ,PlayerInput::ё,PlayerInput::ɾ,PlayerInput::Ǒ,PlayerInput::ϲ>(
+         var1, var2
+      );
+   }
+
+   public boolean forward() {
+      return this.ά;
+   }
+
+   public static String $(String var0) {
+      String var5 = var0;
+      int var10000 = (2 ^ 5) << 3 ^ 5;
+      int var10001 = 5 << 4 ^ 2 << 2 ^ 3;
+      int var10002 = (2 ^ 5) << 4 ^ 5;
+      String var9;
+      String var10003 = var9 = var5;
+      int var10004 = String.length();
+      int var10005 = (int)(new char[var10004]);
+      boolean var10007 = true;
+      Object var7;
+      Object var13 = var7 = var10004 - (3 >> 1);
+      char[] var3 = (char[])var10005;
+      String var6 = var10003;
+      Object var10 = var13;
+      int var4 = var10001;
+
+      while (var10 >= 0) {
+         var10 = var3;
+         var10002 = (int)var7;
+         var10004 = String.charAt((int)var7);
+         var7--;
+         ((Object[])var10002)[var9] = (char)(var10004 ^ var4);
+         if (var7 < 0) {
+            break;
+         }
+
+         var10004 = (int)(var7--);
+         ((Object[])var10004)[var9] = (char)(String.charAt(var10004) ^ var6);
+      }
+
+      return new String(var3);
+   }
+
+   public class_241 horizontalVector() {
+      new class_241;
+      x()./* $VF: Unable to resugar constructor */<init>((float)this, y());
+      return this;
+   }
+
+   public float x() {
+      PlayerInput var4 = this;
+      String var10000 = Օ();
+      float var5 = 0.0F;
+      String var3 = var10000;
+      PlayerInput var10001 = left();
+      if (var3 == null) {
+         if (var10001 != false) {
+            var5++;
+         }
+
+         var10001 = var4;
+         right();
+      }
+
+      if (var10001 != false) {
+         var5--;
+      }
+
+      return var5;
+   }
+
+   public PlayerInput(boolean var1, boolean var2, boolean var3, boolean var4, boolean var5, boolean var6) {
+      boolean var7 = var6;
+      PlayerInput var8 = this;
+      var8./* $VF: Unable to resugar constructor */<init>();
+      var8.ά = var1;
+      var8.Ǽ = var2;
+      var8.ё = var3;
+      var8.ɾ = var4;
+      var8.Ǒ = var5;
+      var8.ϲ = var7;
+   }
+
+   public PlayerInput(class_10185 var1) {
+      class_10185 var2 = var1;
+      PlayerInput var3 = this;
+      var3./* $VF: Unable to resugar constructor */<init>(
+         var2.comp_3159(), var2.comp_3160(), var2.comp_3161(), var2.comp_3162(), var2.comp_3163(), var2.comp_3164()
+      );
+   }
+
+   public boolean left() {
+      return this.ё;
+   }
+
+   public boolean sneaking() {
+      return this.ϲ;
+   }
+
+   public boolean jumping() {
+      return this.Ǒ;
+   }
+
+   public PlayerInput(class_746 var1) {
+      class_746 var2 = var1;
+      PlayerInput var3 = this;
+      var3./* $VF: Unable to resugar constructor */<init>(var2.field_3913.field_54155);
+   }
+
+   public boolean hasHorizontalInput() {
+      String var3 = Օ();
+      float var4;
+      int var10001 = (var4 = x() - 0.0F) == 0.0F ? 0 : (var4 < 0.0F ? -1 : 1);
+      if (var3 == null) {
+         label27:
+         if (!var10001) {
+            float var5;
+            int var10002 = (var5 = y() - 0.0F) == 0.0F ? 0 : (var5 < 0.0F ? -1 : 1);
+            if (var3 == null) {
+               if (var10002) {
+                  break label27;
+               }
+
+               var10002 = 0;
+               boolean var10004 = true;
+            }
+
+            return (var10002 != 0);
+         }
+
+         var10001 = 1;
+         boolean var10003 = true;
+      }
+
+      return (var10001 != 0);
+   }
+
+   public static void g(String var0) {
+      ʫ = var0;
+   }
+
+   public static String Օ() {
+      return ʫ;
+   }
+
+   static {
+      if (Օ() != null) {
+         g("TEySUc");
+      }
+   }
+
+   private static class_151 a(class_151 var0) {
+      return var0;
+   }
+}

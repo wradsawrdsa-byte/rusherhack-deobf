@@ -1,0 +1,44 @@
+package org.rusherhack.client.impl.events.game;
+
+import net.minecraft.class_2338;
+import net.minecraft.class_2350;
+import org.jetbrains.annotations.Nullable;
+import org.rusherhack.core.event.type.EventCancellable;
+import org.rusherhack.core.setting.Setting;
+
+public abstract class EventCancellableImpl19 extends EventCancellable {
+   @Nullable
+   private final class_2350 Module_83DB6A;
+   private final class_2338 Ƙ;
+   private static Setting[] ǫ;
+
+   public class_2350 Ȕ() {
+      return this.Module_83DB6A;
+   }
+
+   public class_2338 ͳ() {
+      return this.Ƙ;
+   }
+
+   public EventCancellableImpl19(class_2338 var1, class_2350 var2) {
+      class_2350 var3 = var2;
+      EventCancellableImpl19 var4 = this;
+      super();
+      var4.Ƙ = var1;
+      var4.Module_83DB6A = var3;
+   }
+
+   public static void ɢ(Setting[] var0) {
+      ǫ = var0;
+   }
+
+   public static Setting[] j() {
+      return ǫ;
+   }
+
+   static {
+      if (j() != null) {
+         ɢ(new Setting[1]);
+      }
+   }
+}

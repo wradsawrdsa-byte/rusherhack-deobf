@@ -1,0 +1,96 @@
+package org.rusherhack.client.impl.events.game.render;
+
+import net.minecraft.class_332;
+import net.minecraft.class_303.class_7590;
+import org.rusherhack.core.event.type.EventCancellable;
+
+public final class EventCancellable$2 extends EventCancellable {
+   private int ґ;
+   private final class_332 LogImpl;
+   private int C_04B6;
+   private final class_7590 ShortListHudElementImpl3;
+   private int EventImpl2;
+   private int EventCancellable$2;
+   private int Ձ;
+
+   public int Ж() {
+      return this.EventImpl2;
+   }
+
+   public void Α(int var1) {
+      int var9 = var1;
+      EventCancellable$2 var10 = this;
+      int var8 = var9;
+      var10.ґ = var8;
+   }
+
+   public int C_04E7() {
+      return this.C_04B6;
+   }
+
+   public void Ȥ(int var1) {
+      int var9 = var1;
+      EventCancellable$2 var10 = this;
+      int var8 = var9;
+      var10.EventImpl2 = var8;
+   }
+
+   public class_332 Rusherhack$129() {
+      return this.LogImpl;
+   }
+
+   public int C_03D8() {
+      return this.ґ;
+   }
+
+   public EventCancellable$2(class_7590 var1, class_332 var2, int var3, int var4, int var5, int var6, int var7) {
+      int var19 = var7;
+      EventCancellable$2 var20 = this;
+      super();
+      var20.ShortListHudElementImpl3 = var1;
+      var20.LogImpl = var2;
+      int var14 = var3;
+      var20.EventCancellable$2 = var14;
+      int var15 = var4;
+      var20.Ձ = var15;
+      int var16 = var5;
+      var20.ґ = var16;
+      int var17 = var6;
+      var20.EventImpl2 = var17;
+      int var18 = var19;
+      var20.C_04B6 = var18;
+   }
+
+   public void GlobalsImpl9(int var1) {
+      int var9 = var1;
+      EventCancellable$2 var10 = this;
+      int var8 = var9;
+      var10.C_04B6 = var8;
+   }
+
+   public void A(int var1) {
+      int var9 = var1;
+      EventCancellable$2 var10 = this;
+      int var8 = var9;
+      var10.EventCancellable$2 = var8;
+   }
+
+   public void Ɵ(int var1) {
+      int var9 = var1;
+      EventCancellable$2 var10 = this;
+      int var8 = var9;
+      var10.Ձ = var8;
+   }
+
+   public class_7590 Rusherhack() {
+      return this.ShortListHudElementImpl3;
+   }
+
+   public int ƥ() {
+      return this.EventCancellable$2;
+   }
+
+   public int Ћ() {
+      return this.Ձ;
+   }
+}

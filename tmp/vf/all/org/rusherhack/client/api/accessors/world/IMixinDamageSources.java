@@ -1,0 +1,16 @@
+package org.rusherhack.client.api.accessors.world;
+
+import net.minecraft.class_1282;
+import net.minecraft.class_1297;
+import net.minecraft.class_5321;
+import net.minecraft.class_8109;
+import net.minecraft.class_8110;
+import org.jspecify.annotations.Nullable;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.gen.Invoker;
+
+@Mixin({class_8109.class})
+public interface IMixinDamageSources {
+   @Invoker("source")
+   class_1282 invokeSource(class_5321<class_8110> var1, @Nullable class_1297 var2, @Nullable class_1297 var3);
+}

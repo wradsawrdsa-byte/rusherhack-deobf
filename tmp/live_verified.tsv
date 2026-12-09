@@ -1,0 +1,14 @@
+class	n	plaintext
+org.rusherhack.client.api.feature.hud.HudElement	13975	feature.hud_element.
+org.rusherhack.client.api.feature.module.Module	25700	feature.module.
+org.rusherhack.client.api.feature.window.Window	3599	feature.window.
+org.rusherhack.client.impl.ŭ	12449	help for a list of commands)
+org.rusherhack.client.impl.Ƈ	24976	feature_module_toggle_
+org.rusherhack.client.impl.Ƥ	30350	extrachat imagepreview.confirm true
+org.rusherhack.client.impl.ǵ	23403	background reload
+org.rusherhack.client.impl.Ћ	3986	feature_module_toggle_
+org.rusherhack.client.impl.Л	12323	enchantment.level.
+org.rusherhack.client.impl.Ҙ	20597	m ago
+org.rusherhack.core.command.dispatch.StringCommandDispatcher	7966	help for a list of commands)
+org.rusherhack.mixin.MixinHelper	108	rusherhack_render3d_
+org.rusherhack.mixin.MixinHelper	31744	rusherhack_render2d_

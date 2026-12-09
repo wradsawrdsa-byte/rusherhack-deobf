@@ -1,0 +1,21 @@
+[
+  {
+    "feature.module.config": {
+      "name": "Config",
+      "drawn": true,
+      "notifications": true,
+      "settings": [
+        {
+          "name": "autosave",
+          "value": true,
+          "subSettings": [
+            {
+              "name": "interval",
+              "value": 5
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

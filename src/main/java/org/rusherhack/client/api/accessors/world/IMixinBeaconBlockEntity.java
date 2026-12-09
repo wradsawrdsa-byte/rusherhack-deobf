@@ -1,0 +1,19 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  org.spongepowered.asm.mixin.Mixin
+ *  org.spongepowered.asm.mixin.gen.Accessor
+ */
+package org.rusherhack.client.api.accessors.world;
+
+import net.minecraft.class_2580;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.gen.Accessor;
+
+@Mixin(value={class_2580.class})
+public interface IMixinBeaconBlockEntity {
+    @Accessor(value="levels")
+    public int getLevels();
+}
+

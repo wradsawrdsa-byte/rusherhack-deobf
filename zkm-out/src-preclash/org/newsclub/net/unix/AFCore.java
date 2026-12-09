@@ -1,0 +1,217 @@
+package org.newsclub.net.unix;
+
+import java.io.FileDescriptor;
+import java.io.IOException;
+import java.net.SocketAddress;
+import java.net.SocketException;
+import java.nio.Buffer;
+import java.nio.ByteBuffer;
+import java.util.concurrent.atomic.AtomicBoolean;
+
+public class AFCore extends CleanableState {
+   private static final ThreadLocal<ByteBuffer> TL_BUFFER = new ThreadLocal<>();
+   private static final String PROP_TL_BUFFER_MAX_CAPACITY = "org.newsclub.net.unix.thread-local-buffer.max-capacity";
+   private static final int TL_BUFFER_MIN_CAPACITY = 8192;
+   private static final int TL_BUFFER_MAX_CAPACITY = Integer.parseInt(
+      System.getProperty("org.newsclub.net.unix.thread-local-buffer.max-capacity", Integer.toString(1048576))
+   );
+   private final AtomicBoolean closed = new AtomicBoolean(false);
+   public final FileDescriptor fd;
+   public final AncillaryDataSupport ancillaryDataSupport;
+   private final boolean datagramMode;
+   private boolean blocking = true;
+
+   public AFCore(Object observed, FileDescriptor fd, AncillaryDataSupport ancillaryDataSupport, boolean datagramMode) {
+      super(observed);
+      this.datagramMode = datagramMode;
+      this.fd = fd == null ? new FileDescriptor() : fd;
+      this.ancillaryDataSupport = ancillaryDataSupport;
+   }
+
+   public AFCore(Object observed, FileDescriptor fd) {
+      this(observed, fd, null, false);
+   }
+
+   @Override
+   public void doClean() {
+      if (this.fd != null && this.fd.valid()) {
+         try {
+            this.doClose();
+         } catch (IOException var2) {
+         }
+      }
+
+      if (this.ancillaryDataSupport != null) {
+         this.ancillaryDataSupport.close();
+      }
+   }
+
+   public boolean isClosed() {
+      return this.closed.get();
+   }
+
+   public void doClose() throws IOException {
+      if (this.closed.compareAndSet(false, true)) {
+         NativeUnixSocket.close(this.fd);
+      }
+   }
+
+   public FileDescriptor validFdOrException() throws SocketException {
+      FileDescriptor fdesc = this.validFd();
+      if (fdesc == null) {
+         this.closed.set(true);
+         throw new SocketClosedException("Not open");
+      } else {
+         return fdesc;
+      }
+   }
+
+   public synchronized FileDescriptor validFd() {
+      if (this.isClosed()) {
+         return null;
+      }
+
+      FileDescriptor descriptor = this.fd;
+      return descriptor != null && descriptor.valid() ? descriptor : null;
+   }
+
+   public int read(ByteBuffer dst) throws IOException {
+      return this.read(dst, null, 0);
+   }
+
+   public int read(ByteBuffer dst, ByteBuffer socketAddressBuffer, int options) throws IOException {
+      int remaining = dst.remaining();
+      if (remaining == 0) {
+         return 0;
+      }
+
+      FileDescriptor fdesc = this.validFdOrException();
+      int dstPos = dst.position();
+      boolean direct = dst.isDirect();
+      ByteBuffer buf;
+      int pos;
+      if (direct) {
+         buf = dst;
+         pos = dstPos;
+      } else {
+         buf = this.getThreadLocalDirectByteBuffer(remaining);
+         remaining = Math.min(remaining, buf.remaining());
+         pos = buf.position();
+      }
+
+      if (!this.blocking) {
+         options |= 4;
+      }
+
+      int count = NativeUnixSocket.receive(fdesc, buf, pos, remaining, socketAddressBuffer, options, this.ancillaryDataSupport, 0);
+      if (count == -1) {
+         return count;
+      }
+
+      if (direct) {
+         if (count < 0) {
+            throw new IllegalStateException();
+         }
+
+         ((Buffer)dst).position(pos + count);
+      } else {
+         int oldLimit = buf.limit();
+         if (count < oldLimit) {
+            ((Buffer)buf).limit(count);
+         }
+
+         try {
+            while (buf.hasRemaining()) {
+               dst.put(buf);
+            }
+         } finally {
+            if (count < oldLimit) {
+               ((Buffer)buf).limit(oldLimit);
+            }
+         }
+      }
+
+      return count;
+   }
+
+   public int write(ByteBuffer src) throws IOException {
+      return this.write(src, null, 0);
+   }
+
+   public int write(ByteBuffer src, SocketAddress target, int options) throws IOException {
+      int remaining = src.remaining();
+      if (remaining == 0) {
+         return 0;
+      }
+
+      FileDescriptor fdesc = this.validFdOrException();
+      ByteBuffer addressTo;
+      int addressToLen;
+      if (target == null) {
+         addressTo = null;
+         addressToLen = 0;
+      } else {
+         addressTo = AFSocketAddress.SOCKETADDRESS_BUFFER_TL.get();
+         addressToLen = AFSocketAddress.unwrapAddressDirectBufferInternal(addressTo, target);
+      }
+
+      if (!this.blocking) {
+         options |= 4;
+      }
+
+      int pos = src.position();
+      boolean isDirect = src.isDirect();
+      ByteBuffer buf;
+      int bufPos;
+      if (isDirect) {
+         buf = src;
+         bufPos = pos;
+      } else {
+         buf = this.getThreadLocalDirectByteBuffer(remaining);
+         remaining = Math.min(remaining, buf.remaining());
+         bufPos = buf.position();
+
+         while (src.hasRemaining() && buf.hasRemaining()) {
+            buf.put(src);
+         }
+
+         ((Buffer)buf).position(bufPos);
+      }
+
+      if (this.datagramMode) {
+         options |= 16;
+      }
+
+      int written = NativeUnixSocket.send(fdesc, buf, bufPos, remaining, addressTo, addressToLen, options, this.ancillaryDataSupport);
+      ((Buffer)src).position(pos + written);
+      return written;
+   }
+
+   public ByteBuffer getThreadLocalDirectByteBuffer(int capacity) {
+      if (capacity > TL_BUFFER_MAX_CAPACITY && TL_BUFFER_MAX_CAPACITY > 0) {
+         return ByteBuffer.allocateDirect(capacity);
+      }
+
+      if (capacity < 8192) {
+         capacity = 8192;
+      }
+
+      ByteBuffer buffer = TL_BUFFER.get();
+      if (buffer == null || capacity > buffer.capacity()) {
+         buffer = ByteBuffer.allocateDirect(capacity);
+         TL_BUFFER.set(buffer);
+      }
+
+      ((Buffer)buffer).clear();
+      return buffer;
+   }
+
+   public void implConfigureBlocking(boolean block) throws IOException {
+      NativeUnixSocket.configureBlocking(this.validFdOrException(), block);
+      this.blocking = block;
+   }
+
+   public boolean isBlocking() {
+      return this.blocking;
+   }
+}

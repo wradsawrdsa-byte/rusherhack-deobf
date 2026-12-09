@@ -1,0 +1,6 @@
+package com.github.weisj.jsvg.rh.animation;
+
+public enum Fill {
+   REMOVE,
+   FREEZE;
+}

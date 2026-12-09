@@ -1,0 +1,15 @@
+package org.newsclub.net.unix;
+
+import java.io.IOException;
+import java.net.DatagramSocket;
+import java.net.DatagramSocketImpl;
+
+public abstract class DatagramSocketShim extends DatagramSocket {
+   public DatagramSocketShim(DatagramSocketImpl impl) {
+      super(impl);
+   }
+
+   public abstract <T> T getOption(AFSocketOption<T> var1) throws IOException;
+
+   public abstract <T> DatagramSocket setOption(AFSocketOption<T> var1, T var2) throws IOException;
+}

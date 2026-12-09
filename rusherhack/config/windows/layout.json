@@ -1,0 +1,64 @@
+[
+  {
+    "name": "console",
+    "hidden": false,
+    "focused": false,
+    "x": 150.0,
+    "y": 100.0,
+    "settings": [
+      {
+        "name": "timestamps",
+        "value": true
+      }
+    ],
+    "pinned": false,
+    "width": 300.0,
+    "height": 200.0
+  },
+  {
+    "name": "alt_manager",
+    "hidden": false,
+    "focused": false,
+    "x": 460.0,
+    "y": 100.0,
+    "settings": [
+      {
+        "name": "autoreauth",
+        "value": false
+      }
+    ],
+    "pinned": false,
+    "width": 250.0,
+    "height": 200.0
+  },
+  {
+    "name": "waypoints",
+    "hidden": false,
+    "focused": false,
+    "x": 460.0,
+    "y": 310.0,
+    "pinned": false,
+    "width": 250.0,
+    "height": 100.0
+  },
+  {
+    "name": "relations",
+    "hidden": false,
+    "focused": false,
+    "x": 300.0,
+    "y": 310.0,
+    "pinned": false,
+    "width": 150.0,
+    "height": 100.0
+  },
+  {
+    "name": "configs",
+    "hidden": true,
+    "focused": false,
+    "x": 150.0,
+    "y": 310.0,
+    "pinned": false,
+    "width": 140.0,
+    "height": 100.0
+  }
+]

@@ -1,0 +1,16 @@
+package com.github.weisj.jsvg.rh.parser.css.impl;
+
+public enum TokenType {
+   START,
+   CURLY_OPEN,
+   CURLY_CLOSE,
+   COMMENT,
+   COLON,
+   COMMA,
+   SEMICOLON,
+   RAW_DATA,
+   CLASS_NAME,
+   ID_NAME,
+   IDENTIFIER,
+   EOF;
+}

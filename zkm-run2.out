@@ -1,0 +1,29 @@
+== vineflower ==
+vineflower exit=0
+INFO:  ... done
+INFO:  ... done
+INFO:        Loading Class: net/minecraft/class_10034 from archive C:\Users\Saturn\Downloads\rusherdeobf\libs\client-intermediary.jar
+INFO:  ... done
+INFO:        Loading Class: net/minecraft/class_7172$class_7176 from archive C:\Users\Saturn\Downloads\rusherdeobf\libs\client-intermediary.jar
+INFO:        Loading Class: net/minecraft/class_7172$class_7178 from archive C:\Users\Saturn\Downloads\rusherdeobf\libs\client-intermediary.jar
+INFO:  ... done
+INFO:           Loading Class: javax/net/ssl/SSLSession from module java.base@21.0.13.1
+INFO:        Loading Class: java/net/CookieHandler from module java.base@21.0.13.1
+INFO:        Loading Class: java/net/ProxySelector from module java.base@21.0.13.1
+INFO:        Loading Class: net/minecraft/class_279$class_9961 from archive C:\Users\Saturn\Downloads\rusherdeobf\libs\client-intermediary.jar
+INFO:        Loading Class: net/minecraft/class_9916 from archive C:\Users\Saturn\Downloads\rusherdeobf\libs\client-intermediary.jar
+INFO:        Loading Class: net/minecraft/class_9925 from archive C:\Users\Saturn\Downloads\rusherdeobf\libs\client-intermediary.jar
+INFO:        Loading Class: javax/net/ssl/SSLContext from module java.base@21.0.13.1
+INFO:        Loading Class: javax/net/ssl/SSLParameters from module java.base@21.0.13.1
+INFO:        Loading Class: java/net/Authenticator from module java.base@21.0.13.1
+INFO:        Loading Class: net/minecraft/class_10426 from archive C:\Users\Saturn\Downloads\rusherdeobf\libs\client-intermediary.jar
+INFO:  ... done
+INFO:  ... done
+INFO:  ... done
+INFO:        Loading Class: net/minecraft/class_765 from archive C:\Users\Saturn\Downloads\rusherdeobf\libs\client-intermediary.jar
+INFO:  ... done
+INFO:        Loading Class: net/minecraft/class_1659 from archive C:\Users\Saturn\Downloads\rusherdeobf\libs\client-intermediary.jar
+INFO:        Loading Class: net/minecraft/class_12206 from archive C:\Users\Saturn\Downloads\rusherdeobf\libs\client-intermediary.jar
+INFO:  ... done
+files: 1696
+DONE-VINEFLOWER

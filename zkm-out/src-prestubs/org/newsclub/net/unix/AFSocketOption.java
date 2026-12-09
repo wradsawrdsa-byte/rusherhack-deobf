@@ -1,0 +1,40 @@
+package org.newsclub.net.unix;
+
+import java.net.SocketOption;
+
+public final class AFSocketOption<T> implements SocketOption<T> {
+   private final String name;
+   private final Class<T> type;
+   private final int level;
+   private final int optionName;
+
+   public AFSocketOption(String name, Class<T> type, int level, int optionName) {
+      this.name = name;
+      this.type = type;
+      this.level = level;
+      this.optionName = optionName;
+   }
+
+   @Override
+   public String name() {
+      return this.name;
+   }
+
+   @Override
+   public Class<T> type() {
+      return this.type;
+   }
+
+   public int level() {
+      return this.level;
+   }
+
+   public int optionName() {
+      return this.optionName;
+   }
+
+   @Override
+   public String toString() {
+      return this.getClass() + ":" + this.name;
+   }
+}

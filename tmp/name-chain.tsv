@@ -1,0 +1,359 @@
+runtimeClass	treeFile	verdict	how	tokens
+org.rusherhack.client.api.feature.hud.ListHudElement$2	-	unresolved		
+org.rusherhack.client.impl.events.game.render.Ճ	org/rusherhack/client/impl/events/game/render/Render$30.java	CONFIRMED	direct	POTION_EFFECTS_INVENTORY, TOAST_NOTIFICATION, POTION_EFFECTS
+org.rusherhack.client.impl.events.game.Ŭ	-	unresolved		
+org.rusherhack.client.impl.events.game.ɇ	-	unresolved		
+org.rusherhack.client.impl.events.game.ʳ	-	unresolved		
+org.rusherhack.client.impl.events.game.մ	-	unresolved		
+org.rusherhack.client.impl.render.Į	-	unresolved		
+org.rusherhack.client.impl.render.ű	-	unresolved		
+org.rusherhack.client.impl.render.Ț	org/rusherhack/client/impl/render/FontRendererImpl.java	UNCONFIRMED	direct	
+org.rusherhack.client.impl.render.ɭ	org/rusherhack/client/impl/render/RenderImpl7.java	UNCONFIRMED	direct	
+org.rusherhack.client.impl.render.ԣ	-	unresolved		
+org.rusherhack.client.impl.ª	-	unresolved		
+org.rusherhack.client.impl.µ	org/rusherhack/client/impl/AutoTrader.java	CONFIRMED	direct	WHITELIST, MISC
+org.rusherhack.client.impl.º	-	unresolved		
+org.rusherhack.client.impl.Á	-	unresolved		
+org.rusherhack.client.impl.Â	-	unresolved		
+org.rusherhack.client.impl.Æ	-	unresolved		
+org.rusherhack.client.impl.Ç	-	unresolved		
+org.rusherhack.client.impl.È	-	unresolved		
+org.rusherhack.client.impl.Ê	org/rusherhack/client/impl/Rusherhack$32.java	CONFIRMED	direct	BUBBLE, REPEL, WHITE
+org.rusherhack.client.impl.Ì	-	unresolved		
+org.rusherhack.client.impl.Î	org/rusherhack/client/impl/RusherhackImpl32.java	CONFIRMED	direct	EXTERNAL, MOVEMENT, CLIENT
+org.rusherhack.client.impl.Ð	-	unresolved		
+org.rusherhack.client.impl.Ú	-	unresolved		
+org.rusherhack.client.impl.Û	-	unresolved		
+org.rusherhack.client.impl.Ü	-	unresolved		
+org.rusherhack.client.impl.Ý	org/rusherhack/client/impl/Chams.java	CONFIRMED	direct	NORMAL, CYAN, FILL
+org.rusherhack.client.impl.Þ	-	unresolved		
+org.rusherhack.client.impl.ë	-	unresolved		
+org.rusherhack.client.impl.í	-	unresolved		
+org.rusherhack.client.impl.ï	-	unresolved		
+org.rusherhack.client.impl.ð	-	unresolved		
+org.rusherhack.client.impl.ñ	-	unresolved		
+org.rusherhack.client.impl.õ	-	unresolved		
+org.rusherhack.client.impl.ø	org/rusherhack/client/impl/ExtraSign.java	PARTIAL	direct	MISC
+org.rusherhack.client.impl.ù	org/rusherhack/client/impl/BlockOutline.java	UNCONFIRMED	direct	
+org.rusherhack.client.impl.ú	org/rusherhack/client/impl/CustomFont.java	PARTIAL	direct	CLIENT
+org.rusherhack.client.impl.Ā	org/rusherhack/client/impl/BindManagerBaseImpl.java	UNCONFIRMED	direct	
+org.rusherhack.client.impl.ă	org/rusherhack/client/impl/Trajectories.java	PARTIAL	direct	CYAN
+org.rusherhack.client.impl.Ą	-	unresolved		
+org.rusherhack.client.impl.ĉ	-	unresolved		
+org.rusherhack.client.impl.Č	org/rusherhack/client/impl/NoRender.java	UNCONFIRMED	direct	
+org.rusherhack.client.impl.Ď	org/rusherhack/client/impl/ListHudElementImpl4.java	CONFIRMED	direct	TOP_RIGHT, BRACKETS, CLIENT
+org.rusherhack.client.impl.Đ	-	unresolved		
+org.rusherhack.client.impl.đ	org/rusherhack/client/impl/AutoNametag.java	CONFIRMED	direct	BLACKLIST, WHITELIST, MISC
+org.rusherhack.client.impl.Ē	-	unresolved		
+org.rusherhack.client.impl.Ĕ	-	unresolved		
+org.rusherhack.client.impl.ĝ	org/rusherhack/client/impl/FullBright.java	UNCONFIRMED	direct	
+org.rusherhack.client.impl.Ġ	-	unresolved		
+org.rusherhack.client.impl.ġ	-	unresolved		
+org.rusherhack.client.impl.Ħ	org/rusherhack/client/impl/BreakESP.java	PARTIAL	direct	CYAN
+org.rusherhack.client.impl.ħ	-	unresolved		
+org.rusherhack.client.impl.Į	-	unresolved		
+org.rusherhack.client.impl.Ĳ	-	unresolved		
+org.rusherhack.client.impl.ĵ	org/rusherhack/client/impl/AutoReconnect.java	PARTIAL	direct	MISC
+org.rusherhack.client.impl.Ŀ	-	unresolved		
+org.rusherhack.client.impl.ŀ	org/rusherhack/client/impl/SelfBlock.java	CONFIRMED	direct	INSTANT, WORLD
+org.rusherhack.client.impl.Ń	-	unresolved		
+org.rusherhack.client.impl.Ň	-	unresolved		
+org.rusherhack.client.impl.Ő	org/rusherhack/client/impl/Borders.java	CONFIRMED	direct	ORANGE, YELLOW, GREEN
+org.rusherhack.client.impl.Œ	-	unresolved		
+org.rusherhack.client.impl.œ	org/rusherhack/client/impl/FancyChat.java	CONFIRMED	direct	NHACK, CHAT
+org.rusherhack.client.impl.Ŕ	-	unresolved		
+org.rusherhack.client.impl.Ś	org/rusherhack/client/impl/ResizeableWindowImpl.java	PARTIAL	direct	RIGHT
+org.rusherhack.client.impl.ŝ	org/rusherhack/client/impl/PanelItemBaseImpl.java	PARTIAL	direct	BEZIER_CURVE
+org.rusherhack.client.impl.Ş	org/rusherhack/client/impl/AutoBreed.java	UNCONFIRMED	direct	
+org.rusherhack.client.impl.ş	org/rusherhack/client/impl/ChatAppend.java	PARTIAL	direct	CHAT
+org.rusherhack.client.impl.Ŧ	org/rusherhack/client/impl/Colors.java	CONFIRMED	direct	GRADIENT, MAGENTA, RAINBOW
+org.rusherhack.client.impl.ŧ	-	unresolved		
+org.rusherhack.client.impl.Ū	org/rusherhack/client/impl/AutoEXP.java	CONFIRMED	direct	COMBAT, MACRO
+org.rusherhack.client.impl.ū	-	unresolved		
+org.rusherhack.client.impl.Ů	-	unresolved		
+org.rusherhack.client.impl.ů	-	unresolved		
+org.rusherhack.client.impl.Ű	org/rusherhack/client/impl/ElytraFly.java	CONFIRMED	direct	PITCH_PILOT, MULTIPLIER, FIREWORK
+org.rusherhack.client.impl.ű	-	unresolved		
+org.rusherhack.client.impl.ų	-	unresolved		
+org.rusherhack.client.impl.Ŵ	-	unresolved		
+org.rusherhack.client.impl.ŵ	-	unresolved		
+org.rusherhack.client.impl.ź	-	unresolved		
+org.rusherhack.client.impl.Ż	-	unresolved		
+org.rusherhack.client.impl.Ž	-	unresolved		
+org.rusherhack.client.impl.ƀ	-	unresolved		
+org.rusherhack.client.impl.ƃ	-	unresolved		
+org.rusherhack.client.impl.Ɗ	-	unresolved		
+org.rusherhack.client.impl.Ƌ	-	unresolved		
+org.rusherhack.client.impl.ƌ	-	unresolved		
+org.rusherhack.client.impl.ƍ	org/rusherhack/client/impl/ShortListHudElementImpl5.java	CONFIRMED	direct	BOTTOM_LEFT, SEPARATED, ZHZV
+org.rusherhack.client.impl.Ɛ	org/rusherhack/client/impl/FastBreak.java	CONFIRMED	direct	NORMAL, OLDEST, PACKET
+org.rusherhack.client.impl.Ɠ	-	unresolved		
+org.rusherhack.client.impl.ƙ	-	unresolved		
+org.rusherhack.client.impl.Ɯ	org/rusherhack/client/impl/AutoTool.java	PARTIAL	direct	FORTUNE
+org.rusherhack.client.impl.Ɲ	org/rusherhack/client/impl/Announcer.java	PARTIAL	direct	CHAT
+org.rusherhack.client.impl.Ơ	-	unresolved		
+org.rusherhack.client.impl.Ƥ	org/rusherhack/client/impl/ExtraChat.java	CONFIRMED	direct	LINEAR, CHAT, OFF
+org.rusherhack.client.impl.ƭ	org/rusherhack/client/impl/AutoTotem.java	CONFIRMED	direct	FftkutsmhjDlbgl, FhsaujfpbSoai, Ghjsenjbvt
+org.rusherhack.client.impl.Ư	-	unresolved		
+org.rusherhack.client.impl.Ʊ	-	unresolved		
+org.rusherhack.client.impl.Ƴ	-	unresolved		
+org.rusherhack.client.impl.ƶ	org/rusherhack/client/impl/AntiSpam.java	CONFIRMED	direct	IGNORE, CHAT, HIDE
+org.rusherhack.client.impl.Ƹ	org/rusherhack/client/impl/Debug.java	PARTIAL	direct	WORLD
+org.rusherhack.client.impl.ƿ	-	unresolved		
+org.rusherhack.client.impl.ǆ	-	unresolved		
+org.rusherhack.client.impl.ǌ	-	unresolved		
+org.rusherhack.client.impl.ǎ	-	unresolved		
+org.rusherhack.client.impl.Ǒ	org/rusherhack/client/impl/ESP.java	CONFIRMED	direct	SHADER, GREEN, IMAGE
+org.rusherhack.client.impl.ǒ	-	unresolved		
+org.rusherhack.client.impl.ǔ	-	unresolved		
+org.rusherhack.client.impl.ǖ	org/rusherhack/client/impl/Rusherhack$239.java	CONFIRMED	direct	PITCH_PILOT, FIREWORK, CONTROL
+org.rusherhack.client.impl.ǜ	-	unresolved		
+org.rusherhack.client.impl.ǟ	-	unresolved		
+org.rusherhack.client.impl.Ǡ	-	unresolved		
+org.rusherhack.client.impl.Ǫ	-	unresolved		
+org.rusherhack.client.impl.ǰ	org/rusherhack/client/impl/Aura.java	CONFIRMED	direct	MULTIPLIER, VANILLA, COMBAT
+org.rusherhack.client.impl.Ǳ	-	unresolved		
+org.rusherhack.client.impl.ǵ	org/rusherhack/client/impl/ResizeableHudElementImpl4.java	PARTIAL	direct	LOGO
+org.rusherhack.client.impl.Ǹ	-	unresolved		
+org.rusherhack.client.impl.ǹ	-	unresolved		
+org.rusherhack.client.impl.ǽ	-	unresolved		
+org.rusherhack.client.impl.ȁ	-	unresolved		
+org.rusherhack.client.impl.ȃ	-	unresolved		
+org.rusherhack.client.impl.Ȋ	org/rusherhack/client/impl/BossStack.java	PARTIAL	direct	STACK
+org.rusherhack.client.impl.ȍ	-	unresolved		
+org.rusherhack.client.impl.ȕ	-	unresolved		
+org.rusherhack.client.impl.Ȗ	-	unresolved		
+org.rusherhack.client.impl.ȗ	-	unresolved		
+org.rusherhack.client.impl.Ș	org/rusherhack/client/impl/AutoEat.java	CONFIRMED	direct	WerwbFfvnphjb, ChhcaiEwtkat, RjsmkBrhk
+org.rusherhack.client.impl.ț	-	unresolved		
+org.rusherhack.client.impl.ȟ	org/rusherhack/client/impl/AutoArmor.java	PARTIAL	direct	COMBAT
+org.rusherhack.client.impl.ȡ	-	unresolved		
+org.rusherhack.client.impl.Ȧ	-	unresolved		
+org.rusherhack.client.impl.ȩ	-	unresolved		
+org.rusherhack.client.impl.Ȫ	-	unresolved		
+org.rusherhack.client.impl.Ȭ	-	unresolved		
+org.rusherhack.client.impl.ȭ	-	unresolved		
+org.rusherhack.client.impl.Ȯ	-	unresolved		
+org.rusherhack.client.impl.Ȱ	-	unresolved		
+org.rusherhack.client.impl.Ȳ	org/rusherhack/client/impl/AutoSurround.java	CONFIRMED	direct	VANILLA, COMBAT, MACRO
+org.rusherhack.client.impl.ȴ	-	unresolved		
+org.rusherhack.client.impl.ȶ	-	unresolved		
+org.rusherhack.client.impl.ȼ	org/rusherhack/client/impl/ChorusControl.java	PARTIAL	direct	GREEN
+org.rusherhack.client.impl.Ɂ	-	unresolved		
+org.rusherhack.client.impl.ɂ	org/rusherhack/client/impl/Nuker.java	CONFIRMED	direct	SELECTIVE, WHITELIST, SURVIVAL
+org.rusherhack.client.impl.Ɉ	org/rusherhack/client/impl/AirPlace.java	PARTIAL	direct	WORLD
+org.rusherhack.client.impl.ɉ	org/rusherhack/client/impl/AutoFish.java	PARTIAL	direct	NORMAL
+org.rusherhack.client.impl.ɑ	org/rusherhack/client/impl/HoleFiller.java	CONFIRMED	direct	JTqYOTsRx, VANILLA, YZhWqPn
+org.rusherhack.client.impl.ɓ	-	unresolved		
+org.rusherhack.client.impl.ɘ	-	unresolved		
+org.rusherhack.client.impl.ɟ	-	unresolved		
+org.rusherhack.client.impl.ɡ	-	unresolved		
+org.rusherhack.client.impl.ɣ	org/rusherhack/client/impl/ResizeableHudElementImpl2.java	CONFIRMED	direct	WHITE, OFF
+org.rusherhack.client.impl.ɥ	-	unresolved		
+org.rusherhack.client.impl.ɯ	org/rusherhack/client/impl/AutoTrap.java	CONFIRMED	direct	VANILLA, COMBAT, NORMAL
+org.rusherhack.client.impl.ɱ	-	unresolved		
+org.rusherhack.client.impl.ɲ	org/rusherhack/client/impl/TridentTweaks.java	PARTIAL	direct	MOVEMENT
+org.rusherhack.client.impl.ɶ	org/rusherhack/client/impl/AutoMine.java	CONFIRMED	direct	SlukrcoAipnpnat, CONTINUOUS, Wpmsgo
+org.rusherhack.client.impl.ɹ	org/rusherhack/client/impl/AutoDisconnect.java	CONFIRMED	direct	PIPJmiadeupt, Dkhvcmiesat, Amuapkuot
+org.rusherhack.client.impl.ɺ	-	unresolved		
+org.rusherhack.client.impl.ɻ	org/rusherhack/client/impl/Flight.java	CONFIRMED	direct	MOVEMENT, NORMAL, RprYyg
+org.rusherhack.client.impl.ɼ	-	unresolved		
+org.rusherhack.client.impl.ɾ	org/rusherhack/client/impl/ClientSideTime.java	CONFIRMED	direct	VbekHnbb, WORLD
+org.rusherhack.client.impl.ʂ	-	unresolved		
+org.rusherhack.client.impl.ʉ	-	unresolved		
+org.rusherhack.client.impl.ʐ	-	unresolved		
+org.rusherhack.client.impl.ʒ	-	unresolved		
+org.rusherhack.client.impl.ʕ	org/rusherhack/client/impl/AutoWalk.java	CONFIRMED	direct	MOVEMENT, NORMAL, YPqTd
+org.rusherhack.client.impl.ʖ	-	unresolved		
+org.rusherhack.client.impl.ʗ	-	unresolved		
+org.rusherhack.client.impl.ʘ	-	unresolved		
+org.rusherhack.client.impl.ʙ	-	unresolved		
+org.rusherhack.client.impl.ʜ	org/rusherhack/client/impl/Freecam.java	UNCONFIRMED	direct	
+org.rusherhack.client.impl.ʝ	-	unresolved		
+org.rusherhack.client.impl.ʟ	org/rusherhack/client/impl/Speed.java	CONFIRMED	direct	ON_GROUND, MOVEMENT, VANILLA
+org.rusherhack.client.impl.ʡ	-	unresolved		
+org.rusherhack.client.impl.ʣ	-	unresolved		
+org.rusherhack.client.impl.ʤ	-	unresolved		
+org.rusherhack.client.impl.ʧ	-	unresolved		
+org.rusherhack.client.impl.ʪ	-	unresolved		
+org.rusherhack.client.impl.ʫ	org/rusherhack/client/impl/NotificationManagerImpl.java	CONFIRMED	direct	WARNING, DEBUG, ERROR
+org.rusherhack.client.impl.ʬ	-	unresolved		
+org.rusherhack.client.impl.ʰ	-	unresolved		
+org.rusherhack.client.impl.ʳ	-	unresolved		
+org.rusherhack.client.impl.ʷ	-	unresolved		
+org.rusherhack.client.impl.ˡ	-	unresolved		
+org.rusherhack.client.impl.Ͱ	org/rusherhack/client/impl/Search.java	CONFIRMED	direct	DYNAMIC, CYAN
+org.rusherhack.client.impl.ͱ	-	unresolved		
+org.rusherhack.client.impl.ͷ	-	unresolved		
+org.rusherhack.client.impl.ͽ	org/rusherhack/client/impl/RichPresence.java	CONFIRMED	direct	ADVANCED, CLIENT, BASIC
+org.rusherhack.client.impl.Ό	-	unresolved		
+org.rusherhack.client.impl.Ύ	-	unresolved		
+org.rusherhack.client.impl.Ώ	org/rusherhack/client/impl/Quiver.java	PARTIAL	direct	COMBAT
+org.rusherhack.client.impl.Β	-	unresolved		
+org.rusherhack.client.impl.Ε	org/rusherhack/client/impl/BlockTweaks.java	PARTIAL	direct	WORLD
+org.rusherhack.client.impl.Ζ	-	unresolved		
+org.rusherhack.client.impl.Θ	-	unresolved		
+org.rusherhack.client.impl.Ι	-	unresolved		
+org.rusherhack.client.impl.Ο	-	unresolved		
+org.rusherhack.client.impl.Ϋ	org/rusherhack/client/impl/ArmorAlert.java	CONFIRMED	direct	CHAT, RED
+org.rusherhack.client.impl.ΰ	-	unresolved		
+org.rusherhack.client.impl.α	-	unresolved		
+org.rusherhack.client.impl.γ	-	unresolved		
+org.rusherhack.client.impl.ε	-	unresolved		
+org.rusherhack.client.impl.η	-	unresolved		
+org.rusherhack.client.impl.θ	-	unresolved		
+org.rusherhack.client.impl.λ	-	unresolved		
+org.rusherhack.client.impl.μ	org/rusherhack/client/impl/Language.java	PARTIAL	direct	CLIENT
+org.rusherhack.client.impl.ν	-	unresolved		
+org.rusherhack.client.impl.ρ	-	unresolved		
+org.rusherhack.client.impl.φ	org/rusherhack/client/impl/Waypoints.java	CONFIRMED	direct	COORDS, WORLD, CYAN
+org.rusherhack.client.impl.ώ	-	unresolved		
+org.rusherhack.client.impl.Ϗ	org/rusherhack/client/impl/Step.java	CONFIRMED	direct	MOVEMENT, POST, NCP
+org.rusherhack.client.impl.ϓ	org/rusherhack/client/impl/ResizeableWindowImpl3.java	CONFIRMED	direct	RIGHT, LEFT
+org.rusherhack.client.impl.Ϙ	-	unresolved		
+org.rusherhack.client.impl.Ϛ	-	unresolved		
+org.rusherhack.client.impl.Ϟ	-	unresolved		
+org.rusherhack.client.impl.ϟ	-	unresolved		
+org.rusherhack.client.impl.ϡ	org/rusherhack/client/impl/SourceRemover.java	CONFIRMED	direct	LOWEST, WORLD, CYAN
+org.rusherhack.client.impl.Ϣ	-	unresolved		
+org.rusherhack.client.impl.ϣ	-	unresolved		
+org.rusherhack.client.impl.Ϧ	-	unresolved		
+org.rusherhack.client.impl.ϧ	-	unresolved		
+org.rusherhack.client.impl.Ϩ	org/rusherhack/client/impl/PingSpoof.java	CONFIRMED	direct	DELAY, SPOOF, MISC
+org.rusherhack.client.impl.Ϭ	-	unresolved		
+org.rusherhack.client.impl.Ϯ	org/rusherhack/client/impl/NoFall.java	CONFIRMED	direct	MOVEMENT, GRIM
+org.rusherhack.client.impl.ϱ	-	unresolved		
+org.rusherhack.client.impl.ϳ	-	unresolved		
+org.rusherhack.client.impl.ϸ	-	unresolved		
+org.rusherhack.client.impl.Ѐ	org/rusherhack/client/impl/AutoSorter.java	CONFIRMED	direct	IDLING, EXACT, MISC
+org.rusherhack.client.impl.Ё	-	unresolved		
+org.rusherhack.client.impl.Є	-	unresolved		
+org.rusherhack.client.impl.І	org/rusherhack/client/impl/RotationLock.java	UNCONFIRMED	direct	
+org.rusherhack.client.impl.Ї	-	unresolved		
+org.rusherhack.client.impl.Ќ	org/rusherhack/client/impl/Anchor.java	PARTIAL	direct	COMBAT
+org.rusherhack.client.impl.Ў	-	unresolved		
+org.rusherhack.client.impl.Г	-	unresolved		
+org.rusherhack.client.impl.Е	-	unresolved		
+org.rusherhack.client.impl.Й	org/rusherhack/client/impl/ElytraTweaks.java	CONFIRMED	direct	MOVEMENT, PHXTpSqB
+org.rusherhack.client.impl.Н	org/rusherhack/client/impl/Renderable2DImpl.java	PARTIAL	direct	LINEAR
+org.rusherhack.client.impl.П	-	unresolved		
+org.rusherhack.client.impl.С	-	unresolved		
+org.rusherhack.client.impl.Ф	org/rusherhack/client/impl/BowSpam.java	CONFIRMED	direct	COMBAT, OFF
+org.rusherhack.client.impl.Ч	-	unresolved		
+org.rusherhack.client.impl.Ъ	org/rusherhack/client/impl/AutoWither.java	CONFIRMED	direct	HORIZONTAL, CYAN
+org.rusherhack.client.impl.Ы	-	unresolved		
+org.rusherhack.client.impl.Э	-	unresolved		
+org.rusherhack.client.impl.а	-	unresolved		
+org.rusherhack.client.impl.г	-	unresolved		
+org.rusherhack.client.impl.й	-	unresolved		
+org.rusherhack.client.impl.к	-	unresolved		
+org.rusherhack.client.impl.м	-	unresolved		
+org.rusherhack.client.impl.п	-	unresolved		
+org.rusherhack.client.impl.р	-	unresolved		
+org.rusherhack.client.impl.с	org/rusherhack/client/impl/BoatFly.java	CONFIRMED	direct	MOVEMENT, GLIDE
+org.rusherhack.client.impl.т	-	unresolved		
+org.rusherhack.client.impl.у	-	unresolved		
+org.rusherhack.client.impl.х	org/rusherhack/client/impl/ResizeableWindowImpl6.java	PARTIAL	direct	RIGHT
+org.rusherhack.client.impl.ц	-	unresolved		
+org.rusherhack.client.impl.ш	org/rusherhack/client/impl/NewChunks.java	CONFIRMED	direct	PALETTE, WORLD
+org.rusherhack.client.impl.щ	-	unresolved		
+org.rusherhack.client.impl.ы	-	unresolved		
+org.rusherhack.client.impl.ь	-	unresolved		
+org.rusherhack.client.impl.я	org/rusherhack/client/impl/HotbarReplenish.java	CONFIRMED	direct	BLACKLIST, WHITELIST, COMBAT
+org.rusherhack.client.impl.ѐ	-	unresolved		
+org.rusherhack.client.impl.ѓ	org/rusherhack/client/impl/Timestamps.java	CONFIRMED	direct	ARROW, CHAT
+org.rusherhack.client.impl.є	-	unresolved		
+org.rusherhack.client.impl.ѕ	-	unresolved		
+org.rusherhack.client.impl.ј	-	unresolved		
+org.rusherhack.client.impl.ќ	-	unresolved		
+org.rusherhack.client.impl.џ	-	unresolved		
+org.rusherhack.client.impl.ѡ	-	unresolved		
+org.rusherhack.client.impl.ѭ	org/rusherhack/client/impl/AutoTunnel.java	CONFIRMED	direct	MIkGkC, NORMAL, WCvAwR
+org.rusherhack.client.impl.Ѯ	-	unresolved		
+org.rusherhack.client.impl.Ѱ	-	unresolved		
+org.rusherhack.client.impl.ѱ	org/rusherhack/client/impl/ExtraTab.java	CONFIRMED	direct	NORMAL, CYAN, MISC
+org.rusherhack.client.impl.Ѻ	-	unresolved		
+org.rusherhack.client.impl.Ѿ	-	unresolved		
+org.rusherhack.client.impl.Ҁ	-	unresolved		
+org.rusherhack.client.impl.ҁ	org/rusherhack/client/impl/ExtraChest.java	CONFIRMED	direct	WHITELIST, STEAL, CYAN
+org.rusherhack.client.impl.Ғ	-	unresolved		
+org.rusherhack.client.impl.җ	org/rusherhack/client/impl/Tracers.java	CONFIRMED	direct	THREE_DIMENSIONAL, DISTANCE, FEET
+org.rusherhack.client.impl.Ҙ	org/rusherhack/client/impl/LogoutSpots.java	CONFIRMED	direct	COORDS, WHITE, RED
+org.rusherhack.client.impl.Ҝ	org/rusherhack/client/impl/AutoWeb.java	CONFIRMED	direct	VANILLA, COMBAT, HOLES
+org.rusherhack.client.impl.ҟ	-	unresolved		
+org.rusherhack.client.impl.Ҡ	-	unresolved		
+org.rusherhack.client.impl.Ң	-	unresolved		
+org.rusherhack.client.impl.ҥ	-	unresolved		
+org.rusherhack.client.impl.ҧ	-	unresolved		
+org.rusherhack.client.impl.Ҩ	-	unresolved		
+org.rusherhack.client.impl.ұ	-	unresolved		
+org.rusherhack.client.impl.Ҳ	-	unresolved		
+org.rusherhack.client.impl.ҳ	-	unresolved		
+org.rusherhack.client.impl.ҵ	org/rusherhack/client/impl/TickShift.java	PARTIAL	direct	NORMAL
+org.rusherhack.client.impl.Ҷ	-	unresolved		
+org.rusherhack.client.impl.Ҿ	-	unresolved		
+org.rusherhack.client.impl.ҿ	-	unresolved		
+org.rusherhack.client.impl.Ӂ	org/rusherhack/client/impl/Hitmarkers.java	UNCONFIRMED	direct	
+org.rusherhack.client.impl.ӄ	-	unresolved		
+org.rusherhack.client.impl.ӌ	org/rusherhack/client/impl/Rusherhack$271.java	CONFIRMED	direct	CROSSHAIR_PRIORITY, ENTITIES_BLOCKING, OUT_OF_WALL_RANGE
+org.rusherhack.client.impl.ӑ	-	unresolved		
+org.rusherhack.client.impl.ӕ	-	unresolved		
+org.rusherhack.client.impl.ӗ	-	unresolved		
+org.rusherhack.client.impl.ә	-	unresolved		
+org.rusherhack.client.impl.Ӟ	org/rusherhack/client/impl/ListHudElementImpl.java	CONFIRMED	direct	LEXICOGRAPHICAL, TARGETS, ALL
+org.rusherhack.client.impl.ӟ	-	unresolved		
+org.rusherhack.client.impl.ӡ	org/rusherhack/client/impl/Config.java	CONFIRMED	direct	Yqdzbiqs, CLIENT
+org.rusherhack.client.impl.ӥ	-	unresolved		
+org.rusherhack.client.impl.ӧ	-	unresolved		
+org.rusherhack.client.impl.ӫ	-	unresolved		
+org.rusherhack.client.impl.ӭ	org/rusherhack/client/impl/ExtraTooltips.java	UNCONFIRMED	direct	
+org.rusherhack.client.impl.Ӯ	org/rusherhack/client/impl/AutoMount.java	CONFIRMED	direct	Xpblul, Mqqwz, MISC
+org.rusherhack.client.impl.ӯ	-	unresolved		
+org.rusherhack.client.impl.Ӱ	-	unresolved		
+org.rusherhack.client.impl.Ӳ	-	unresolved		
+org.rusherhack.client.impl.ӳ	org/rusherhack/client/impl/Scaffold.java	CONFIRMED	direct	BLACKLIST, WHITELIST, WORLD
+org.rusherhack.client.impl.ӿ	org/rusherhack/client/impl/HUD.java	CONFIRMED	direct	CLIENT, HUD
+org.rusherhack.client.impl.ԁ	-	unresolved		
+org.rusherhack.client.impl.Ԃ	-	unresolved		
+org.rusherhack.client.impl.ԃ	-	unresolved		
+org.rusherhack.client.impl.ԍ	-	unresolved		
+org.rusherhack.client.impl.ԓ	org/rusherhack/client/impl/ResizeableWindowImpl2.java	CONFIRMED	direct	Wbvqau, RIGHT, Iap
+org.rusherhack.client.impl.ԗ	-	unresolved		
+org.rusherhack.client.impl.Ԛ	org/rusherhack/client/impl/Nametags.java	CONFIRMED	direct	DYNAMIC, BELOW, BLACK
+org.rusherhack.client.impl.Ԝ	-	unresolved		
+org.rusherhack.client.impl.Ԟ	org/rusherhack/client/impl/Translate.java	PARTIAL	direct	CHAT
+org.rusherhack.client.impl.ԣ	-	unresolved		
+org.rusherhack.client.impl.Ԥ	-	unresolved		
+org.rusherhack.client.impl.ԥ	-	unresolved		
+org.rusherhack.client.impl.Ա	-	unresolved		
+org.rusherhack.client.impl.Բ	-	unresolved		
+org.rusherhack.client.impl.Գ	org/rusherhack/client/impl/Notifier.java	PARTIAL	direct	MISC
+org.rusherhack.client.impl.Ե	org/rusherhack/client/impl/ExtraCraft.java	PARTIAL	direct	MISC
+org.rusherhack.client.impl.Ը	-	unresolved		
+org.rusherhack.client.impl.Թ	org/rusherhack/client/impl/RusherCrypt.java	PARTIAL	direct	CHAT
+org.rusherhack.client.impl.Լ	-	unresolved		
+org.rusherhack.client.impl.Կ	-	unresolved		
+org.rusherhack.client.impl.Ձ	-	unresolved		
+org.rusherhack.client.impl.Մ	org/rusherhack/client/impl/ThemeBaseImpl.java	PARTIAL	direct	BOTTOM
+org.rusherhack.client.impl.Ո	org/rusherhack/client/impl/WindowHandlerBaseImpl.java	PARTIAL	direct	BOTTOM
+org.rusherhack.client.impl.Չ	-	unresolved		
+org.rusherhack.client.impl.Ջ	org/rusherhack/client/impl/PvpInfo.java	PARTIAL	direct	COMBAT
+org.rusherhack.client.impl.Ռ	-	unresolved		
+org.rusherhack.client.impl.Վ	-	unresolved		
+org.rusherhack.client.impl.Տ	-	unresolved		
+org.rusherhack.client.impl.Ք	-	unresolved		
+org.rusherhack.client.impl.գ	-	unresolved		
+org.rusherhack.client.impl.է	-	unresolved		
+org.rusherhack.client.impl.լ	org/rusherhack/client/impl/ViewModel.java	CONFIRMED	direct	FLAT, RED
+org.rusherhack.client.impl.ձ	-	unresolved		
+org.rusherhack.client.impl.մ	org/rusherhack/client/impl/ResizeableHudElementImpl5.java	PARTIAL	direct	OFF
+org.rusherhack.client.impl.ն	-	unresolved		
+org.rusherhack.client.impl.ո	-	unresolved		
+org.rusherhack.client.impl.պ	org/rusherhack/client/impl/Crosshair.java	CONFIRMED	direct	CSGO, CYAN
+org.rusherhack.client.impl.ջ	-	unresolved		
+org.rusherhack.client.impl.ս	-	unresolved		
+org.rusherhack.client.impl.փ	-	unresolved		
+org.rusherhack.client.impl.ք	-	unresolved		
+org.rusherhack.client.ð	-	unresolved		
+org.rusherhack.client.џ	org/rusherhack/client/RusherhackImpl49.java	UNCONFIRMED	direct	
+org.rusherhack.mixin.Ĵ	-	unresolved		

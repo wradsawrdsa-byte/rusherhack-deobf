@@ -1,0 +1,61 @@
+accessWidener	v2	intermediary
+accessible	class	net/minecraft/class_631$class_3681
+accessible	field	net/minecraft/class_631$class_3681	field_16251	Ljava/util/concurrent/atomic/AtomicReferenceArray;
+accessible	class	net/minecraft/class_2841$class_6561
+accessible	field	com/mojang/blaze3d/opengl/GlStateManager	TEXTURES	[Lcom/mojang/blaze3d/opengl/GlStateManager$class_1039;
+accessible	field	com/mojang/blaze3d/opengl/GlStateManager	activeTexture	I
+accessible	method	net/minecraft/class_1921	method_75940	(Ljava/lang/String;Lnet/minecraft/class_12247;)Lnet/minecraft/class_1921;
+accessible	class	net/minecraft/class_7803
+accessible	method	net/minecraft/class_7803	<init>	(Lnet/minecraft/class_7225$class_7874;Lnet/minecraft/class_8790;)V
+accessible	method	net/minecraft/class_7803	method_10419	()V
+accessible	class	net/minecraft/class_10093$class_331
+accessible	field	net/minecraft/class_10093$class_331	field_2048	Lnet/minecraft/class_1043;
+accessible	field	net/minecraft/class_10093$class_331	field_2046	Lnet/minecraft/class_22;
+accessible	field	net/minecraft/class_9288	field_49338	Lnet/minecraft/class_2371;
+accessible	class	net/minecraft/class_492$class_493
+accessible	field	net/minecraft/class_1728	field_30832	I
+accessible	field	net/minecraft/class_1728	field_30833	I
+accessible	field	net/minecraft/class_1728	field_30836	I
+accessible	class	com/mojang/blaze3d/opengl/GlStateManager$class_1039
+accessible	field	com/mojang/blaze3d/systems/RenderSystem	renderThread	Ljava/lang/Thread;
+accessible	field	com/mojang/blaze3d/systems/RenderSystem	shaderLightDirections	Lcom/mojang/blaze3d/buffers/GpuBufferSlice;
+accessible	method	net/minecraft/class_897	method_27950	(Lnet/minecraft/class_1297;Lnet/minecraft/class_2338;)I
+accessible	method	net/minecraft/class_897	method_24087	(Lnet/minecraft/class_1297;Lnet/minecraft/class_2338;)I
+accessible	method	net/minecraft/class_897	method_3921	(Lnet/minecraft/class_1297;D)Z
+accessible	field	net/minecraft/class_897	field_4673	F
+accessible	field	net/minecraft/class_897	field_4672	F
+accessible	field	net/minecraft/class_898	field_55290	Lnet/minecraft/class_10201;
+accessible	method	net/minecraft/class_1863	method_17720	(Lnet/minecraft/class_5321;Lcom/google/gson/JsonObject;Lnet/minecraft/class_7225$class_7874;)Lnet/minecraft/class_8786;
+accessible	field	net/minecraft/class_329	field_45306	Lnet/minecraft/class_2960;
+accessible	field	net/minecraft/class_329	field_45307	Lnet/minecraft/class_2960;
+accessible	method	net/minecraft/class_1792	method_7872	(Lnet/minecraft/class_1937;Lnet/minecraft/class_1657;Lnet/minecraft/class_3959$class_242;)Lnet/minecraft/class_3965;
+accessible	method	net/minecraft/class_4970	method_9545	(Lnet/minecraft/class_2680;)Lnet/minecraft/class_3610;
+accessible	method	net/minecraft/class_4970	method_55766	(Lnet/minecraft/class_2680;Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;Lnet/minecraft/class_1657;Lnet/minecraft/class_3965;)Lnet/minecraft/class_1269;
+accessible	field	net/minecraft/class_337	field_45344	[Lnet/minecraft/class_2960;
+accessible	field	net/minecraft/class_337	field_45345	[Lnet/minecraft/class_2960;
+accessible	field	net/minecraft/class_337	field_45346	[Lnet/minecraft/class_2960;
+accessible	field	net/minecraft/class_337	field_45347	[Lnet/minecraft/class_2960;
+accessible	method	net/minecraft/class_47	<init>	(Lnet/minecraft/class_8567;Lnet/minecraft/class_5819;Lnet/minecraft/class_7871$class_7872;)V
+accessible	field	net/minecraft/class_465	field_54268	Lnet/minecraft/class_2960;
+accessible	method	net/minecraft/class_1011	method_24032	(Ljava/nio/channels/WritableByteChannel;)Z
+accessible	method	net/minecraft/class_2302	method_9574	(Lnet/minecraft/class_4538;Lnet/minecraft/class_2338;Lnet/minecraft/class_2680;Z)Lnet/minecraft/class_1799;
+accessible	method	net/minecraft/class_10874	method_68431	()I
+accessible	method	net/minecraft/class_10874	method_68432	(IIIII)V
+accessible	method	net/minecraft/class_10874	method_68812	(IIIIIIIIIIII)V
+accessible	method	net/minecraft/class_10799	method_67887	(Lcom/mojang/blaze3d/pipeline/RenderPipeline;)Lcom/mojang/blaze3d/pipeline/RenderPipeline;
+accessible	field	net/minecraft/class_10799	field_60125	Lcom/mojang/blaze3d/pipeline/RenderPipeline$Snippet;
+accessible	field	net/minecraft/class_10799	field_56860	Lcom/mojang/blaze3d/pipeline/RenderPipeline$Snippet;
+accessible	field	net/minecraft/class_10799	field_56859	Lcom/mojang/blaze3d/pipeline/RenderPipeline$Snippet;
+mutable	field	net/minecraft/class_276	field_1478	Z
+accessible	class	net/minecraft/class_11228$class_11230
+accessible	class	net/minecraft/class_332$class_8214
+accessible	method	net/minecraft/class_332$class_8214	<init>	()V
+accessible	class	net/minecraft/class_10151$class_10155
+accessible	field	net/minecraft/class_10866	field_57873	Ljava/util/HashMap;
+accessible	method	net/minecraft/class_10151	method_62950	(Ljava/util/Map;Lnet/minecraft/class_2960;)Lnet/minecraft/class_5913;
+accessible	field	net/minecraft/class_11683$class_12048	field_62982	Ljava/util/Map;
+accessible	field	net/minecraft/class_11683$class_12048	field_62983	Ljava/util/List;
+accessible	field	net/minecraft/class_4618	field_21059	Lnet/minecraft/class_4597$class_4598;
+accessible	field	net/minecraft/class_4618	field_61740	I
+accessible	field	net/minecraft/class_12247	field_63987	Ljava/util/Map;
+accessible	method	net/minecraft/class_12247$class_12338	comp_5228	()Lnet/minecraft/class_2960;

@@ -1,0 +1,79 @@
+package org.rusherhack.core.setting;
+
+import java.util.HashMap;
+import java.util.Map;
+import org.rusherhack.client.api.ui.ElementBase;
+import org.rusherhack.client.impl.Ω;
+import org.rusherhack.core.command.AbstractCommand;
+import org.rusherhack.core.command.annotations.CommandExecutor;
+import org.rusherhack.core.command.annotations.CommandExecutor$Argument;
+
+public final class ListSetting$4 extends AbstractCommand {
+   private static final Map d = new HashMap(13);
+
+   @CommandExecutor
+   @CommandExecutor$Argument("element")
+   public String remove(Object var1) {
+      ListSetting$4 var4 = this;
+      String var11 = ListSetting.getElementDisplayName(var1);
+      if (ListSetting.remove(var1)) {
+         ElementBase.$("F y*b pe164#f*ye`-qe164)}6`");
+         int var15 = 1;
+         Object[] var12 = new Object[2];
+         var15 = true;
+         var15 = 3 >> 2;
+         int var19 = 1;
+         var12[var15] = var11;
+         var19 = 4 ^ 5;
+         ((Object[])(4 ^ 5))[var4.this$0] = (int)ListSetting.getDisplayString();
+         Object[] var9 = var12;
+         return String.format((String)var12, var9);
+      } else {
+         Ω.U("\u0003l\u0006hGl\u0006qIk\u0006yIjH{\u0006vH?RwC?\u0003l\u0006sOlR");
+         int var10005 = 1;
+         Object[] var10003 = new Object[2];
+         var10005 = true;
+         var10005 = 3 ^ 3;
+         int var10007 = 1;
+         var10003[var10005] = var11;
+         var10007 = 3 >> 1;
+         ((Object[])(3 >> 1))[var4.this$0] = (int)ListSetting.getDisplayString();
+         Object[] var10 = var10003;
+         return String.format((String)var10003, var10);
+      }
+   }
+
+   public ListSetting$4(ListSetting var1, AbstractCommand var2, String var3, String var4) {
+      String var5 = var4;
+      ListSetting$4 var6 = this;
+      var6.this$0 = var1;
+      this(var2, var3, var5);
+   }
+
+   private static String b(byte[] var0) {
+      int var1 = 0;
+      int var2;
+      char[] var3 = new char[var2 = var0.length];
+
+      for (int var4 = 0; var4 < var2; var4++) {
+         int var5;
+         if ((var5 = 255 & var0[var4]) < 192) {
+            var3[var1++] = (char)var5;
+         } else if (var5 < 224) {
+            int var6 = (char)((char)(var5 & 31) << 6);
+            var5 = var0[++var4];
+            var6 = (char)(var6 | (char)(var5 & 63));
+            var3[var1++] = (char)var6;
+         } else if (var4 < var2 - 2) {
+            int var12 = (char)((char)(var5 & 15) << '\f');
+            var5 = var0[++var4];
+            var12 = (char)(var12 | (char)(var5 & 63) << 6);
+            var5 = var0[++var4];
+            var12 = (char)(var12 | (char)(var5 & 63));
+            var3[var1++] = (char)var12;
+         }
+      }
+
+      return new String(var3, 0, var1);
+   }
+}

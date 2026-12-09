@@ -1,0 +1,450 @@
+class	labelCount	labels
+org.rusherhack.client.api.bind.IBindManager	1	INSTANCE
+org.rusherhack.client.api.bind.key.GLFWConstants	8	KEYBOARD_MAP | GAMEPAD_MAP | MOUSE_MAP | INSTANCE | GAMEPAD | MOUSE | KEY_ | KEY
+org.rusherhack.client.api.config.JsonConfiguration	4	CONFIG_DIRECTORY | REPLACE_EXISTING | ATOMIC_MOVE | GSON
+org.rusherhack.client.api.config.TextConfiguration	3	CONFIG_DIRECTORY | REPLACE_EXISTING | ATOMIC_MOVE
+org.rusherhack.client.api.events.client.input.EventInputTick	1	POST
+org.rusherhack.client.api.events.client.screen.EventScreen$BuildButtons	1	POST
+org.rusherhack.client.api.events.client.screen.EventScreen$Change	1	PRE
+org.rusherhack.client.api.events.client.screen.EventScreen$Initialize	1	POST
+org.rusherhack.client.api.events.internal.EventKeybindPress	2	KEYBOARD | MOUSE
+org.rusherhack.client.api.events.internal.EventKeybindPress$Type	2	KEYBOARD | MOUSE
+org.rusherhack.client.api.events.network.EventPacket	2	PS9cRb | PRE
+org.rusherhack.client.api.events.player.EventInteract	1	PRE
+org.rusherhack.client.api.events.player.EventInteract$Action	3	INTERACT_AT | INTERACT | ATTACK
+org.rusherhack.client.api.events.player.EventMove	1	PRE
+org.rusherhack.client.api.events.player.EventPlayerUpdate	1	PRE
+org.rusherhack.client.api.events.player.EventTravel	1	PRE
+org.rusherhack.client.api.events.player.EventTravel$Action	2	JUMP | MOVE
+org.rusherhack.client.api.events.render.EventRenderEntity	1	PRE
+org.rusherhack.client.api.events.world.EventChunk$Load	1	POST
+org.rusherhack.client.api.events.world.EventEntity$Add	1	POST
+org.rusherhack.client.api.events.world.EventEntity$Remove	1	PRE
+org.rusherhack.client.api.events.world.EventLoadWorld	1	POST
+org.rusherhack.client.api.feature.hud.HudElement	5	feature.hud_element. | BOTTOM_RIGHT | BOTTOM_LEFT | TOP_RIGHT | TOP_LEFT
+org.rusherhack.client.api.feature.hud.HudElement$Alignment	5	BOTTOM_RIGHT | BOTTOM_LEFT | TOP_CENTER | TOP_RIGHT | TOP_LEFT
+org.rusherhack.client.api.feature.hud.HudElement$SnapPoint	5	BOTTOM_RIGHT | BOTTOM_LEFT | TOP_CENTER | TOP_RIGHT | TOP_LEFT
+org.rusherhack.client.api.feature.hud.ListHudElement	4	LEXICOGRAPHICAL | BOTTOM_RIGHT | BOTTOM_LEFT | DYNAMIC
+org.rusherhack.client.api.feature.hud.ListHudElement$2	5	BOTTOM_RIGHT | BOTTOM_LEFT | TOP_CENTER | TOP_RIGHT | TOP_LEFT
+org.rusherhack.client.api.feature.hud.ListHudElement$ColorMode	2	DYNAMIC | STATIC
+org.rusherhack.client.api.feature.hud.ListHudElement$ListItem	2	LINEAR | STATIC
+org.rusherhack.client.api.feature.hud.ListHudElement$SortingMode	2	LEXICOGRAPHICAL | ALPHABETICAL
+org.rusherhack.client.api.feature.hud.ShortListHudElement	1	COMMA_SEPARATOR_COMPONENT
+org.rusherhack.client.api.feature.module.Module	1	feature.module.
+org.rusherhack.client.api.feature.module.ModuleCategory	8	PLUGINS_ENABLED | MOVEMENT | CLIENT | COMBAT | PLAYER | RENDER | WORLD | CHAT
+org.rusherhack.client.api.feature.window.Window	1	feature.window.
+org.rusherhack.client.api.render.RenderContext	1	INkfib
+org.rusherhack.client.api.render.graphic.TextureGraphic	1	RETAIN_CLASS_REFERENCE
+org.rusherhack.client.api.render.graphic.VectorGraphic	1	RETAIN_CLASS_REFERENCE
+org.rusherhack.client.api.setting.BlockListSetting	1	BLOCKS
+org.rusherhack.client.api.setting.ColorSetting	2	RGBtoHSB | DEFAULT
+org.rusherhack.client.api.setting.ColorSetting$RainbowMode	3	GRADIENT | DEFAULT | RAINBOW
+org.rusherhack.client.api.setting.EntityTypeListSetting	1	ENTITY_TYPES
+org.rusherhack.client.api.setting.ItemListSetting	1	ITEMS
+org.rusherhack.client.api.system.Colors$ColorMode	2	DISTANCE | STATIC
+org.rusherhack.client.api.ui.window.WindowHandlerBase$WindowSide	4	BOTTOM | RIGHT | LEFT | TOP
+org.rusherhack.client.api.ui.window.content.ComboContent$AnchorSide	2	RIGHT | LEFT
+org.rusherhack.client.api.ui.window.context.ContextAction	1	Wjf0Gc
+org.rusherhack.client.api.ui.window.view.ScrollableView	1	LINEAR
+org.rusherhack.client.api.ui.window.view.SimpleView	2	LEFT | TOP
+org.rusherhack.client.api.ui.window.view.SimpleView$Alignment	3	CENTER | RIGHT | LEFT
+org.rusherhack.client.api.ui.window.view.SimpleView$VerticalAlignment	3	BOTTOM | CENTER | TOP
+org.rusherhack.client.api.utils.BufferUtils	1	ALLOCATOR
+org.rusherhack.client.api.utils.WebUtils	1	NORMAL
+org.rusherhack.client.api.utils.objects.Dimension	3	OVERWORLD | NETHER | END
+org.rusherhack.client.api.utils.objects.PlayerRelation$State	3	NEUTRAL | FRIEND | ENEMY
+org.rusherhack.client.api.utils.registry.BlockRegistry	2	WILD_CARDS | BLOCKS
+org.rusherhack.client.api.utils.registry.EntityTypeRegistry	2	ENTITY_TYPES | WILD_CARDS
+org.rusherhack.client.api.utils.registry.ItemRegistry	2	WILD_CARDS | ITEMS
+org.rusherhack.client.impl.A	7	MAGENTA | BOTTOM | RENDER | YELLOW | GREEN | CYAN | RED
+org.rusherhack.client.impl.F	1	CHAT
+org.rusherhack.client.impl.G	2	REAL_LIFE | TWELVE
+org.rusherhack.client.impl.J	3	BLACKLIST | WHITELIST | PLAYER
+org.rusherhack.client.impl.K	3	SIMILAR | ALL | OFF
+org.rusherhack.client.impl.L	2	DYNAMIC | STATIC
+org.rusherhack.client.impl.Q	1	DEFAULT
+org.rusherhack.client.impl.T	8	ALTERNATE | JTqYOTsRx | YPmAuaxFi | INSTANCE | EXPLODE | INSTANT | MGxQtVi | XMmYrQx
+org.rusherhack.client.impl.W	3	JUMP | AIM | OFF
+org.rusherhack.client.impl.X	3	FRAGMENT | INSTANCE | CLIENT
+org.rusherhack.client.impl.a	2	EkpEnieks | COMBAT
+org.rusherhack.client.impl.b	2	NORMAL | RENDER
+org.rusherhack.client.impl.events.game.render.Ճ	8	POTION_EFFECTS_INVENTORY | TOAST_NOTIFICATION | POTION_EFFECTS | SCREEN_EFFECT | BOSS_HEALTH | SCOREBOARD | CROSSHAIR | TEXTURE
+org.rusherhack.client.impl.events.game.Ŭ	1	PRE
+org.rusherhack.client.impl.events.game.ɇ	2	RAINSNOW | THUNDER
+org.rusherhack.client.impl.events.game.ʳ	3	ENTITY | BLOCK | WATER
+org.rusherhack.client.impl.events.game.մ	1	PRE
+org.rusherhack.client.impl.f	2	WHITELIST | ALL
+org.rusherhack.client.impl.j	4	MOVEMENT | NEW_GRIM | GRIM | JUMP
+org.rusherhack.client.impl.m	3	UNTIL_MOVE | ACTIVE | MACRO
+org.rusherhack.client.impl.render.PipelineManager	8	OUTLINE_COLOR_VERTEX_ATTRIBUTE_ELEMENT | LOCAL_COORD_VERTEX_ATTRIBUTE_ELEMENT | DIMENSIONS_VERTEX_ATTRIBUTE_ELEMENT | RADIUS_VERTEX_ATTRIBUTE_ELEMENT | NO_DEPTH_TEST | TRANSLUCENT | LINE_WIDTH | FRAGMENT
+org.rusherhack.client.impl.render.Į	2	LEQUAL_DEPTH_TEST | NO_DEPTH_TEST
+org.rusherhack.client.impl.render.ű	1	FT_ENCODING_UNICODE
+org.rusherhack.client.impl.render.Ț	8	VALUE_FRACTIONALMETRICS_ON | VALUE_TEXT_ANTIALIAS_ON | KEY_FRACTIONALMETRICS | KEY_TEXT_ANTIALIASING | VALUE_RENDER_QUALITY | VALUE_ANTIALIAS_ON | KEY_ANTIALIASING | KEY_RENDERING
+org.rusherhack.client.impl.render.ɭ	2	CLAMP_TO_EDGE | LINEAR
+org.rusherhack.client.impl.render.ԣ	5	KEY_STROKE_CONTROL | VALUE_ANTIALIAS_ON | VALUE_STROKE_PURE | KEY_ANTIALIASING | UTF_8
+org.rusherhack.client.impl.s	1	MISC
+org.rusherhack.client.impl.v	3	CONFIG_DIRECTORY | RENDER | CYAN
+org.rusherhack.client.impl.x	1	MISC
+org.rusherhack.client.impl.y	3	PARTICLE | NORMAL | SOUND
+org.rusherhack.client.impl.ª	4	VANILLA | PEARL | DOOR | SAND
+org.rusherhack.client.impl.µ	2	WHITELIST | MISC
+org.rusherhack.client.impl.º	1	ExeKq
+org.rusherhack.client.impl.Á	1	MINUTES
+org.rusherhack.client.impl.Â	1	COMBAT
+org.rusherhack.client.impl.Æ	2	INSTANCE | PLAYER
+org.rusherhack.client.impl.Ç	1	SINE_PULSE
+org.rusherhack.client.impl.È	2	MOVEMENT | Tjbel
+org.rusherhack.client.impl.Ê	3	BUBBLE | REPEL | WHITE
+org.rusherhack.client.impl.Ì	3	BOTTOM | ABOVE | TOP
+org.rusherhack.client.impl.Î	8	EXTERNAL | MOVEMENT | CLIENT | COMBAT | PLAYER | RENDER | WORLD | CHAT
+org.rusherhack.client.impl.Ð	3	BLACKLIST | WHITELIST | ALL
+org.rusherhack.client.impl.Ú	2	ACTIVE | MACRO
+org.rusherhack.client.impl.Û	2	SHORT | LONG
+org.rusherhack.client.impl.Ü	2	NORMAL | TIMER
+org.rusherhack.client.impl.Ý	7	CUSTOM | NORMAL | RENDER | STATIC | SVbRs | CYAN | FILL
+org.rusherhack.client.impl.Þ	1	MISC
+org.rusherhack.client.impl.ë	4	Vbjcau | Dkkku | WHITE | CHAT
+org.rusherhack.client.impl.í	2	BARITONE | NORMAL
+org.rusherhack.client.impl.ï	1	DROP
+org.rusherhack.client.impl.ð	4	BEZIER_CURVE | LINEAR | BLACK | WHITE
+org.rusherhack.client.impl.ñ	1	WORLD
+org.rusherhack.client.impl.õ	2	BLACKLIST | WHITELIST
+org.rusherhack.client.impl.ø	1	MISC
+org.rusherhack.client.impl.ù	1	RENDER
+org.rusherhack.client.impl.ú	1	CLIENT
+org.rusherhack.client.impl.Ā	1	POST
+org.rusherhack.client.impl.ă	2	RENDER | CYAN
+org.rusherhack.client.impl.Ą	2	NORMAL | WEIRD
+org.rusherhack.client.impl.ĉ	4	SEQUENTIAL | ALTERNATE | INSTANT | VANILLA
+org.rusherhack.client.impl.Č	1	RENDER
+org.rusherhack.client.impl.Ď	4	TOP_RIGHT | BRACKETS | CLIENT | NORMAL
+org.rusherhack.client.impl.Đ	3	CLOSEST | NEWEST | OLDEST
+org.rusherhack.client.impl.đ	3	BLACKLIST | WHITELIST | MISC
+org.rusherhack.client.impl.Ē	1	MISC
+org.rusherhack.client.impl.Ĕ	1	LONG
+org.rusherhack.client.impl.ĝ	1	RENDER
+org.rusherhack.client.impl.Ġ	2	EXPLODE | PLACE
+org.rusherhack.client.impl.ġ	5	NEW_GRIM | PACKET | LEGIT | ANTI | GRIM
+org.rusherhack.client.impl.Ħ	3	RENDER | STATIC | CYAN
+org.rusherhack.client.impl.ħ	1	MOVEMENT
+org.rusherhack.client.impl.Į	2	RIGHT | LEFT
+org.rusherhack.client.impl.Ĳ	3	BRACKETS | NORMAL | OFF
+org.rusherhack.client.impl.ĵ	1	MISC
+org.rusherhack.client.impl.Ŀ	4	DYNAMIC | OUTLINE | RENDER | CYAN
+org.rusherhack.client.impl.ŀ	2	INSTANT | WORLD
+org.rusherhack.client.impl.Ń	4	CUSTOM | PLAYER | VOID | SKY
+org.rusherhack.client.impl.Ň	1	CHAT
+org.rusherhack.client.impl.Ő	8	ORANGE | RENDER | YELLOW | GREEN | BLUE | PINK | VOID | RED
+org.rusherhack.client.impl.Œ	3	BLACKLIST | WHITELIST | TARGETS
+org.rusherhack.client.impl.œ	3	NHACK | CHAT | QIxC
+org.rusherhack.client.impl.Ŕ	1	PRE
+org.rusherhack.client.impl.Ś	1	RIGHT
+org.rusherhack.client.impl.ŝ	4	BEZIER_CURVE | VERTICAL | BLACK | CVC
+org.rusherhack.client.impl.Ş	1	PLAYER
+org.rusherhack.client.impl.ş	1	CHAT
+org.rusherhack.client.impl.Ŧ	8	GRADIENT | DEFAULT | MAGENTA | RAINBOW | CLIENT | ORANGE | YELLOW | GREEN
+org.rusherhack.client.impl.ŧ	8	MORSE_CODE | BRAILLE | CLASSIC | REVERSE | NHACK | DERP | L33T | MD5
+org.rusherhack.client.impl.Ū	2	COMBAT | MACRO
+org.rusherhack.client.impl.ū	2	BOTTOM | TOP
+org.rusherhack.client.impl.Ů	1	CLIENT
+org.rusherhack.client.impl.ů	2	TOP_LEFT | SECONDS
+org.rusherhack.client.impl.Ű	8	PITCH_PILOT | MULTIPLIER | FIREWORK | INSTANCE | MOVEMENT | CONTROL | DYNAMIC | BOUNCE
+org.rusherhack.client.impl.ű	3	AGGRAVATE | AVOID | OFF
+org.rusherhack.client.impl.ų	1	STEAL
+org.rusherhack.client.impl.Ŵ	2	BOTTOM | TOP
+org.rusherhack.client.impl.ŵ	2	VANILLA | NCP
+org.rusherhack.client.impl.ź	1	REQUEST_PAUSE
+org.rusherhack.client.impl.Ż	3	PULLING | PUTTING | IDLING
+org.rusherhack.client.impl.Ž	1	WORLD
+org.rusherhack.client.impl.ƀ	1	CLIENT
+org.rusherhack.client.impl.ƃ	2	INFINITE | NORMAL
+org.rusherhack.client.impl.Ɗ	3	BLACKLIST | WHITELIST | ALL
+org.rusherhack.client.impl.Ƌ	3	FIRST_PERSON | THIRD_PERSON | DYNAMIC
+org.rusherhack.client.impl.ƌ	4	MIkGkC | MISC | RIiC | USrV
+org.rusherhack.client.impl.ƍ	4	COMMA_SEPARATOR_COMPONENT | BOTTOM_LEFT | SEPARATED | ZHZV
+org.rusherhack.client.impl.Ɛ	8	INSTANCE | NORMAL | OLDEST | PACKET | STATIC | GREEN | WORLD | ALL
+org.rusherhack.client.impl.Ɠ	2	POST | PRE
+org.rusherhack.client.impl.ƙ	3	BLACKLIST | WHITELIST | ALL
+org.rusherhack.client.impl.Ɯ	2	FORTUNE | PLAYER
+org.rusherhack.client.impl.Ɲ	1	CHAT
+org.rusherhack.client.impl.Ơ	2	CREATIVE | NORMAL
+org.rusherhack.client.impl.Ƥ	4	LINEAR | CHAT | OFF | RED
+org.rusherhack.client.impl.ƭ	8	FftkutsmhjDlbgl | FhsaujfpbSoai | Ghjsenjbvt | FqskEhhgl | INSTANCE | CRYSTAL | COMBAT | HEALTH
+org.rusherhack.client.impl.Ư	2	REMOVE | FLY
+org.rusherhack.client.impl.Ʊ	1	E7F
+org.rusherhack.client.impl.Ƴ	3	OUTLINE | LINES | FILL
+org.rusherhack.client.impl.ƶ	3	IGNORE | CHAT | HIDE
+org.rusherhack.client.impl.Ƹ	1	WORLD
+org.rusherhack.client.impl.ƿ	4	DOLPHIN | BOUNCY | STRICT | SOLID
+org.rusherhack.client.impl.ǆ	1	CLIENT
+org.rusherhack.client.impl.ǌ	2	NORMAL | PACKET
+org.rusherhack.client.impl.ǎ	3	PLAYER | GREEN | RED
+org.rusherhack.client.impl.Ǒ	8	RENDER | SHADER | STATIC | GREEN | IMAGE | QUADS | CSGO | FLAT
+org.rusherhack.client.impl.ǒ	2	SILKTOUCH | FORTUNE
+org.rusherhack.client.impl.ǔ	3	BLACKLIST | WHITELIST | ALL
+org.rusherhack.client.impl.ǖ	7	PITCH_PILOT | FIREWORK | CONTROL | BOUNCE | PACKET | BOOST | OFF
+org.rusherhack.client.impl.ǜ	1	OUT
+org.rusherhack.client.impl.ǟ	2	DYNAMIC | STATIC
+org.rusherhack.client.impl.Ǡ	1	CHAT
+org.rusherhack.client.impl.Ǫ	2	MACRO | AUTO
+org.rusherhack.client.impl.ǰ	5	MULTIPLIER | VANILLA | COMBAT | ANGLE | TICK
+org.rusherhack.client.impl.Ǳ	1	ZHYL
+org.rusherhack.client.impl.ǵ	1	LOGO
+org.rusherhack.client.impl.Ǹ	3	LOWER_CASE | UPPER_CASE | NORMAL
+org.rusherhack.client.impl.ǹ	2	BARITONE | NORMAL
+org.rusherhack.client.impl.ǽ	1	FILL
+org.rusherhack.client.impl.ȁ	2	DELAY | SPOOF
+org.rusherhack.client.impl.ȃ	2	HEALTH | NORMAL
+org.rusherhack.client.impl.Ȋ	2	RENDER | STACK
+org.rusherhack.client.impl.ȍ	3	BOTH | CHAT | HUD
+org.rusherhack.client.impl.ȕ	3	GRIM | NCP | OFF
+org.rusherhack.client.impl.Ȗ	3	LINEAR | RENDER | HOLD
+org.rusherhack.client.impl.ȗ	3	FURTHEST | HIGHEST | LOWEST
+org.rusherhack.client.impl.Ș	8	WerwbFfvnphjb | ChhcaiEwtkat | RjsmkBrhk | Gokuqt | HEALTH | HUNGER | PLAYER | Vbprvi
+org.rusherhack.client.impl.ț	2	INSTANCE | CLIENT
+org.rusherhack.client.impl.ȟ	1	COMBAT
+org.rusherhack.client.impl.ȡ	4	BOTTOM | RIGHT | LEFT | TOP
+org.rusherhack.client.impl.Ȧ	3	PERCENTAGE | WHOLE | OFF
+org.rusherhack.client.impl.ȩ	3	CONFIG_DIRECTORY | IN_ORDER | CHAT
+org.rusherhack.client.impl.Ȫ	5	GROUND_STRAFE | ON_GROUND | VANILLA | ENTITY | STRAFE
+org.rusherhack.client.impl.Ȭ	4	STEAL | DROP | FILL | OFF
+org.rusherhack.client.impl.ȭ	3	NEW_GRIM | VANILLA | NCP
+org.rusherhack.client.impl.Ȯ	2	INSTANT | NORMAL
+org.rusherhack.client.impl.Ȱ	2	RIGHT | LEFT
+org.rusherhack.client.impl.Ȳ	6	VANILLA | ACTIVE | COMBAT | MACRO | CYAN | OFF
+org.rusherhack.client.impl.ȴ	3	CUSTOM | LOGO | LONG
+org.rusherhack.client.impl.ȶ	5	REVERSE | STUTTER | CUSTOM | DOWN | OFF
+org.rusherhack.client.impl.ȼ	2	PLAYER | GREEN
+org.rusherhack.client.impl.Ɂ	2	NORMAL | PACKET
+org.rusherhack.client.impl.ɂ	8	SELECTIVE | WHITELIST | SURVIVAL | CLOSEST | NORMAL | WORLD | LEFT | RED
+org.rusherhack.client.impl.Ɉ	2	WHITE | WORLD
+org.rusherhack.client.impl.ɉ	2	NORMAL | PLAYER
+org.rusherhack.client.impl.ɑ	8	JTqYOTsRx | VANILLA | YZhWqPn | ACTIVE | COMBAT | NExPy | OTsRx | YPqTd
+org.rusherhack.client.impl.ɓ	7	CUSTOM | JITTER | Oyksw | DOWN | MISC | SPIN | OFF
+org.rusherhack.client.impl.ɘ	3	HEALTH | HUNGER | BOTH
+org.rusherhack.client.impl.ɟ	3	PULL | OFF | PUT
+org.rusherhack.client.impl.ɡ	1	HPM
+org.rusherhack.client.impl.ɣ	2	WHITE | OFF
+org.rusherhack.client.impl.ɥ	1	MISC
+org.rusherhack.client.impl.ɯ	5	VANILLA | ACTIVE | COMBAT | NORMAL | CYAN
+org.rusherhack.client.impl.ɱ	2	THREE_DIMENSIONAL | TWO_DIMENSIONAL
+org.rusherhack.client.impl.ɲ	1	MOVEMENT
+org.rusherhack.client.impl.ɶ	6	SlukrcoAipnpnat | CONTINUOUS | ErphInjb | PLAYER | Wpmsgo | FEET
+org.rusherhack.client.impl.ɹ	8	PIPJmiadeupt | Dkhvcmiesat | Amuapkuot | Sluatlhhc | Bjbinat | COMBAT | Ejkrjs | Thvsek
+org.rusherhack.client.impl.ɺ	3	STATIC | SLIDE | FADE
+org.rusherhack.client.impl.ɻ	4	MOVEMENT | NORMAL | RprYyg | Vsyxxk
+org.rusherhack.client.impl.ɼ	1	MISC
+org.rusherhack.client.impl.ɾ	2	VbekHnbb | WORLD
+org.rusherhack.client.impl.ʂ	2	UPLOAD | COPY
+org.rusherhack.client.impl.ʉ	2	STACK | HIDE
+org.rusherhack.client.impl.ʐ	4	ADVENTURE | SPECTATOR | CREATIVE | SURVIVAL
+org.rusherhack.client.impl.ʒ	4	NEW_GRIM | VANILLA | GRIM | NCP
+org.rusherhack.client.impl.ʕ	3	MOVEMENT | NORMAL | YPqTd
+org.rusherhack.client.impl.ʖ	3	EXPLODE | EXPAND | OFF
+org.rusherhack.client.impl.ʗ	1	ALPHA
+org.rusherhack.client.impl.ʘ	2	ACTIVE | MACRO
+org.rusherhack.client.impl.ʙ	4	FRIENDS | LENGTH | NORMAL | PING
+org.rusherhack.client.impl.ʜ	2	INSTANCE | RENDER
+org.rusherhack.client.impl.ʝ	4	THIRD_PERSON | EASE_OUT | RENDER | HOLD
+org.rusherhack.client.impl.ʟ	5	ON_GROUND | MOVEMENT | VANILLA | ENTITY | STRAFE
+org.rusherhack.client.impl.ʡ	2	CUSTOM | STATIC
+org.rusherhack.client.impl.ʣ	1	MOVEMENT
+org.rusherhack.client.impl.ʤ	2	NORMAL | PLAYER
+org.rusherhack.client.impl.ʧ	2	EsJsT | GxB
+org.rusherhack.client.impl.ʪ	2	RENDER | RED
+org.rusherhack.client.impl.ʫ	5	WARNING | DEBUG | ERROR | HINT | INFO
+org.rusherhack.client.impl.ʬ	1	MOVEMENT
+org.rusherhack.client.impl.ʰ	6	SIDEWAYS | REVERSE | CUSTOM | JITTER | SPIN | OFF
+org.rusherhack.client.impl.ʳ	3	UNTIL_MOVE | ACTIVE | MACRO
+org.rusherhack.client.impl.ʷ	1	PLAYER
+org.rusherhack.client.impl.ˡ	1	MOVEMENT
+org.rusherhack.client.impl.Ͱ	3	DYNAMIC | RENDER | CYAN
+org.rusherhack.client.impl.ͱ	2	MISC | ALL
+org.rusherhack.client.impl.ͷ	2	ZmPsSrYyPo | SrYyPo
+org.rusherhack.client.impl.ͽ	3	ADVANCED | CLIENT | BASIC
+org.rusherhack.client.impl.Ό	4	NEW_GRIM | VANILLA | GRIM | JUMP
+org.rusherhack.client.impl.Ύ	4	CRAPPLE | CRYSTAL | GAPPLE | SHIELD
+org.rusherhack.client.impl.Ώ	2	INSTANCE | COMBAT
+org.rusherhack.client.impl.Β	1	COMBAT
+org.rusherhack.client.impl.Ε	1	WORLD
+org.rusherhack.client.impl.Ζ	2	MOVEMENT | NEW_GRIM
+org.rusherhack.client.impl.Θ	2	WHITE | CYAN
+org.rusherhack.client.impl.Ι	3	HORIZONTAL | DOWN | OFF
+org.rusherhack.client.impl.Ο	2	TICK_LENGTH | TICKS
+org.rusherhack.client.impl.Ϋ	2	CHAT | RED
+org.rusherhack.client.impl.ΰ	2	CREATIVE | SURVIVAL
+org.rusherhack.client.impl.α	2	PLAYER | REMOVE
+org.rusherhack.client.impl.γ	1	OFF
+org.rusherhack.client.impl.ε	2	SEQUENTIAL | VANILLA
+org.rusherhack.client.impl.η	1	LINEAR
+org.rusherhack.client.impl.θ	3	NORMAL | STRICT | OFF
+org.rusherhack.client.impl.λ	2	BLACKLIST | WHITELIST
+org.rusherhack.client.impl.μ	1	CLIENT
+org.rusherhack.client.impl.ν	3	INSTANCE | PLAYER | PEARL
+org.rusherhack.client.impl.ρ	1	CLIENT
+org.rusherhack.client.impl.φ	3	COORDS | WORLD | CYAN
+org.rusherhack.client.impl.ώ	2	HORIZONTAL | VERTICAL
+org.rusherhack.client.impl.Ϗ	3	MOVEMENT | POST | NCP
+org.rusherhack.client.impl.ϓ	2	RIGHT | LEFT
+org.rusherhack.client.impl.Ϙ	2	ADVANCED | BASIC
+org.rusherhack.client.impl.Ϛ	3	PLAYER | VOID | SKY
+org.rusherhack.client.impl.Ϟ	4	ALPHA | GREEN | BLUE | RED
+org.rusherhack.client.impl.ϟ	2	CONTINUOUS | FEET
+org.rusherhack.client.impl.ϡ	3	LOWEST | WORLD | CYAN
+org.rusherhack.client.impl.Ϣ	1	MOVEMENT
+org.rusherhack.client.impl.ϣ	3	RELATIONS | DYNAMIC | STATIC
+org.rusherhack.client.impl.Ϧ	2	DEBUG | CSGO
+org.rusherhack.client.impl.ϧ	3	DISABLED | ENABLED | NONE
+org.rusherhack.client.impl.Ϩ	4	DELAY | SPOOF | MISC | OUT
+org.rusherhack.client.impl.Ϭ	3	BLACKLIST | WHITELIST | ALL
+org.rusherhack.client.impl.Ϯ	2	MOVEMENT | GRIM
+org.rusherhack.client.impl.ϱ	1	PLAYER
+org.rusherhack.client.impl.ϳ	3	SELECTIVE | WHITELIST | ALL
+org.rusherhack.client.impl.ϸ	3	IkAkugbVhpfpb | NORMAL | MISC
+org.rusherhack.client.impl.Ѐ	5	OInRQIxC | IDLING | EXACT | MISC | PUT
+org.rusherhack.client.impl.Ё	3	LINES | DOTS | FLAT
+org.rusherhack.client.impl.Є	1	PLAYER
+org.rusherhack.client.impl.І	1	PLAYER
+org.rusherhack.client.impl.Ї	3	LIQUID_MOTION | PALETTE | ORES
+org.rusherhack.client.impl.Ќ	1	COMBAT
+org.rusherhack.client.impl.Ў	1	WORLD
+org.rusherhack.client.impl.Г	3	PLAYERS | HOLES | SELF
+org.rusherhack.client.impl.Е	3	COMBAT | PACKET | DELAY
+org.rusherhack.client.impl.Й	2	MOVEMENT | PHXTpSqB
+org.rusherhack.client.impl.Н	1	LINEAR
+org.rusherhack.client.impl.П	1	TOP_LEFT
+org.rusherhack.client.impl.С	4	BUBBLE | NORMAL | REPEL | GRAB
+org.rusherhack.client.impl.Ф	2	COMBAT | OFF
+org.rusherhack.client.impl.Ч	3	CIRCLE | CLIENT | OFF
+org.rusherhack.client.impl.Ъ	3	HORIZONTAL | PLAYER | CYAN
+org.rusherhack.client.impl.Ы	3	DIRECTION | CIRCLE | OFF
+org.rusherhack.client.impl.Э	2	MULTIPLIER | TICK
+org.rusherhack.client.impl.а	3	COLOR | EXACT | ITEM
+org.rusherhack.client.impl.г	3	SEQUENTIAL | INSTANT | VANILLA
+org.rusherhack.client.impl.й	2	SEQUENTIAL | VANILLA
+org.rusherhack.client.impl.к	3	BOTH | BPS | KMH
+org.rusherhack.client.impl.м	4	MOTION | PACKET | DELAY | JUMP
+org.rusherhack.client.impl.п	5	DISTANCE_FURTHEST | DISTANCE_CLOSEST | LEXICOGRAPHICAL | ALPHABETICAL | NONE
+org.rusherhack.client.impl.р	1	EQHBL
+org.rusherhack.client.impl.с	2	MOVEMENT | GLIDE
+org.rusherhack.client.impl.т	2	DYNAMIC | SOLID
+org.rusherhack.client.impl.у	1	MOVEMENT
+org.rusherhack.client.impl.х	1	RIGHT
+org.rusherhack.client.impl.ц	1	PLAYER
+org.rusherhack.client.impl.ш	8	PALETTE | CUSTOM | GREEN | WORLD | GRAY | QIxC | VOID | RED
+org.rusherhack.client.impl.щ	3	SLIDE_RIGHT | SLIDE_UP | OFF
+org.rusherhack.client.impl.ы	2	BLACKLIST | WHITELIST
+org.rusherhack.client.impl.ь	1	MISC
+org.rusherhack.client.impl.я	3	BLACKLIST | WHITELIST | COMBAT
+org.rusherhack.client.impl.ѐ	3	BOBBLE | GLIDE | DOWN
+org.rusherhack.client.impl.ѓ	2	ARROW | CHAT
+org.rusherhack.client.impl.є	3	CHAT | HUD | OFF
+org.rusherhack.client.impl.ѕ	3	BODY | FEET | HEAD
+org.rusherhack.client.impl.ј	1	CLIENT
+org.rusherhack.client.impl.ќ	2	LINES | QUADS
+org.rusherhack.client.impl.џ	3	DISTANCE | HEALTH | ANGLE
+org.rusherhack.client.impl.ѡ	1	MISC
+org.rusherhack.client.impl.ѭ	4	MIkGkC | NORMAL | WCvAwR | WORLD
+org.rusherhack.client.impl.Ѯ	2	Qtaujfib | Bumbjc
+org.rusherhack.client.impl.Ѱ	1	BELOW
+org.rusherhack.client.impl.ѱ	3	NORMAL | CYAN | MISC
+org.rusherhack.client.impl.Ѻ	2	TOGGLE | HOLD
+org.rusherhack.client.impl.Ѿ	1	WORLD
+org.rusherhack.client.impl.Ҁ	4	WORLD | CYAN | AQk | WTv
+org.rusherhack.client.impl.ҁ	8	WHITELIST | STEAL | CYAN | DROP | FILL | MISC | ALL | OFF
+org.rusherhack.client.impl.Ғ	3	IN_OUT | STATIC | OUT
+org.rusherhack.client.impl.җ	5	THREE_DIMENSIONAL | DISTANCE | FHsYwHa | RENDER | FEET
+org.rusherhack.client.impl.Ҙ	4	COORDS | RENDER | WHITE | RED
+org.rusherhack.client.impl.Ҝ	5	VANILLA | ACTIVE | COMBAT | HOLES | CYAN
+org.rusherhack.client.impl.ҟ	2	FpsedoTtbac | COMBAT
+org.rusherhack.client.impl.Ҡ	1	RIGHT
+org.rusherhack.client.impl.Ң	3	Iumrpcz | Czqmsw | PLAYER
+org.rusherhack.client.impl.ҥ	2	SEQUENTIAL | VANILLA
+org.rusherhack.client.impl.ҧ	3	MULTIPLIER | GRIM3_OLD | GRIM3
+org.rusherhack.client.impl.Ҩ	2	TOGGLE | HOLD
+org.rusherhack.client.impl.ұ	1	TICKS
+org.rusherhack.client.impl.Ҳ	3	TWENTY_FOUR | CUSTOM | TWELVE
+org.rusherhack.client.impl.ҳ	2	NORMAL | FILL
+org.rusherhack.client.impl.ҵ	3	NORMAL | PLAYER | QIxC
+org.rusherhack.client.impl.Ҷ	2	GRADIENT | RAINBOW
+org.rusherhack.client.impl.Ҿ	3	DISTANCE | COORDS | NONE
+org.rusherhack.client.impl.ҿ	2	BOTTOM | TOP
+org.rusherhack.client.impl.Ӂ	1	RENDER
+org.rusherhack.client.impl.ӄ	3	FULL | CUT | OFF
+org.rusherhack.client.impl.ӌ	8	CROSSHAIR_PRIORITY | ENTITIES_BLOCKING | OUT_OF_WALL_RANGE | ABOVE_NOT_EMPTY | DAMAGE_PRIORITY | INVALID_BLOCK | INVALID_FACES | DAMAGE_RATIO
+org.rusherhack.client.impl.ӑ	2	PERCENTAGE | OFF
+org.rusherhack.client.impl.ӕ	1	BPS
+org.rusherhack.client.impl.ӗ	2	HORIZONTAL | VERTICAL
+org.rusherhack.client.impl.ә	2	MOVEMENT | NEW_GRIM
+org.rusherhack.client.impl.Ӟ	3	LEXICOGRAPHICAL | TARGETS | ALL
+org.rusherhack.client.impl.ӟ	3	CHAT | ALL | OFF
+org.rusherhack.client.impl.ӡ	3	Yqdzbiqs | MINUTES | CLIENT
+org.rusherhack.client.impl.ӥ	5	BOTTOM_RIGHT | BOTTOM_LEFT | TOP_CENTER | TOP_RIGHT | TOP_LEFT
+org.rusherhack.client.impl.ӧ	3	EXPOSED | MINIMAL | NORMAL
+org.rusherhack.client.impl.ӫ	1	NORMAL
+org.rusherhack.client.impl.ӭ	5	CONFIG_DIRECTORY | MINUTES | ABOVE | WHITE | MISC
+org.rusherhack.client.impl.Ӯ	3	Xpblul | Mqqwz | MISC
+org.rusherhack.client.impl.ӯ	2	SEQUENTIAL | VANILLA
+org.rusherhack.client.impl.Ӱ	3	GREEN | NONE | RED
+org.rusherhack.client.impl.Ӳ	2	LINEAR | TOP
+org.rusherhack.client.impl.ӳ	5	BLACKLIST | WHITELIST | WORLD | CYAN | OFF
+org.rusherhack.client.impl.ӿ	4	CLIENT | WHITE | HUD | OFF
+org.rusherhack.client.impl.ԁ	1	LIGHT_GRAY
+org.rusherhack.client.impl.Ԃ	1	RENDER
+org.rusherhack.client.impl.ԃ	4	DIFFERENTIATE | SEPARATED | COMBINED | OFF
+org.rusherhack.client.impl.ԍ	2	REAL_LIFE | IN_GAME
+org.rusherhack.client.impl.ԓ	3	Wbvqau | RIGHT | Iap
+org.rusherhack.client.impl.ԗ	3	CLOSEST | FASTEST | HIGHEST
+org.rusherhack.client.impl.Ԛ	8	QGuHTGrB | DYNAMIC | NGxOiU | OOqVpC | RENDER | STATIC | BELOW | BLACK
+org.rusherhack.client.impl.Ԝ	6	CRYSTAL_DISTANCE | DAMAGE_RATIO | DISTANCE | DAMAGE | HEALTH | ANGLE
+org.rusherhack.client.impl.Ԟ	1	CHAT
+org.rusherhack.client.impl.ԣ	3	BLACKLIST | WHITELIST | WORLD
+org.rusherhack.client.impl.Ԥ	1	PLAYER
+org.rusherhack.client.impl.ԥ	2	WORLD | OFF
+org.rusherhack.client.impl.Ա	1	INSTANCE
+org.rusherhack.client.impl.Բ	3	NORMAL | NUMBER | OFF
+org.rusherhack.client.impl.Գ	1	MISC
+org.rusherhack.client.impl.Ե	1	MISC
+org.rusherhack.client.impl.Ը	2	CREATIVE | MISC
+org.rusherhack.client.impl.Թ	1	CHAT
+org.rusherhack.client.impl.Լ	2	UPLOAD | MISC
+org.rusherhack.client.impl.Կ	2	FRIENDS | ALL
+org.rusherhack.client.impl.Ձ	2	RANDOM | ALL
+org.rusherhack.client.impl.Մ	3	VERTICAL | BOTTOM | BLACK
+org.rusherhack.client.impl.Ո	1	BOTTOM
+org.rusherhack.client.impl.Չ	4	ALPHA | GREEN | BLUE | RED
+org.rusherhack.client.impl.Ջ	1	COMBAT
+org.rusherhack.client.impl.Ռ	4	SHADER | IMAGE | CSGO | BOX
+org.rusherhack.client.impl.Վ	2	SWITCH | SWAP
+org.rusherhack.client.impl.Տ	1	WORLD
+org.rusherhack.client.impl.Ք	1	CLIENT
+org.rusherhack.client.impl.գ	1	PLAYER
+org.rusherhack.client.impl.է	3	DISTANCE | COORDS | NONE
+org.rusherhack.client.impl.լ	3	RENDER | FLAT | RED
+org.rusherhack.client.impl.ձ	1	WORLD
+org.rusherhack.client.impl.մ	1	OFF
+org.rusherhack.client.impl.ն	1	MISC
+org.rusherhack.client.impl.ո	2	IGNORE | HIDE
+org.rusherhack.client.impl.պ	3	RENDER | CSGO | CYAN
+org.rusherhack.client.impl.ջ	4	CURLY_BRACKETS | PARENTHESES | BRACKETS | ARROW
+org.rusherhack.client.impl.ս	1	MOVEMENT
+org.rusherhack.client.impl.փ	2	MOVEMENT | SOLID
+org.rusherhack.client.impl.ք	2	IN_ORDER | RANDOM
+org.rusherhack.client.ð	3	LIGHT_GRAY | BLUE | RED
+org.rusherhack.client.џ	1	YrRn
+org.rusherhack.core.animation.Animation	1	LINEAR
+org.rusherhack.core.animation.Easing	6	BEZIER_CURVE | EASE_IN_OUT | SINE_PULSE | EASE_OUT | EASE_IN | LINEAR
+org.rusherhack.core.command.AbstractCommand	1	feature.command.
+org.rusherhack.core.command.processing.CommandProcessor	1	TYPE
+org.rusherhack.core.event.stage.Stage	4	DEFAULT | POST | ALL | PRE
+org.rusherhack.core.event.subscribe.MethodSubscriber	1	TYPE
+org.rusherhack.core.event.subscribe.SubscriberBase	2	DEFAULT | ALL
+org.rusherhack.core.logging.ILog	2	INSTANCE | SEVERE
+org.rusherhack.core.logging.LogFormatter	1	INSTANCE
+org.rusherhack.core.logging.output.FileOutput	2	DATE_FORMAT | DAYS
+org.rusherhack.core.notification.NotificationType	5	WARNING | DEBUG | ERROR | HINT | INFO
+org.rusherhack.core.utils.ColorUtils	8	LIGHT_GRAY | COLOR_MAP | DARK_GRAY | HSBtoRGB | MAGENTA | ORANGE | YELLOW | BLACK
+org.rusherhack.core.utils.Pair	1	HZdPIc
+org.rusherhack.mixin.MixinHelper	8	RAINSNOW | THUNDER | ATTACK | DOUBLE | ENTITY | BLOCK | MOVE | POST
+org.rusherhack.mixin.duck.ExtBufferBuilder	4	GENERIC | COLOR | FLOAT | UBYTE
+org.rusherhack.mixin.Ĵ	7	OVERWORLD | INFINITE | NETHER | NORMAL | POST | END | PRE

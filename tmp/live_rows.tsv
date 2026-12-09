@@ -1,0 +1,3 @@
+# binary class	name	K	C   (K = the site constant, C = the method prologue XOR constant)
+org.rusherhack.client.api.feature.hud.ResizeableHudElement	28286	0x6896AE3908A66C3	0x41F014B1A371
+org.rusherhack.client.api.feature.hud.ResizeableHudElement	5127	0x6039B45707921CBB	0x41F014B1A371

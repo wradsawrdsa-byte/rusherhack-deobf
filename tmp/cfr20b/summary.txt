@@ -1,0 +1,542 @@
+Summary for tmp/stubs20b.jar
+Decompiled with CFR 0.152
+
+
+org.rusherhack.client.api.config.JsonConfiguration
+----------------------------
+
+read(org.rusherhack.core.serialize.ISerializable<?> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl76 : ALOAD - null : trying to set 0 previously set to 1
+write(org.rusherhack.core.serialize.ISerializable<?> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: non catch before exception catch block
+
+
+org.rusherhack.client.api.feature.hud.HudElement
+----------------------------
+
+setStartX(double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl24 : RETURN - null : trying to set 2 previously set to 4
+setStartY(double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl24 : RETURN - null : trying to set 2 previously set to 4
+getStartX()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl25 : DLOAD_3 - null : trying to set 3 previously set to 4
+calculateAlignment(org.rusherhack.client.api.feature.hud.HudElement )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl76 : INVOKESTATIC - null : trying to set 5 previously set to 8
+calculateAlignment(double double )
+  Unable to fully structure code
+  Could not resolve type clashes
+serialize()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl134 : ALOAD - null : trying to set 15 previously set to 10
+getStartY()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl25 : DLOAD_3 - null : trying to set 3 previously set to 4
+deserialize(com.google.gson.JsonElement )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl285 : ALOAD - null : trying to set 34 previously set to 26
+correctPosition(org.rusherhack.client.api.feature.hud.HudElement$Alignment org.rusherhack.client.api.feature.hud.HudElement$Alignment )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl431 : RETURN - null : trying to set 24 previously set to 26
+mouseMoved(double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl22 : RETURN - null : trying to set 1 previously set to 3
+render(org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl50 : ALOAD - null : trying to set 2 previously set to 3
+
+
+org.rusherhack.client.api.feature.hud.ListHudElement
+----------------------------
+
+tick()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl11 : INVOKESTATIC - null : trying to set 5 previously set to 2
+renderContent(org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl94 : ALOAD_1 - null : trying to set 1 previously set to 2
+<init>(java.lang.String boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl213 : ALOAD - null : trying to set 5 previously set to 6
+resort()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl18 : RETURN - null : trying to set 1 previously set to 2
+getComparator()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl21 : CHECKCAST - null : trying to set 1 previously set to 2
+renderList(org.rusherhack.client.api.render.RenderContext )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl71 : ALOAD - null : trying to set 21 previously set to 5
+
+
+org.rusherhack.client.api.feature.hud.ShortListHudElement
+----------------------------
+
+renderContent(org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl55 : ALOAD_1 - null : trying to set 10 previously set to 7
+
+
+org.rusherhack.client.api.ui.hud.HudHandlerBase
+----------------------------
+
+renderElement(org.rusherhack.client.api.feature.hud.HudElement org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl102 : ALOAD - null : trying to set 10 previously set to 11
+keyTyped(int int int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl40 : ILOAD_0 - null : trying to set 1 previously set to 2
+tick()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl18 : ALOAD - null : trying to set 1 previously set to 2
+render(org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl67 : ALOAD - null : trying to set 8 previously set to 9
+mouseMoved(double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl20 : ALOAD - null : trying to set 1 previously set to 2
+setDefaultPositions()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl18 : RETURN - null : trying to set 1 previously set to 2
+charTyped(char )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl36 : ILOAD_0 - null : trying to set 1 previously set to 2
+mouseScrolled(double double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl40 : ILOAD_0 - null : trying to set 2 previously set to 3
+renderPrimitiveHudElement(org.rusherhack.client.api.feature.hud.HudElement org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl139 : RETURN - null : trying to set 15 previously set to 16
+mouseClicked(double double int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl40 : ILOAD_0 - null : trying to set 2 previously set to 3
+initialize()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl18 : RETURN - null : trying to set 1 previously set to 2
+renderElements(org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl102 : INVOKESTATIC - null : trying to set 11 previously set to 8
+mouseReleased(double double int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl21 : ALOAD - null : trying to set 1 previously set to 2
+renderHudElement(org.rusherhack.client.api.feature.hud.HudElement org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl85 : INVOKESTATIC - null : trying to set 12 previously set to 13
+
+
+org.rusherhack.client.api.ui.window.view.SimpleView
+----------------------------
+
+getContentWidth()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl12 : ALOAD_0 - null : trying to set 5 previously set to 1
+getContentHeight()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl13 : INVOKESTATIC - null : trying to set 5 previously set to 2
+renderViewContent(double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl61 : INVOKESTATIC - null : trying to set 27 previously set to 5
+
+
+org.rusherhack.client.api.utils.objects.TextField
+----------------------------
+
+ȍ(net.minecraft.class_11908 int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl26 : RETURN - null : trying to set 0 previously set to 2
+N(int int boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl48 : ILOAD - null : trying to set 3 previously set to 2
+insertText(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl66 : ALOAD_1 - null : trying to set 3 previously set to 4
+deleteWords(int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl52 : INVOKESTATIC - null : trying to set 3 previously set to 4
+Ҩ(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl23 : ILOAD - null : trying to set 4 previously set to 2
+ʌ(char )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl34 : ICONST_1 - null : trying to set 0 previously set to 1
+deleteChars(int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl94 : RETURN - null : trying to set 2 previously set to 5
+moveCursorTo(int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl29 : ALOAD_1 - null : trying to set 1 previously set to 2
+t(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl26 : RETURN - null : trying to set 0 previously set to 1
+keyTyped(int int int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl245 : ICONST_1 - null : trying to set 7 previously set to 8
+
+
+org.rusherhack.client.impl.º
+----------------------------
+
+method_6033(float )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl133 : NEW - null : trying to set 3 previously set to 12
+
+
+org.rusherhack.client.impl.ù
+----------------------------
+
+L(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl188 : ALOAD - null : trying to set 9 previously set to 11
+ɘ(org.rusherhack.client.api.events.render.EventRender3D )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl147 : ALOAD - null : trying to set 16 previously set to 18
+
+
+org.rusherhack.client.impl.Ÿ
+----------------------------
+
+ȃ()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: non catch before exception catch block
+getResourceAsStream(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl18 : ALOAD_1 - null : trying to set 0 previously set to 1
+findResource(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl64 : ALOAD_1 - null : trying to set 2 previously set to 1
+getResource(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl18 : ALOAD_1 - null : trying to set 0 previously set to 1
+loadClass(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl18 : ALOAD_1 - null : trying to set 0 previously set to 1
+findClass(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl67 : ALOAD_0 - null : trying to set 2 previously set to 3
+
+
+org.rusherhack.client.impl.ț
+----------------------------
+
+ˀ(org.rusherhack.client.api.events.internal.EventBaritoneControl )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl76 : RETURN - null : trying to set 7 previously set to 8
+<init>()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl148 : ALOAD - null : trying to set 13 previously set to 3
+
+
+org.rusherhack.client.impl.ʟ
+----------------------------
+
+b()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl62 : DLOAD - null : trying to set 1 previously set to 3
+բ(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl140 : RETURN - null : trying to set 7 previously set to 9
+ʆ(org.rusherhack.client.api.events.network.EventPacket$Send )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl91 : RETURN - null : trying to set 3 previously set to 7
+lambda$onMotionUpdate$5(net.minecraft.class_1297 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl42 : ICONST_0 - null : trying to set 1 previously set to 2
+м(org.rusherhack.client.api.utils.objects.PlayerInput org.rusherhack.client.api.events.player.EventMove double )
+  Unable to fully structure code
+  Could not resolve type clashes
+ʸ(org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl95 : ICONST_5 - null : trying to set 6 previously set to 8
+onDisable()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl51 : RETURN - null : trying to set 2 previously set to 3
+ɪ(org.rusherhack.client.api.events.player.EventMove )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl428 : ALOAD - null : trying to set 28 previously set to 31
+м(org.rusherhack.client.api.events.client.EventTimerSpeed )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl21 : RETURN - null : trying to set 2 previously set to 3
+
+
+org.rusherhack.client.impl.ʫ
+----------------------------
+
+Ĩ(net.minecraft.class_2561 int net.minecraft.class_2583 int boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl16 : GETSTATIC - null : trying to set 0 previously set to 2
+<init>()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl167 : GETSTATIC - null : trying to set 6 previously set to 8
+ě(net.minecraft.class_2561 int net.minecraft.class_2583 int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl85 : RETURN - null : trying to set 0 previously set to 7
+δ(org.rusherhack.client.api.events.client.input.EventMouse$Key )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl35 : INVOKESTATIC - null : trying to set 10 previously set to 4
+Ɛ(org.rusherhack.client.api.events.render.EventRender2D )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl12 : IFNULL - null : trying to set 4 previously set to 2
+render(org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl39 : INVOKESTATIC - null : trying to set 10 previously set to 7
+ԕ(org.rusherhack.core.notification.type.Notification )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl43 : RETURN - null : trying to set 1 previously set to 2
+send(org.rusherhack.core.notification.NotificationType java.lang.String net.minecraft.class_2561 int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl361 : RETURN - null : trying to set 27 previously set to 28
+Ȁ(int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl81 : INVOKESTATIC - null : trying to set 15 previously set to 12
+
+
+org.rusherhack.client.impl.ʸ
+----------------------------
+
+getAsString(org.rusherhack.client.api.ui.window.view.ListView$Column )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl110 : ARETURN - null : trying to set 5 previously set to 6
+
+
+org.rusherhack.client.impl.γ
+----------------------------
+
+S()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl67 : ASTORE_0 - null : trying to set 6 previously set to 7
+getText()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl33 : ASTORE_0 - null : trying to set 4 previously set to 5
+
+
+org.rusherhack.client.impl.о
+----------------------------
+
+render(org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl119 : RETURN - null : trying to set 14 previously set to 15
+isHovered(double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl99 : ICONST_0 - null : trying to set 4 previously set to 6
+<init>(org.rusherhack.client.impl.Չ java.lang.String double double org.rusherhack.client.impl.Չ org.rusherhack.client.impl.Ǧ java.util.function.Function org.rusherhack.client.api.render.graphic.IGraphic )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.ӕ
+----------------------------
+
+Ⱦ(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl22 : CHECKCAST - null : trying to set 6 previously set to 2
+
+
+org.rusherhack.client.impl.render.Į
+----------------------------
+
+Ķ()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl36 : INVOKESPECIAL - null : trying to set 4 previously set to 5
+Ѳ()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: non catch before exception catch block
+
+
+org.rusherhack.core.command.CommandManager
+----------------------------
+
+createCommandData(org.rusherhack.core.command.AbstractCommand )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl18 : IFNULL - null : trying to set 4 previously set to 1
+getFeature(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl32 : ILOAD - null : trying to set 7 previously set to 6
+getCommandData(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl33 : ILOAD - null : trying to set 8 previously set to 7
+
+
+org.rusherhack.mixin.MixinHelper
+----------------------------
+
+onEntityFallOnBlock(net.minecraft.class_1297 net.minecraft.class_2248 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl35 : RETURN - null : trying to set 1 previously set to 5
+onEntityStep(net.minecraft.class_1297 double int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl35 : RETURN - null : trying to set 0 previously set to 1
+shouldTridentBoost()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl39 : ICONST_0 - null : trying to set 1 previously set to 3
+sendPacket(net.minecraft.class_2596<?> org.spongepowered.asm.mixin.injection.callback.CallbackInfo boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl64 : RETURN - null : trying to set 2 previously set to 3
+Ϯ(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Float> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl31 : RETURN - null : trying to set 3 previously set to 4
+spawnItemParticles(net.minecraft.class_1799 org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl26 : RETURN - null : trying to set 4 previously set to 5
+onScreenInit(net.minecraft.class_437 java.util.List<net.minecraft.class_4068> int boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl34 : RETURN - null : trying to set 0 previously set to 1
+getEndFlashState(net.minecraft.class_11743 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl36 : ALOAD_0 - null : trying to set 1 previously set to 3
+onContainerClose(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl27 : RETURN - null : trying to set 2 previously set to 3
+onRenderBeaconBeam(org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl20 : RETURN - null : trying to set 1 previously set to 2
+getTabListItemColor(net.minecraft.class_315 int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl44 : IRETURN - null : trying to set 4 previously set to 5
+onTick(int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl46 : INVOKESTATIC - null : trying to set 1 previously set to 2
+addParticle(net.minecraft.class_2394 double double double org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<net.minecraft.class_703> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl27 : RETURN - null : trying to set 2 previously set to 3
+getMapDecorations(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Iterable<net.minecraft.class_20>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl20 : RETURN - null : trying to set 1 previously set to 2
+onRenderTooltip(net.minecraft.class_332 java.util.List<net.minecraft.class_5684> int int net.minecraft.class_8000 int org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl32 : RETURN - null : trying to set 2 previously set to 3
+getBlockCollisionShape(net.minecraft.class_2338 net.minecraft.class_2680 net.minecraft.class_3726 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<net.minecraft.class_265> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl69 : RETURN - null : trying to set 2 previously set to 5
+multiTaskHook(int org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl88 : RETURN - null : trying to set 1 previously set to 2
+onHitBlock(net.minecraft.class_2338 net.minecraft.class_2350 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl53 : RETURN - null : trying to set 3 previously set to 4
+onCameraSetup(net.minecraft.class_4184 net.minecraft.class_1297 int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl52 : PUTSTATIC - null : trying to set 3 previously set to 4
+getMaxInventoryArmorSlotStackSize(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Integer> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl34 : RETURN - null : trying to set 3 previously set to 4
+preStupidArrowKeyShitInScreens(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl20 : RETURN - null : trying to set 1 previously set to 2
+onScreenshot(net.minecraft.class_1011 org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl21 : RETURN - null : trying to set 2 previously set to 3
+onEntityPushed(net.minecraft.class_1297 double double double org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl33 : RETURN - null : trying to set 3 previously set to 4
+getDayTime(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Long> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl23 : RETURN - null : trying to set 1 previously set to 3
+onRenderEntity(net.minecraft.class_1297 net.minecraft.class_10017 double double double net.minecraft.class_4587 net.minecraft.class_11659 org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl121 : ALOAD_0 - null : trying to set 3 previously set to 4
+onInteract(net.minecraft.class_1657 net.minecraft.class_1297 net.minecraft.class_3966 net.minecraft.class_1268 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<net.minecraft.class_1269> int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl127 : INVOKESTATIC - null : trying to set 11 previously set to 10
+getGlintColorModulator(org.joml.Vector4fc java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl50 : INVOKESTATIC - null : trying to set 3 previously set to 4
+onRenderEntityNametag(net.minecraft.class_1297 net.minecraft.class_2561 net.minecraft.class_4587 net.minecraft.class_11659 int org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl47 : ALOAD_0 - null : trying to set 2 previously set to 3
+getCameraEntityForPick(net.minecraft.class_310 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl34 : ALOAD_0 - null : trying to set 1 previously set to 2
+getPlayerSkin(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<net.minecraft.class_8685> net.minecraft.class_742 net.minecraft.class_640 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl31 : RETURN - null : trying to set 3 previously set to 5
+getEntityReach(double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl24 : LOOKUPSWITCH - null : trying to set 2 previously set to 4
+shouldRenderBlockFace(net.minecraft.class_2680 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl36 : RETURN - null : trying to set 1 previously set to 4
+onRenderScreenBackground(net.minecraft.class_437 net.minecraft.class_332 org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl24 : RETURN - null : trying to set 2 previously set to 3
+setBoatInput(net.minecraft.class_10255 boolean boolean org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl98 : RETURN - null : trying to set 5 previously set to 7
+getSwingSpeed(net.minecraft.class_1309 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Integer> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl69 : RETURN - null : trying to set 3 previously set to 8
+onRenderPanorama(net.minecraft.class_332 org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl21 : RETURN - null : trying to set 2 previously set to 3
+getPigInput(net.minecraft.class_1452 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<net.minecraft.class_243> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl64 : RETURN - null : trying to set 5 previously set to 8
+sendChatCommand(java.lang.String org.spongepowered.asm.mixin.injection.callback.CallbackInfo net.minecraft.class_634 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl23 : RETURN - null : trying to set 2 previously set to 3
+onMouseScroll(long double double org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl20 : RETURN - null : trying to set 2 previously set to 3
+getTabListPlayers(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.util.List<net.minecraft.class_640>> java.util.Comparator<net.minecraft.class_640> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl28 : RETURN - null : trying to set 1 previously set to 7
+addParticle(net.minecraft.class_703 double double double org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl26 : RETURN - null : trying to set 2 previously set to 3
+isKeyMappingDown(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> net.minecraft.class_304 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl32 : RETURN - null : trying to set 5 previously set to 7
+getPigPassenger(net.minecraft.class_1452 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<net.minecraft.class_1309> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl58 : RETURN - null : trying to set 5 previously set to 6
+mayInteractWithInventoryArmorSlot(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl36 : RETURN - null : trying to set 3 previously set to 4
+getFramerateLimit(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Integer> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl42 : RETURN - null : trying to set 2 previously set to 4
+getBlockShadeBrightness(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Float> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl28 : RETURN - null : trying to set 1 previously set to 2
+onRenderBlock(net.minecraft.class_2680 org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl46 : RETURN - null : trying to set 3 previously set to 4
+onTurn(net.minecraft.class_1297 double double org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl35 : RETURN - null : trying to set 3 previously set to 4
+onUpdateLightmapTexture(org.joml.Vector3f )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl40 : RETURN - null : trying to set 0 previously set to 4
+onBoatScale(net.minecraft.class_4587 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl20 : RETURN - null : trying to set 1 previously set to 2
+forcePlaceItemHook(net.minecraft.class_746 net.minecraft.class_1268 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl34 : ALOAD_1 - null : trying to set 2 previously set to 3
+onEntityAdd(int net.minecraft.class_1297 org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl28 : RETURN - null : trying to set 2 previously set to 3
+getBlockSpeedFactor(net.minecraft.class_2248 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Float> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl31 : RETURN - null : trying to set 5 previously set to 7
+onSetScreen(net.minecraft.class_437 org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl39 : INVOKESTATIC - null : trying to set 2 previously set to 3
+onMousePress(long int int int org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl30 : RETURN - null : trying to set 2 previously set to 3
+onRenderEntityMain(net.minecraft.class_1297 net.minecraft.class_10017 net.minecraft.class_4587 net.minecraft.class_11659 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl49 : FSTORE - null : trying to set 1 previously set to 2
+onRenderSignText(org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl20 : RETURN - null : trying to set 1 previously set to 2
+isPlayerPushedByFluid(net.minecraft.class_1657 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl38 : RETURN - null : trying to set 3 previously set to 4
+getLightmapBrightness(float )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl36 : FCONST_1 - null : trying to set 3 previously set to 4
+mayPlaceInShulkerSlot(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl27 : RETURN - null : trying to set 1 previously set to 2
+onPushOutOfBlocks(net.minecraft.class_746 org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl31 : RETURN - null : trying to set 3 previously set to 4
+postChatEdited(net.minecraft.class_342 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl36 : RETURN - null : trying to set 1 previously set to 2
+sendChatMessage(java.lang.String org.spongepowered.asm.mixin.injection.callback.CallbackInfo net.minecraft.class_634 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl114 : RETURN - null : trying to set 7 previously set to 10
+getBlockEntityViewDistance(int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl40 : ILOAD_0 - null : trying to set 1 previously set to 3
+onRenderHands(float net.minecraft.class_4587 net.minecraft.class_11659 net.minecraft.class_746 int org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl38 : ALOAD_0 - null : trying to set 2 previously set to 3
+o()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl47 : ICONST_0 - null : trying to set 1 previously set to 3
+decorateName(net.minecraft.class_640 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<net.minecraft.class_2561> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl35 : CHECKCAST - null : trying to set 3 previously set to 4
+onClearChatMessages(org.spongepowered.asm.mixin.injection.callback.CallbackInfo boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl45 : RETURN - null : trying to set 3 previously set to 4
+onReleaseKey(net.minecraft.class_304 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl60 : ALOAD_0 - null : trying to set 2 previously set to 3
+getCameraDistance(net.minecraft.class_4184 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Float> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl30 : RETURN - null : trying to set 4 previously set to 5
+setBlockEntityRenderStateBlockEntity(net.minecraft.class_11954 net.minecraft.class_2586 float )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl35 : RETURN - null : trying to set 0 previously set to 3
+Ɖ(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Integer> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl101 : RETURN - null : trying to set 8 previously set to 6
+onPlayerMove(net.minecraft.class_746 net.minecraft.class_243 int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl56 : INVOKESTATIC - null : trying to set 3 previously set to 4
+getBlockFriction(net.minecraft.class_2248 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Float> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl31 : RETURN - null : trying to set 5 previously set to 7
+onRenderTablistPingIcon(net.minecraft.class_332 int int net.minecraft.class_640 org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl51 : ISTORE_0 - null : trying to set 7 previously set to 8
+ӆ(net.minecraft.class_1937 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl29 : ICONST_1 - null : trying to set 1 previously set to 2
+onReleaseUseItem(org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl20 : RETURN - null : trying to set 2 previously set to 3
+ō(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Integer> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl36 : RETURN - null : trying to set 3 previously set to 4
+onRenderBlockEntity(net.minecraft.class_2586 net.minecraft.class_11954 net.minecraft.class_4587 net.minecraft.class_11659 int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl27 : FSTORE - null : trying to set 1 previously set to 2
+isElytraFlying(net.minecraft.class_1309 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl78 : RETURN - null : trying to set 6 previously set to 8
+onRenderArmorLayer(org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl20 : RETURN - null : trying to set 2 previously set to 3
+Ĭ(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl22 : RETURN - null : trying to set 0 previously set to 3
+canStartSprintingWhileElytraFlying(boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl24 : ICONST_1 - null : trying to set 0 previously set to 1
+getChatLineLimit(int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl34 : ILOAD_0 - null : trying to set 0 previously set to 1
+onPlayerTick(net.minecraft.class_746 int org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl143 : RETURN - null : trying to set 12 previously set to 16
+getCameraEntity(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl48 : ARETURN - null : trying to set 2 previously set to 3
+onHealthUpdate(float )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl15 : RETURN - null : trying to set 0 previously set to 1
+onDamageBlock(net.minecraft.class_2338 net.minecraft.class_2350 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl50 : RETURN - null : trying to set 3 previously set to 4
+onDisconnect(int org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl38 : RETURN - null : trying to set 2 previously set to 3
+onAddMessage(net.minecraft.class_2561 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl29 : INVOKESTATIC - null : trying to set 2 previously set to 3
+onRenderItemSlot(net.minecraft.class_332 net.minecraft.class_1735 int org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl29 : RETURN - null : trying to set 2 previously set to 3
+onRenderLevel(net.minecraft.class_9779 net.minecraft.class_765 com.llamalad7.mixinextras.injector.wrapoperation.Operation<java.lang.Void> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl89 : RETURN - null : trying to set 2 previously set to 4
+isPlayerControllingCamera(net.minecraft.class_746 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl39 : RETURN - null : trying to set 2 previously set to 3
+onReceivePacket(net.minecraft.class_2596<?> org.spongepowered.asm.mixin.injection.callback.CallbackInfo boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl116 : RETURN - null : trying to set 4 previously set to 5
+onRenderChat(net.minecraft.class_332 int int int int org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl44 : RETURN - null : trying to set 4 previously set to 5
+modifyTridentCollision(org.spongepowered.asm.mixin.injection.invoke.arg.Args net.minecraft.class_1309 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl34 : RETURN - null : trying to set 1 previously set to 2
+onBlockPlacePacket(net.minecraft.class_1268 net.minecraft.class_3965 net.minecraft.class_1269 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl32 : RETURN - null : trying to set 1 previously set to 2
+getEntityStepHeight(net.minecraft.class_1297 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Float> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl37 : RETURN - null : trying to set 0 previously set to 4
+ҁ(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl22 : RETURN - null : trying to set 0 previously set to 3
+onHotbarScroll(double org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl19 : RETURN - null : trying to set 2 previously set to 3
+forcePlaceHook(net.minecraft.class_1657 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl63 : ILOAD - null : trying to set 7 previously set to 3
+getCameraFov(net.minecraft.class_4184 float boolean org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Float> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl51 : RETURN - null : trying to set 1 previously set to 3
+isNoGravity(net.minecraft.class_1297 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl50 : RETURN - null : trying to set 3 previously set to 4
+onStopDestroyBlock(org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl10 : RETURN - null : trying to set 1 previously set to 2
+shouldUseStrongGlint()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl45 : ICONST_0 - null : trying to set 1 previously set to 3
+onInputTick(net.minecraft.class_744 int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl371 : ILOAD - null : trying to set 36 previously set to 38
+shouldUseCustomSky()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl105 : IRETURN - null : trying to set 5 previously set to 7
+shouldShowEntityNametag(net.minecraft.class_1297 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl28 : RETURN - null : trying to set 4 previously set to 6
+getBlockReach(double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl24 : LOOKUPSWITCH - null : trying to set 2 previously set to 4
+onRenderEffect(org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl35 : RETURN - null : trying to set 2 previously set to 3
+onRenderOverlay(org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl26 : RETURN - null : trying to set 2 previously set to 3
+onKeyPress(long int int int int org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl33 : RETURN - null : trying to set 2 previously set to 3
+onViewTransform(org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl33 : RETURN - null : trying to set 2 previously set to 3
+onAttack(net.minecraft.class_1657 net.minecraft.class_1297 org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl101 : ALOAD_2 - null : trying to set 7 previously set to 9
+getLiquidBlockShape(net.minecraft.class_2680 net.minecraft.class_1922 net.minecraft.class_2338 net.minecraft.class_3726 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<net.minecraft.class_265> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl49 : RETURN - null : trying to set 2 previously set to 3
+onEntityRemove(net.minecraft.class_1297 net.minecraft.class_1297$class_5529 org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl29 : RETURN - null : trying to set 2 previously set to 3
+onGameStop(org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl43 : RETURN - null : trying to set 2 previously set to 5
+getWeatherLevel(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Float> int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl34 : RETURN - null : trying to set 2 previously set to 3
+onBlockChange(net.minecraft.class_2338 net.minecraft.class_2680 int org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl63 : RETURN - null : trying to set 2 previously set to 3
+setEntityRenderStateEntity(net.minecraft.class_10017 net.minecraft.class_1297 float )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl42 : RETURN - null : trying to set 0 previously set to 4
+onSocialManagerRemovePlayer(java.util.UUID java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl18 : ACONST_NULL - null : trying to set 6 previously set to 5
+getTabListBackgroundColor(int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl37 : ILOAD_0 - null : trying to set 1 previously set to 3
+onMouseMove(long double double org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl20 : RETURN - null : trying to set 2 previously set to 3
+playerHasForwardImpulse(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl49 : RETURN - null : trying to set 4 previously set to 5
+isPlayerDestroyingBlock(net.minecraft.class_636 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl24 : IRETURN - null : trying to set 2 previously set to 3
+canOccludeBlock(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl33 : RETURN - null : trying to set 1 previously set to 2
+noSlowHook(int org.spongepowered.asm.mixin.injection.callback.CallbackInfo )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl118 : RETURN - null : trying to set 1 previously set to 2
+isMobSaddled(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl36 : RETURN - null : trying to set 3 previously set to 4
+ђ(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Integer> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl34 : RETURN - null : trying to set 3 previously set to 5
+onEntityMove(net.minecraft.class_1297 net.minecraft.class_243 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl77 : INVOKESTATIC - null : trying to set 5 previously set to 6
+shouldInstantTrident()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl39 : ICONST_0 - null : trying to set 1 previously set to 3

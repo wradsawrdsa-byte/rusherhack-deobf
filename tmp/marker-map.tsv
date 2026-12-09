@@ -1,0 +1,5 @@
+file	line	marker	class	method	index	plaintext	context
+org/rusherhack/client/api/setting/BlockListSetting$2	71	<enc:289a70a>	org.rusherhack.client.api.setting.BlockListSetting$2	removeBlock	1	U0j:q0cue9h6lu"&'3u:jus=bu"&'9n&s	return BlockListSetting$2.b("\u00a2", RusherhackImpl38.U("<enc:289a70a>"), (Object)objectA
+org/rusherhack/core/command/dispatch/StringCommandDispatcher	241	<enc:68e5b609>	org.rusherhack.core.command.dispatch.StringCommandDispatcher	execute	1	 (Type 	object4 = StringCommandDispatcher.b("B", "<enc:68e5b609>", (long)-1196860467914374745L, (l
+org/rusherhack/core/command/dispatch/StringCommandDispatcher	311	<enc:36011924>	org.rusherhack.core.command.dispatch.StringCommandDispatcher	execute	2	help for a list of commands)	StringCommandDispatcher.b("p", (Object)stringBuilder, (Object)StringCommandDispatcher.b("B
+org/rusherhack/core/setting/ListSetting$4	63	<enc:746fbd08>	org.rusherhack.core.setting.ListSetting$4	remove	1	F y*b pe164#f*ye`-qe164)}6`	return ListSetting$4.b("\u00e0", RusherhackImpl38.U("<enc:746fbd08>"), (Object)objectArray

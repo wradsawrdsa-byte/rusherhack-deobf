@@ -1,0 +1,41 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.rusherhack'
+version = '2.0.8'
+
+// RusherHack 2.0.8 targets Minecraft 1.21.11, which is compiled for Java 21.
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+// Everything the source tree references is in this folder: the Minecraft 1.21.11 client
+// (intermediary names) that the decompiled code links against, the ZKM alias stubs, and the
+// libraries Minecraft itself ships (Mixin, annotations, Brigadier, JOML, ...).
+dependencies {
+    implementation files('libs/client-intermediary.jar')
+    implementation files('libs/rusher-aliases.jar')
+    implementation fileTree(dir: 'libs/mc', include: '*.jar')
+}
+
+sourceSets {
+    main {
+        java {
+            srcDirs = ['src/main/java']
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-proc:none', '-nowarn']
+    // Keep the full error list readable instead of the default 100.
+    options.compilerArgs += ['-Xmaxerrs', '20000']
+}
+
+tasks.withType(Javadoc).configureEach {
+    enabled = false
+}

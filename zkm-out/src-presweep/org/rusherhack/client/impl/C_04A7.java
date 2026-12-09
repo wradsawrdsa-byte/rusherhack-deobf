@@ -1,0 +1,72 @@
+package org.rusherhack.client.impl;
+
+import org.rusherhack.client.api.render.DrawMode;
+import org.rusherhack.core.event.subscribe.SubscriberBase;
+
+public enum C_04A7 {
+   GRIM3_OLD,
+   GRIM3,
+   MULTIPLIER;
+
+   C_04A7() {
+      int var3 = var2;
+      C_04A7 var4 = this;
+      this(var1, var3);
+   }
+
+   // $VF: Failed to inline enum fields
+   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+   static {
+      String var10002 = DrawMode.$("IRHSMWHNAU");
+      int var10003 = 2 & 5;
+      int var10005 = 1;
+      MULTIPLIER = new C_04A7();
+      var10002 = SubscriberBase.$("\u0000\u001a\u000e\u0005t");
+      var10005 = 3 & 5;
+      GRIM3 = new C_04A7();
+      var10002 = DrawMode.$("@VNI4[HHC");
+      boolean var3 = true;
+      GRIM3_OLD = new C_04A7();
+   }
+
+   private static C_04A7[] і() {
+      int var10002 = 1;
+      C_04A7[] var10000 = new C_04A7[3];
+      var10002 = true;
+      var10002 = 3 >> 2;
+      int var10004 = 1;
+      var10000[var10002] = MULTIPLIER;
+      var10004 = 4 ^ 5;
+      var10000[4 ^ 5] = GRIM3;
+      boolean var3 = true;
+      var10000[2] = GRIM3_OLD;
+      return var10000;
+   }
+
+   private static String a(byte[] var0) {
+      int var1 = 0;
+      int var2;
+      char[] var3 = new char[var2 = var0.length];
+
+      for (int var4 = 0; var4 < var2; var4++) {
+         int var5;
+         if ((var5 = 255 & var0[var4]) < 192) {
+            var3[var1++] = (char)var5;
+         } else if (var5 < 224) {
+            int var6 = (char)((char)(var5 & 31) << 6);
+            var5 = var0[++var4];
+            var6 = (char)(var6 | (char)(var5 & 63));
+            var3[var1++] = (char)var6;
+         } else if (var4 < var2 - 2) {
+            int var12 = (char)((char)(var5 & 15) << '\f');
+            var5 = var0[++var4];
+            var12 = (char)(var12 | (char)(var5 & 63) << 6);
+            var5 = var0[++var4];
+            var12 = (char)(var12 | (char)(var5 & 63));
+            var3[var1++] = (char)var12;
+         }
+      }
+
+      return new String(var3, 0, var1);
+   }
+}

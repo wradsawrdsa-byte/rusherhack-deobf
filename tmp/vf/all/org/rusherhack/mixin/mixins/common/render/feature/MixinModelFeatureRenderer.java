@@ -1,0 +1,28 @@
+package org.rusherhack.mixin.mixins.common.render.feature;
+
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import net.minecraft.class_11683;
+import net.minecraft.class_3879;
+import net.minecraft.class_4587;
+import net.minecraft.class_4588;
+import org.rusherhack.mixin.MixinHelper;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+
+@Mixin({class_11683.class})
+public class MixinModelFeatureRenderer {
+   @WrapOperation(
+      method = {"renderModel"},
+      at = {@At(
+         value = "INVOKE",
+         target = "Lnet/minecraft/client/model/Model;renderToBuffer(Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/mojang/blaze3d/vertex/VertexConsumer;III)V",
+         ordinal = 0
+      )}
+   )
+   private void onRenderBaseModel(class_3879 var1, class_4587 var2, class_4588 var3, int var4, int var5, int var6, Operation<Void> var7) {
+      if (!MixinHelper.shouldCancelBaseFeatureRendering()) {
+         var7.call(new Object[]{var1, var2, var3, var4, var5, var6});
+      }
+   }
+}

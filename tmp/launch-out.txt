@@ -1,0 +1,18 @@
+game=1.21.11 dir=1.21.11-0.19.5 jar=1.21.11-0.19.5.jar assets=29
+classpath entries=84
+java=C:\Users\Saturn\AppData\Roaming\ModrinthApp\meta\java_versions\zulu21.46.19-ca-jre21.0.9-win_x64\bin\java.exe
+PID 22500 -> C:\Users\Saturn\Downloads\rusherdeobf\tmp\mc.pid
+READY
+=== tail ===
+[20:06:34] [Render thread/INFO]: Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+[20:06:34] [Render thread/INFO]: Geometry registry populated! Task successfully completed
+[20:06:35] [IO-Worker-1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 0
+[20:06:35] [IO-Worker-1/ERROR]: Couldn't connect to realms
+net.minecraft.class_4355: Realms authentication error with message 'java.lang.RuntimeException: Failed to parse into SignedJWT: 0'
+	at knot//net.minecraft.class_4341.method_20998(class_4341.java:526)
+	at knot//net.minecraft.class_4341.method_21027(class_4341.java:307)
+	at knot//net.minecraft.class_8647.method_52627(class_8647.java:48)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)

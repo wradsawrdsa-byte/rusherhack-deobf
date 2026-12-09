@@ -1,0 +1,149 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.class_151
+ */
+package org.rusherhack.client.impl;
+
+import java.security.Key;
+import java.util.HashMap;
+import java.util.Map;
+import javax.crypto.Cipher;
+import javax.crypto.SecretKeyFactory;
+import javax.crypto.spec.DESKeySpec;
+import javax.crypto.spec.IvParameterSpec;
+import net.minecraft.class_151;
+import org.rusherhack.client.api.feature.window.PopupWindow;
+import org.rusherhack.client.api.ui.window.content.component.TextFieldComponent;
+import org.rusherhack.client.impl.Ś;
+import org.rusherhack.client.impl.ϓ;
+
+public final class Պ
+extends PopupWindow {
+    private static final long b = 132321410117962L;
+    private static final Map j = new HashMap(13);
+    private static final long k;
+
+    /*
+     * Exception decompiling
+     */
+    public Պ(Ś var1) {
+        /*
+         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
+         * 
+         * org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl35 : NEW - null : trying to set 0 previously set to 1
+         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op02WithProcessedDataAndRefs.populateStackInfo(Op02WithProcessedDataAndRefs.java:207)
+         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op02WithProcessedDataAndRefs.populateStackInfo(Op02WithProcessedDataAndRefs.java:1559)
+         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:434)
+         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
+         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
+         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
+         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
+         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
+         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
+         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
+         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
+         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
+         *     at org.benf.cfr.reader.Main.main(Main.java:54)
+         */
+        throw new IllegalStateException("Decompilation failed");
+    }
+
+    private static /* synthetic */ boolean lambda$new$0(Character c2) {
+        boolean bl = ϓ.Σ();
+        Character c3 = c2;
+        if (Character.charValue() != (int)k) {
+            return 5 >> 2;
+        }
+        return false;
+    }
+
+    /*
+     * Exception decompiling
+     */
+    private /* synthetic */ void lambda$new$1(TextFieldComponent var1) {
+        /*
+         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
+         * 
+         * org.benf.cfr.reader.util.ConfusedCFRException: Invalid stack depths @ lbl27 : RETURN - null : trying to set 2 previously set to 5
+         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op02WithProcessedDataAndRefs.populateStackInfo(Op02WithProcessedDataAndRefs.java:207)
+         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op02WithProcessedDataAndRefs.populateStackInfo(Op02WithProcessedDataAndRefs.java:1559)
+         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:434)
+         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
+         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
+         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
+         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
+         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1050)
+         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
+         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
+         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
+         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
+         *     at org.benf.cfr.reader.Main.main(Main.java:54)
+         */
+        throw new IllegalStateException("Decompilation failed");
+    }
+
+    /*
+     * Enabled aggressive block sorting
+     */
+    static {
+        long l = b ^ 0x38BC6663001DL;
+        Cipher cipher = Cipher.getInstance("DES/CBC/NoPadding");
+        SecretKeyFactory secretKeyFactory = SecretKeyFactory.getInstance("DES");
+        byte[] byArray = new byte[8];
+        byte[] byArray2 = byArray;
+        byArray[0] = (byte)(l >>> 56);
+        int n = 1;
+        while (true) {
+            if (n >= 8) {
+                cipher.init(2, (Key)secretKeyFactory.generateSecret(new DESKeySpec(byArray2)), new IvParameterSpec(new byte[8]));
+                long l2 = -4582750473181618395L;
+                byte[] byArray3 = cipher.doFinal(new byte[]{(byte)(l2 >>> 56), (byte)(l2 >>> 48), (byte)(l2 >>> 40), (byte)(l2 >>> 32), (byte)(l2 >>> 24), (byte)(l2 >>> 16), (byte)(l2 >>> 8), (byte)l2});
+                k = ((long)byArray3[0] & 0xFFL) << 56 | ((long)byArray3[1] & 0xFFL) << 48 | ((long)byArray3[2] & 0xFFL) << 40 | ((long)byArray3[3] & 0xFFL) << 32 | ((long)byArray3[4] & 0xFFL) << 24 | ((long)byArray3[5] & 0xFFL) << 16 | ((long)byArray3[6] & 0xFFL) << 8 | (long)byArray3[7] & 0xFFL;
+                return;
+            }
+            byArray2 = byArray2;
+            byArray2[n] = (byte)(l << n * 8 >>> 56);
+            ++n;
+        }
+    }
+
+    private static class_151 a(class_151 class_1512) {
+        return class_1512;
+    }
+
+    private static String d(byte[] byArray) {
+        int n = 0;
+        int n2 = byArray.length;
+        char[] cArray = new char[n2];
+        for (int i = 0; i < n2; ++i) {
+            char c2;
+            int n3 = 0xFF & byArray[i];
+            if (n3 < 192) {
+                cArray[n++] = (char)n3;
+                continue;
+            }
+            if (n3 < 224) {
+                c2 = (char)((char)(n3 & 0x1F) << 6);
+                n3 = byArray[++i];
+                c2 = (char)(c2 | (char)(n3 & 0x3F));
+                cArray[n++] = c2;
+                continue;
+            }
+            if (i >= n2 - 2) continue;
+            c2 = (char)((char)(n3 & 0xF) << 12);
+            n3 = byArray[++i];
+            c2 = (char)(c2 | (char)(n3 & 0x3F) << 6);
+            n3 = byArray[++i];
+            c2 = (char)(c2 | (char)(n3 & 0x3F));
+            cArray[n++] = c2;
+        }
+        return new String(cArray, 0, n);
+    }
+
+    private static /* synthetic */ void lambda$wrap$0(Պ պ, TextFieldComponent textFieldComponent) {
+        պ.lambda$new$1(textFieldComponent);
+    }
+}
+

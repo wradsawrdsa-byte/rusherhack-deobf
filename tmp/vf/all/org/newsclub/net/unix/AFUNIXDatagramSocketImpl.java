@@ -1,0 +1,18 @@
+package org.newsclub.net.unix;
+
+import java.io.FileDescriptor;
+import java.io.IOException;
+
+final class AFUNIXDatagramSocketImpl extends AFDatagramSocketImpl<AFUNIXSocketAddress> {
+   AFUNIXDatagramSocketImpl(FileDescriptor fd) throws IOException {
+      this(fd, AFSocketType.SOCK_DGRAM);
+   }
+
+   AFUNIXDatagramSocketImpl(FileDescriptor fd, AFSocketType socketType) throws IOException {
+      super(AFUNIXSocketAddress.AF_UNIX, fd, socketType);
+   }
+
+   AFUNIXSocketCredentials getPeerCredentials() throws IOException {
+      return NativeUnixSocket.peerCredentials(this.fd, new AFUNIXSocketCredentials());
+   }
+}

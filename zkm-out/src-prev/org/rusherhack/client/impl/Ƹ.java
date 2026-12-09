@@ -1,0 +1,136 @@
+package org.rusherhack.client.impl;
+
+import java.util.HashMap;
+import java.util.Map;
+import net.minecraft.class_151;
+import org.rusherhack.client.api.feature.module.IModule;
+import org.rusherhack.client.api.ui.panel.PanelHandlerBase;
+import org.rusherhack.core.animation.Animation;
+import org.rusherhack.core.setting.Setting;
+
+public final class ƹ extends ӹ {
+   private final Setting<?> Ɣ;
+   private final String ŭ;
+   private static final Map f = new HashMap(13);
+
+   public Setting<?> ǣ() {
+      return this.Ɣ;
+   }
+
+   @Override
+   public Runnable ʚ() {
+      return () -> {
+         String var3 = ӹ.ʑ();
+         ƹ var4 = this;
+         org.rusherhack.client.џ.Է();
+         PanelHandlerBase var11;
+         PanelHandlerBase var10002 = var11 = Ҡ.getClickGuiHandler();
+         if (var3 != null) {
+            if (!(var10002 instanceof Î)) {
+               return;
+            }
+
+            var10002 = var11;
+         }
+
+         Î var12 = (Î)var10002;
+         IModule var10006 = ӹ.ϩ();
+         Object var9 = null;
+         Ҋ.Ý(var10006, (Setting<?>)var9);
+         var10006 = ӹ.ϩ();
+         Setting var10 = var4.Ɣ;
+         Ҋ.Ý(var10006, var10);
+      };
+   }
+
+   public ƹ(IModule var1, Setting<?> var2, String var3) {
+      String var7 = var3;
+      ƹ var8 = this;
+      ӹ.ʑ();
+      this(var1);
+      var8.Ɣ = var2;
+      var8.ŭ = var7;
+   }
+
+   @Override
+   public String љ() {
+      ƹ var5 = this;
+      ӹ.ʑ();
+      StringBuilder var10001 = new StringBuilder();
+      this(Setting.getDisplayName());
+      StringBuilder var4 = var10001;
+      StringBuilder var3 = var10001;
+      Setting var6;
+      Object var10002 = var6 = Setting.getParent();
+
+      Object var7;
+      while (true) {
+         if (var10002 != null) {
+            var10002 = var4;
+            int var10003 = 3 >> 2;
+            boolean var10005 = true;
+            StringBuilder.insert((int)var6, Setting.getDisplayName() + " -> ");
+            var6 = Setting.getParent();
+            if (var3 != null) {
+               var7 = var6;
+               continue;
+            }
+         } else {
+            if (var3 == null) {
+               break;
+            }
+
+            if (!String.isEmpty()) {
+               StringBuilder.append(Animation.$("B0\\="));
+               StringBuilder.append(var5.ŭ);
+            }
+         }
+
+         var7 = var5.љ() + " -> " + var4;
+         break;
+      }
+
+      if (var3 == null) {
+         Setting.Ǭ(!Setting.ϓ());
+      }
+
+      return (String)var7;
+   }
+
+   public ƹ(IModule var1, Setting<?> var2) {
+      Setting var3 = var2;
+      ƹ var4 = this;
+      this(var1, var3, "");
+   }
+
+   private static class_151 a(class_151 var0) {
+      return var0;
+   }
+
+   private static String b(byte[] var0) {
+      int var1 = 0;
+      int var2;
+      char[] var3 = new char[var2 = var0.length];
+
+      for (int var4 = 0; var4 < var2; var4++) {
+         int var5;
+         if ((var5 = 255 & var0[var4]) < 192) {
+            var3[var1++] = (char)var5;
+         } else if (var5 < 224) {
+            int var6 = (char)((char)(var5 & 31) << 6);
+            var5 = var0[++var4];
+            var6 = (char)(var6 | (char)(var5 & 63));
+            var3[var1++] = (char)var6;
+         } else if (var4 < var2 - 2) {
+            int var12 = (char)((char)(var5 & 15) << '\f');
+            var5 = var0[++var4];
+            var12 = (char)(var12 | (char)(var5 & 63) << 6);
+            var5 = var0[++var4];
+            var12 = (char)(var12 | (char)(var5 & 63));
+            var3[var1++] = (char)var12;
+         }
+      }
+
+      return new String(var3, 0, var1);
+   }
+}

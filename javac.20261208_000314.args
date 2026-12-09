@@ -1,0 +1,9 @@
+-proc:none
+-nowarn
+-Xmaxerrs
+200000
+-d
+zkm-out/_classes
+-cp
+libs/client-intermediary.jar;libs/rusher-aliases.jar
+@zkm-out/newsrc.txt

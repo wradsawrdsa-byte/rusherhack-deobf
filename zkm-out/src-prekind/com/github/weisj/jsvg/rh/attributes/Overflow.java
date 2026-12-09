@@ -1,0 +1,18 @@
+package com.github.weisj.jsvg.rh.attributes;
+
+public enum Overflow {
+   Auto(false),
+   Visible(false),
+   Hidden(true),
+   Scroll(true);
+
+   private final boolean establishesClip;
+
+   Overflow(boolean establishesClip) {
+      this.establishesClip = establishesClip;
+   }
+
+   public boolean establishesClip() {
+      return this.establishesClip;
+   }
+}

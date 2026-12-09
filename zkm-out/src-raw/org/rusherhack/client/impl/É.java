@@ -1,0 +1,78 @@
+package org.rusherhack.client.impl;
+
+import java.awt.Color;
+import net.minecraft.class_151;
+import net.minecraft.class_1922;
+import net.minecraft.class_2338;
+import net.minecraft.class_2378;
+import net.minecraft.class_238;
+import net.minecraft.class_243;
+import net.minecraft.class_2561;
+import net.minecraft.class_2586;
+import net.minecraft.class_259;
+import net.minecraft.class_265;
+import net.minecraft.class_2680;
+import net.minecraft.class_2960;
+import net.minecraft.class_5250;
+import org.rusherhack.client.api.system.Colors$ColorMode;
+import org.rusherhack.core.setting.EnumSetting;
+import org.rusherhack.core.setting.Setting;
+
+public final class é implements ѝ {
+   private final class_2586 ջ;
+
+   @Override
+   public int ը() {
+      EnumSetting var10002 = this.Є.с;
+      Colors$ColorMode var7 = (Colors$ColorMode)Setting.getValue();
+      Ŧ.getBlockEntityColor((class_2586)var10002, var7);
+      return Color.getRGB();
+   }
+
+   public class_2586 П() {
+      return this.ջ;
+   }
+
+   @Override
+   public class_238 b() {
+      String var3 = Ͱ.Շ();
+      é var4 = this;
+      class_2586.method_11010();
+      class_2586 var10003 = var4.ջ;
+      class_2338 var9 = class_2586.method_11016();
+      class_265 var10 = class_2680.method_26218((class_1922)var10003, var9);
+      if (var3 != null && class_265.method_1110()) {
+         class_259.method_1077();
+         class_265.method_1107();
+         return class_238.method_996(class_2586.method_11016());
+      } else {
+         class_265.method_1107();
+         return class_238.method_996(class_2586.method_11016());
+      }
+   }
+
+   @Override
+   public String getName() {
+      class_2378.method_10221(class_2586.method_11017());
+      class_2561.method_43471(class_2960.method_42094());
+      return class_5250.getString();
+   }
+
+   @Override
+   public class_243 È() {
+      class_2586.method_11016();
+      return class_2338.method_46558();
+   }
+
+   public é(Ǒ var1, class_2586 var2) {
+      class_2586 var3 = var2;
+      é var4 = this;
+      var4.Є = var1;
+      var4./* $VF: Unable to resugar constructor */<init>();
+      var4.ջ = var3;
+   }
+
+   private static class_151 a(class_151 var0) {
+      return var0;
+   }
+}

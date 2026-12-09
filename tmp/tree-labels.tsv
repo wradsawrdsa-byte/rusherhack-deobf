@@ -1,0 +1,11 @@
+treeClass	file	labels
+org.rusherhack.client.Rusherhack$104	org/rusherhack/client/Rusherhack$104.java	LIGHT_GRAY | BLUE | RED
+org.rusherhack.client.api.feature.hud.ListHudElement$2	org/rusherhack/client/api/feature/hud/ListHudElement$2.java	BOTTOM_RIGHT | BOTTOM_LEFT | TOP_CENTER | TOP_RIGHT | TOP_LEFT
+org.rusherhack.client.impl.Rusherhack$130	org/rusherhack/client/impl/Rusherhack$130.java	ExeKq
+org.rusherhack.client.impl.Rusherhack$154	org/rusherhack/client/impl/Rusherhack$154.java	REQUEST_PAUSE
+org.rusherhack.client.impl.Rusherhack$19	org/rusherhack/client/impl/Rusherhack$19.java	WHITE | CYAN
+org.rusherhack.client.impl.Rusherhack$41	org/rusherhack/client/impl/Rusherhack$41.java	RIGHT | LEFT
+org.rusherhack.client.impl.Rusherhack$78	org/rusherhack/client/impl/Rusherhack$78.java	BOTTOM_RIGHT | BOTTOM_LEFT | TOP_CENTER | TOP_RIGHT | TOP_LEFT
+org.rusherhack.client.impl.Rusherhack$85	org/rusherhack/client/impl/Rusherhack$85.java	POST | PRE
+org.rusherhack.client.impl.events.game.Game$3	org/rusherhack/client/impl/events/game/Game$3.java	PRE
+org.rusherhack.client.impl.events.game.Game$7	org/rusherhack/client/impl/events/game/Game$7.java	PRE

@@ -1,0 +1,8 @@
+2	src/main/java/org/rusherhack/client/impl/render/Renderer2DImpl.java
+1	src/main/java/org/rusherhack/client/GlobalsImpl4.java
+1	src/main/java/org/rusherhack/client/api/config/TextConfiguration.java
+1	src/main/java/org/rusherhack/client/impl/HoleFiller.java
+1	src/main/java/org/rusherhack/client/impl/ResizeableWindowImpl.java
+1	src/main/java/org/rusherhack/client/impl/Rusherhack$151.java
+1	src/main/java/org/rusherhack/client/impl/ViewModel.java
+1	src/main/java/org/rusherhack/client/impl/render/FontRendererImpl2.java

@@ -1,0 +1,3 @@
+Agent-Class: StrDump4
+Can-Redefine-Classes: false
+Can-Retransform-Classes: false

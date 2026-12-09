@@ -1,0 +1,1094 @@
+package org.rusherhack.client.impl;
+
+import java.awt.Color;
+import java.io.File;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
+import java.util.Objects;
+import net.minecraft.class_151;
+import net.minecraft.class_1735;
+import net.minecraft.class_1792;
+import net.minecraft.class_1799;
+import net.minecraft.class_2248;
+import net.minecraft.class_2480;
+import net.minecraft.class_2561;
+import net.minecraft.class_327;
+import net.minecraft.class_332;
+import net.minecraft.class_342;
+import net.minecraft.class_4185;
+import net.minecraft.class_437;
+import net.minecraft.class_465;
+import net.minecraft.class_471;
+import net.minecraft.class_479;
+import net.minecraft.class_481;
+import net.minecraft.class_491;
+import net.minecraft.class_518;
+import net.minecraft.class_5250;
+import net.minecraft.class_4185.class_4241;
+import net.minecraft.class_4185.class_7840;
+import org.rusherhack.client.api.Globals;
+import org.rusherhack.client.api.accessors.gui.IMixinAbstractContainerScreen;
+import org.rusherhack.client.api.accessors.gui.IMixinScreen;
+import org.rusherhack.client.api.config.Configuration;
+import org.rusherhack.client.api.config.JsonConfiguration;
+import org.rusherhack.client.api.events.client.input.EventMouse$Key;
+import org.rusherhack.client.api.events.client.screen.EventScreen;
+import org.rusherhack.client.api.events.client.screen.EventScreen$BuildButtons;
+import org.rusherhack.client.api.feature.command.arg.EnchantReference;
+import org.rusherhack.client.api.feature.module.Module;
+import org.rusherhack.client.api.feature.module.ModuleCategory;
+import org.rusherhack.client.api.feature.module.ToggleableModule;
+import org.rusherhack.client.api.setting.ColorSetting;
+import org.rusherhack.client.api.setting.ItemListSetting;
+import org.rusherhack.client.api.utils.ItemUtils;
+import org.rusherhack.client.impl.events.game.Ǽ;
+import org.rusherhack.client.impl.events.game.render.Ԑ;
+import org.rusherhack.core.event.EventBus;
+import org.rusherhack.core.event.stage.Stage;
+import org.rusherhack.core.event.subscribe.Subscribe;
+import org.rusherhack.core.event.type.EventCancellable;
+import org.rusherhack.core.feature.IFeature;
+import org.rusherhack.core.setting.BooleanSetting;
+import org.rusherhack.core.setting.EnumSetting;
+import org.rusherhack.core.setting.ListSetting;
+import org.rusherhack.core.setting.NumberSetting;
+import org.rusherhack.core.setting.Setting;
+
+public final class ҁ extends ToggleableModule {
+   private final BooleanSetting Ă;
+   public final ListSetting<class_1792> Ȍ;
+   private final BooleanSetting Ո;
+   public final EnumSetting<Ð> ϫ;
+   public final NumberSetting<Integer> շ;
+   public final EnumSetting<Ð> ǿ;
+   public Ȭ ͷ;
+   public final ListSetting<class_1792> ɻ;
+   public final ListSetting<class_1792> Ȉ;
+   public final BooleanSetting Ύ;
+   public final EnumSetting<Ȭ> Æ;
+   private final ų ê;
+   public final NumberSetting<Integer> ζ;
+   public final EnumSetting<Ð> ћ;
+   private class_4185 х;
+   private final ǽ Ŏ;
+   public final BooleanSetting Ɯ;
+   private final ï ԣ;
+   public final ListSetting<class_1792> ŗ;
+   private final BooleanSetting И;
+   private class_4185 կ;
+   public final NumberSetting<Integer> Ӹ;
+   public final ListSetting<class_1792> L;
+   public class_342 ƞ;
+   public final ListSetting<class_1792> ǆ;
+   private final ColorSetting Ģ;
+   private final ColorSetting Ī;
+   public final BooleanSetting Ѡ;
+   private static final long a = 30486232021665L;
+   private static final Map e = new HashMap(13);
+
+   public boolean Ҳ(class_1799 var1) {
+      class_1799 var13 = var1;
+      boolean var5 = class_2248.method_9503(class_1799.method_7909()) instanceof class_2480;
+      class_342.method_1882();
+      String.toLowerCase();
+      String[] var12 = String.split(org.rusherhack.client.impl.render.ԡ.Ǥ("\u000e"));
+      class_1799.method_7954();
+      class_2561.getString();
+      String var7 = String.toLowerCase();
+      int var10007 = ͼ.ǘ();
+      Object var10008 = 2 & 5;
+      boolean var10010 = true;
+      Object var8 = var10008;
+      int var4 = var10007;
+      String[] var9 = var12;
+      int var10 = var12.length;
+      String var21 = 2 & 5;
+      boolean var10009 = true;
+      String var11 = var21;
+
+      while (true) {
+         if (var21 < var10) {
+            String var6 = var9[var11];
+            var21 = var7;
+            String.toLowerCase();
+            var10009 = String.contains(var6);
+            if (var4 != 0 || var4 != 0) {
+               break;
+            }
+
+            if (!var10009) {
+               class_1799.method_7909();
+               class_1792.method_7876();
+               String.toLowerCase();
+               boolean var10013 = String.contains(var6);
+               if (var4 != 0) {
+                  continue;
+               }
+
+               if (!var10013) {
+                  var11++;
+                  continue;
+               }
+            }
+
+            var8 = true;
+            break;
+         }
+
+         var21 = (String)var8;
+         break;
+      }
+
+      if (var21 == false) {
+         if (var4 != 0) {
+            return var5;
+         }
+
+         if (var5) {
+            List var22 = ItemUtils.getContainerItemsFromStack(var13);
+            Iterator var18 = List.iterator();
+
+            label83:
+            while (true) {
+               Iterator var24 = Iterator.hasNext();
+
+               while (var24 != false) {
+                  var24 = var18;
+                  class_1799 var19 = (class_1799)Iterator.next();
+                  class_1799.method_7954();
+                  class_2561.getString();
+                  var11 = String.toLowerCase();
+                  String[] var16 = var12;
+                  int var14 = var12.length;
+                  String var25 = 5 >> 3;
+                  boolean var10015 = true;
+                  if (var4 != 0) {
+                     return (boolean)var22;
+                  }
+
+                  String var15 = var25;
+
+                  while (true) {
+                     if (!(var25 < var14)) {
+                        continue label83;
+                     }
+
+                     var7 = var16[var15];
+                     var25 = var11;
+                     String.toLowerCase();
+                     var10015 = String.contains(var7);
+                     if (var4 != 0) {
+                        break;
+                     }
+
+                     label76: {
+                        if (var4 == 0) {
+                           if (var10015 == false) {
+                              class_1799.method_7909();
+                              class_1792.method_7876();
+                              String.toLowerCase();
+                              boolean var10019 = String.contains(var7);
+                              if (var4 != 0) {
+                                 continue;
+                              }
+
+                              if (!var10019) {
+                                 break label76;
+                              }
+                           }
+
+                           var10015 = true;
+                           boolean var10017 = true;
+                        }
+
+                        var8 = var10015;
+                        if (var4 == 0) {
+                           continue label83;
+                        }
+                     }
+
+                     var15++;
+                  }
+               }
+
+               return (boolean)var8;
+            }
+         }
+      }
+
+      return (boolean)var8;
+   }
+
+   public boolean ψ(class_437 var1) {
+      int var4 = ͼ.ǘ();
+      class_437 var5 = var1;
+      if (var5 == null || var5 instanceof class_518 || var5 instanceof class_481 || var5 instanceof class_491) {
+         boolean var8 = true;
+         return false;
+      } else if (var5 instanceof class_479) {
+         int var6 = 5 >> 3;
+         boolean var7 = true;
+         return (var6 != 0);
+      } else if (var5 instanceof class_471) {
+         int var10000 = 2 & 5;
+         boolean var10002 = true;
+         return (var10000 != 0);
+      } else {
+         return var5 instanceof class_465;
+      }
+   }
+
+   @Subscribe(stage = Stage.PRE)
+   private void Ν(Ԑ var1) {
+      int var4 = ͼ.Ӆ();
+      ҁ var5 = this;
+      class_1735 var8 = Ԑ.Ĺ();
+      if (class_1735.method_7681()) {
+         Object var7;
+         Object var10007;
+         class_332 var9 = Ԑ.φ();
+         class_1799 var6 = class_1735.method_7677();
+         var7 = class_2248.method_9503(class_1799.method_7909()) instanceof class_2480;
+         Boolean var10006 = (Boolean)Setting.getValue();
+         var10007 = Boolean.booleanValue();
+         label73:
+         if (var4 != 0) {
+            label71: {
+               if (var10007 != 0) {
+                  var10007 = var5.ƞ;
+                  if (var4 == 0) {
+                     break label71;
+                  }
+
+                  if (var5.ƞ != null) {
+                     var10007 = Globals.mc.field_1755 instanceof class_465;
+                     if (var4 == 0) {
+                        break label73;
+                     }
+
+                     if (var10007 != 0) {
+                        var10007 = var5.ƞ;
+                        class_342.method_1882();
+                        boolean var10009 = String.isBlank();
+                        if (var4 == 0) {
+                           break label73;
+                        }
+
+                        if (!var10009) {
+                           boolean var10010 = Ҳ(var6);
+                           if (var4 == 0) {
+                              break label73;
+                           }
+
+                           if (var10010) {
+                              boolean var10016 = true;
+                              int var10013 = var8.field_7873 + 16;
+                              boolean var10017 = true;
+                              class_332.method_25294(var8.field_7872, var10013, var8.field_7872 + 16, (int)var5.Ģ, ColorSetting.getValueRGB());
+                              return;
+                           }
+                        }
+                     }
+                  }
+               }
+
+               var10007 = var5.Ո;
+               Setting.getValue();
+            }
+
+            Boolean.booleanValue();
+         }
+
+         if (var4 != 0) {
+            if (var10007 == 0) {
+               return;
+            }
+
+            var10007 = var7;
+         }
+
+         if (var10007 != 0) {
+            boolean var11 = true;
+            int var10 = var8.field_7873 + 16;
+            boolean var10014 = true;
+            class_332.method_25294(var8.field_7872, var10, var8.field_7872 + 16, (int)var5.Ī, ColorSetting.getValueRGB());
+         }
+      }
+   }
+
+   public ҁ() {
+      ҁ var3;
+      label171: {
+         ҁ var4;
+         label172: {
+            var4 = this;
+            var4./* $VF: Unable to resugar constructor */<init>(
+               EnchantReference.$("t:E0P\u0001Y'B6"),
+               org.rusherhack.client.impl.render.ԡ.Ǥ("\u0019@,Z5T,\\;T4Y!\u0015+A=T4\u001a>\\4Yx\\,P5FxS*Z5\u0015;Z6A9\\6P*F"),
+               ModuleCategory.MISC
+            );
+            String var10009 = EnchantReference.$("\u0000D6E-_1");
+            String var10010 = org.rusherhack.client.impl.render.ԡ.Ǥ("\u0019Q<\u0015\u000bA=T4\u001a\u001e\\4YxW-A,Z6FxA7\u0015;Z6A9\\6P*\u0015?@1F");
+            int var10013 = 2 ^ 3;
+            var4.Ă = new BooleanSetting(var10009, var10010, true ^ true);
+            String var10008 = EnchantReference.$("d1T\u0001^,W+V1");
+            var10009 = org.rusherhack.client.impl.render.ԡ.Ǥ("`+PxA0Pxf,P9Yws1Y4\u0015;Z6S1RxA7\u0015<P,P*X1[=\u0015/]1V0\u00151A=X+\u0015,Zx@+P");
+            int var51 = 5 >> 3;
+            int var10012 = 1;
+            var4.Ɯ = new BooleanSetting(var10008, var10009, Boolean.valueOf((var51 != 0)));
+            var4.Æ = new EnumSetting<>(EnchantReference.$("|-U'"), Ȭ.OFF);
+            var4.ϫ = new EnumSetting<>(org.rusherhack.client.impl.render.ԡ.Ǥ("f,P9Y\u0015Z<P"), Ð.ALL);
+            var4.ǿ = new EnumSetting<>(EnchantReference.$("w+].|-U'"), Ð.WHITELIST);
+            var4.ћ = new EnumSetting<>(org.rusherhack.client.impl.render.ԡ.Ǥ("\u001cG7E\u0015Z<P"), Ð.ALL);
+            String var10003 = EnchantReference.$("\u0011E'P.\u0011\u0015Y+E']+B6");
+            int var10004 = 2 & 5;
+            int var10006 = 1;
+            class_1792[] var30 = new class_1792[var10004];
+            var10006 = true;
+            (new ItemListSetting(var10003, var30)).ǆ = ListSetting.setVisibility(() -> {
+               int var3x = ͼ.Ӆ();
+               Ȭ var10001 = (Ȭ)Setting.getValue();
+               boolean var10002 = Ȭ.equals(Ȭ.STEAL);
+               if (var3x != 0) {
+                  if (var10002) {
+                     EnumSetting var5x = this.ϫ;
+                     Ð var10003x = (Ð)Setting.getValue();
+                     boolean var10004x = Ð.equals(Ð.WHITELIST);
+                     if (var3x == 0) {
+                        return (boolean)var5x;
+                     }
+
+                     if (var10004x) {
+                        int var10006x = 4 ^ 5;
+                        return true ^ true;
+                     }
+                  }
+
+                  var10002 = false;
+                  boolean var4x = true;
+               }
+
+               return var10002;
+            });
+            String var31 = org.rusherhack.client.impl.render.ԡ.Ǥ("f,P9Yxw4T;^4\\+A");
+            int var10005 = 2 & 5;
+            boolean var10007 = true;
+            class_1792[] var32 = new class_1792[var10005];
+            var10007 = true;
+            (new ItemListSetting(var31, var32)).Ȉ = ListSetting.setVisibility(() -> {
+               int var3x = ͼ.ǘ();
+               Ȭ var10001 = (Ȭ)Setting.getValue();
+               boolean var10002 = Ȭ.equals(Ȭ.STEAL);
+               if (var3x == 0) {
+                  if (var10002) {
+                     EnumSetting var5x = this.ϫ;
+                     Ð var10003x = (Ð)Setting.getValue();
+                     boolean var10004x = Ð.equals(Ð.BLACKLIST);
+                     if (var3x != 0) {
+                        return (boolean)var5x;
+                     }
+
+                     if (var10004x) {
+                        int var10006x = 3 >> 1;
+                        return (3 >> 1 != 0);
+                     }
+                  }
+
+                  var10002 = false;
+                  boolean var4x = true;
+               }
+
+               return var10002;
+            });
+            String var33 = EnchantReference.$("w+].\u0011\u0015Y+E']+B6");
+            var10006 = 5 >> 3;
+            boolean var39 = true;
+            class_1792[] var36 = new class_1792[var10006];
+            boolean var40 = true;
+            (new ItemListSetting(var33, var36)).L = ListSetting.setVisibility(() -> {
+               int var3x = ͼ.ǘ();
+               Ȭ var10001 = (Ȭ)Setting.getValue();
+               boolean var10002 = Ȭ.equals(Ȭ.FILL);
+               if (var3x == 0) {
+                  if (var10002) {
+                     EnumSetting var5x = this.ϫ;
+                     Ð var10003x = (Ð)Setting.getValue();
+                     boolean var10004x = Ð.equals(Ð.WHITELIST);
+                     if (var3x != 0) {
+                        return (boolean)var5x;
+                     }
+
+                     if (var10004x) {
+                        int var10006x = 4 ^ 5;
+                        return true ^ true;
+                     }
+                  }
+
+                  var10002 = false;
+                  boolean var4x = true;
+               }
+
+               return var10002;
+            });
+            ͼ.Ӆ();
+            String var38 = org.rusherhack.client.impl.render.ԡ.Ǥ("\u001e\\4Yxw4T;^4\\+A");
+            int var41 = 3 & 4;
+            boolean var52 = true;
+            class_1792[] var42 = new class_1792[var41];
+            boolean var53 = true;
+            (new ItemListSetting(var38, var42)).Ȍ = ListSetting.setVisibility(() -> {
+               int var3x = ͼ.ǘ();
+               Ȭ var10001 = (Ȭ)Setting.getValue();
+               boolean var10002 = Ȭ.equals(Ȭ.FILL);
+               if (var3x == 0) {
+                  if (var10002) {
+                     EnumSetting var5x = this.ϫ;
+                     Ð var10003x = (Ð)Setting.getValue();
+                     boolean var10004x = Ð.equals(Ð.BLACKLIST);
+                     if (var3x != 0) {
+                        return (boolean)var5x;
+                     }
+
+                     if (var10004x) {
+                        int var10006x = 3 & 5;
+                        return true & true;
+                     }
+                  }
+
+                  var10002 = false;
+                  boolean var4x = true;
+               }
+
+               return var10002;
+            });
+            var10008 = EnchantReference.$("u0^2\u0011\u0015Y+E']+B6");
+            int var46 = 3 >> 2;
+            int var10011 = 1;
+            class_1792[] var47 = new class_1792[var46];
+            var10011 = true;
+            (new ItemListSetting(var10008, var47)).ɻ = ListSetting.setVisibility(() -> {
+               int var3x = ͼ.Ӆ();
+               Ȭ var10001 = (Ȭ)Setting.getValue();
+               boolean var10002 = Ȭ.equals(Ȭ.DROP);
+               if (var3x != 0) {
+                  if (var10002) {
+                     EnumSetting var5x = this.ϫ;
+                     Ð var10003x = (Ð)Setting.getValue();
+                     boolean var10004x = Ð.equals(Ð.WHITELIST);
+                     if (var3x == 0) {
+                        return (boolean)var5x;
+                     }
+
+                     if (var10004x) {
+                        int var10006x = 2 ^ 3;
+                        return true ^ true;
+                     }
+                  }
+
+                  var10002 = false;
+                  boolean var4x = true;
+               }
+
+               return var10002;
+            });
+            var10009 = org.rusherhack.client.impl.render.ԡ.Ǥ("\u001cG7Exw4T;^4\\+A");
+            int var54 = 3 ^ 3;
+            var10012 = true;
+            class_1792[] var55 = new class_1792[var54];
+            var10012 = true;
+            (new ItemListSetting(var10009, var55)).ŗ = ListSetting.setVisibility(() -> {
+               int var3x = ͼ.Ӆ();
+               Ȭ var10001 = (Ȭ)Setting.getValue();
+               boolean var10002 = Ȭ.equals(Ȭ.DROP);
+               if (var3x != 0) {
+                  if (var10002) {
+                     EnumSetting var5x = this.ϫ;
+                     Ð var10003x = (Ð)Setting.getValue();
+                     boolean var10004x = Ð.equals(Ð.BLACKLIST);
+                     if (var3x == 0) {
+                        return (boolean)var5x;
+                     }
+
+                     if (var10004x) {
+                        int var10006x = 3 & 5;
+                        return true & true;
+                     }
+                  }
+
+                  var10002 = false;
+                  boolean var4x = true;
+               }
+
+               return var10002;
+            });
+            var3 = var4;
+            var10008 = EnchantReference.$("b6T#]\u0006T.P;");
+            var10011 = 4 ^ 5;
+            Integer var49 = 4 ^ 5;
+            int var56 = 2 & 5;
+            var10012 = true;
+            Integer var57 = var56;
+            int var77 = 1;
+            (new NumberSetting<Integer>(var10008, var49, var57, 20)).ζ = NumberSetting.setVisibility(() -> {
+               Ȭ var10001 = (Ȭ)Setting.getValue();
+               return Ȭ.equals(Ȭ.STEAL);
+            });
+            var10009 = org.rusherhack.client.impl.render.ԡ.Ǥ("s1Y4q=Y9L");
+            var10012 = 3 >> 1;
+            Integer var58 = 3 >> 1;
+            var10011 = 2 & 5;
+            var77 = true;
+            Integer var64 = var10011;
+            int var10014 = 1;
+            (new NumberSetting<Integer>(var10009, var58, var64, 20)).շ = NumberSetting.setVisibility(() -> {
+               Ȭ var10001 = (Ȭ)Setting.getValue();
+               return Ȭ.equals(Ȭ.FILL);
+            });
+            var10010 = EnchantReference.$("\u0006C-A\u0006T.P;");
+            var77 = 3 >> 1;
+            var64 = 3 >> 1;
+            var10012 = 2 & 5;
+            var10014 = true;
+            Integer var72 = var10012;
+            int var10015 = 1;
+            (new NumberSetting<Integer>(var10010, var64, var72, 20)).Ӹ = NumberSetting.setVisibility(() -> {
+               Ȭ var10001 = (Ȭ)Setting.getValue();
+               return Ȭ.equals(Ȭ.DROP);
+            });
+            String var10027 = org.rusherhack.client.impl.render.ԡ.Ǥ("\u000bP9G;]");
+            String var10028 = EnchantReference.$("\u0003U&BbPbB'P0R*\u0011 P0\u00116^bY+V*]+V*EbB2T!X$X!\u0011+E'\\1");
+            int var10031 = 3 & 5;
+            var4.Ѡ = new BooleanSetting(var10027, var10028, true & true);
+            var10027 = org.rusherhack.client.impl.render.ԡ.Ǥ("\u000bT.P");
+            var10028 = EnchantReference.$("\u0011P4T1\u00116Y'\u00116T:EbX,\u00116Y'\u00111T#C!YbA0^/A6");
+            var10031 = 2 ^ 3;
+            var4.И = new BooleanSetting(var10027, var10028, true ^ true);
+            String var10026 = org.rusherhack.client.impl.render.ԡ.Ǥ("\u001e\\4A=G");
+            var10027 = EnchantReference.$("\u0004X.E'CbE*TbX6T/BbW-CbE*TbB6T#]bP,UbW+].\u0011 D6E-_1");
+            int var114 = 2 & 5;
+            boolean var10030 = true;
+            var4.Ύ = new BooleanSetting(var10026, var10027, Boolean.valueOf((var114 != 0)));
+            var4.Ģ = new ColorSetting(org.rusherhack.client.impl.render.ԡ.Ǥ("v7Y7G"), Color.CYAN);
+            String var10024 = EnchantReference.$("b*D.Z'C\nX%Y.X%Y6");
+            int var10025 = 3 ^ 3;
+            boolean var112 = true;
+            var4.Ո = new BooleanSetting(var10024, Boolean.valueOf((var10025 != 0)));
+            var4.Ī = new ColorSetting(org.rusherhack.client.impl.render.ԡ.Ǥ("v7Y7G"), Color.RED);
+            var4.ê = new ų(var4);
+            var4.Ŏ = new ǽ(var4);
+            var4.ԣ = new ï(var4);
+            Object var16 = null;
+            var4.կ = (class_4185)var16;
+            Object var17 = null;
+            var4.х = (class_4185)var17;
+            Object var18 = null;
+            var4.ƞ = (class_342)var18;
+            Ȭ var19 = Ȭ.OFF;
+            var4.ͷ = var19;
+            int var73 = 4 ^ 5;
+            Setting[] var60 = new Setting[4 ^ 5];
+            int var74 = 1;
+            var74 = 3 >> 2;
+            var10014 = true;
+            var60[var74] = var4.Ɯ;
+            Setting.addSubSettings(var60);
+            int var80 = 1;
+            Setting[] var66 = new Setting[3];
+            var80 = true;
+            var80 = 5 >> 3;
+            var10015 = true;
+            var66[var80] = var4.И;
+            var10015 = 5 >> 2;
+            var66[5 >> 2] = var4.Ύ;
+            int var91 = 1;
+            var66[2] = var4.Ģ;
+            Setting.addSubSettings(var66);
+            var10014 = 3 & 5;
+            Setting[] var76 = new Setting[3 & 5];
+            int var87 = 1;
+            var87 = 2 & 5;
+            boolean var10016 = true;
+            var76[var87] = var4.Ī;
+            Setting.addSubSettings(var76);
+            var91 = true;
+            Setting[] var83 = new Setting[16];
+            var91 = true;
+            var91 = 3 >> 2;
+            int var10017 = 1;
+            var83[var91] = var4.Ă;
+            var10017 = 5 >> 2;
+            var83[5 >> 2] = var4.Æ;
+            boolean var96 = true;
+            var83[2] = var4.ϫ;
+            var96 = true;
+            var83[3] = var4.ǿ;
+            var96 = true;
+            var83[4] = var4.ћ;
+            var96 = true;
+            var83[5] = var4.ǆ;
+            var96 = true;
+            var83[6] = var4.Ȉ;
+            var96 = true;
+            var83[7] = var4.L;
+            var96 = true;
+            var83[8] = var4.Ȍ;
+            var96 = true;
+            var83[9] = var4.ɻ;
+            var96 = true;
+            var83[10] = var4.ŗ;
+            var96 = true;
+            var83[11] = var4.ζ;
+            var96 = true;
+            var83[12] = var4.շ;
+            var96 = true;
+            var83[13] = var4.Ӹ;
+            var96 = true;
+            var83[14] = var4.Ѡ;
+            var96 = true;
+            var83[15] = var4.Ո;
+            Module.registerSettings(var83);
+            EventBus.subscribe(var4.ê);
+            EventBus.subscribe(var4.Ŏ);
+            EventBus.subscribe(var4.ԣ);
+            Ѵ var10 = new Ѵ(EnchantReference.$("T:E0P!Y'B6"), org.rusherhack.client.impl.render.ԡ.Ǥ(">\\4Y\u0007B0\\,P4\\+A"));
+            Ѵ var11 = new Ѵ(EnchantReference.$("T:E0P!Y'B6"), org.rusherhack.client.impl.render.ԡ.Ǥ(">\\4Y\u0007W4T;^4\\+A"));
+            Ѵ var6 = new Ѵ(EnchantReference.$("T:E0P!Y'B6"), org.rusherhack.client.impl.render.ԡ.Ǥ("F,P9Y\u0007B0\\,P4\\+A"));
+            Ѵ var7 = new Ѵ(EnchantReference.$("T:E0P!Y'B6"), org.rusherhack.client.impl.render.ԡ.Ǥ("F,P9Y\u0007W4T;^4\\+A"));
+            Ѵ var8 = new Ѵ(EnchantReference.$("T:E0P!Y'B6"), org.rusherhack.client.impl.render.ԡ.Ǥ("<G7E\u0007B0\\,P4\\+A"));
+            Ѵ var9 = new Ѵ(EnchantReference.$("T:E0P!Y'B6"), org.rusherhack.client.impl.render.ԡ.Ǥ("<G7E\u0007W4T;^4\\+A"));
+            Configuration.getFile();
+            Ѵ var10018 = File.exists();
+            if (var3 != false) {
+               if (var10018 != false) {
+                  JsonConfiguration.read(var10);
+                  ʀ.ɖ();
+                  Iterator var20 = List.iterator();
+
+                  while (Iterator.hasNext()) {
+                     ƞ var5 = (ƞ)Iterator.next();
+                     ListSetting.add(org.rusherhack.client.impl.ƞ.ɗ());
+                     if (var3 == false) {
+                        break label172;
+                     }
+                  }
+
+                  org.rusherhack.client.џ.ʬ();
+                  û.Ȩ();
+                  ɜ.Ё(var4.L);
+               }
+
+               var10018 = var11;
+               Configuration.getFile();
+               File.exists();
+            }
+
+            if (var3 != false) {
+               if (var10018 != false) {
+                  JsonConfiguration.read(var11);
+                  ʀ.ɖ();
+                  Iterator var21 = List.iterator();
+
+                  while (Iterator.hasNext()) {
+                     ƞ var25 = (ƞ)Iterator.next();
+                     ListSetting.add(org.rusherhack.client.impl.ƞ.ɗ());
+                     if (var3 == false) {
+                        break label172;
+                     }
+                  }
+
+                  org.rusherhack.client.џ.ʬ();
+                  û.Ȩ();
+                  ɜ.Ё(var4.Ȍ);
+               }
+
+               var10018 = var6;
+               Configuration.getFile();
+               File.exists();
+            }
+
+            if (var3 != false) {
+               if (var10018 != false) {
+                  JsonConfiguration.read(var6);
+                  ʀ.ɖ();
+                  Iterator var22 = List.iterator();
+
+                  while (Iterator.hasNext()) {
+                     ƞ var26 = (ƞ)Iterator.next();
+                     ListSetting.add(org.rusherhack.client.impl.ƞ.ɗ());
+                     if (var3 == false) {
+                        break label172;
+                     }
+                  }
+
+                  org.rusherhack.client.џ.ʬ();
+                  û.Ȩ();
+                  ɜ.Ё(var4.ǆ);
+               }
+
+               var10018 = var7;
+               Configuration.getFile();
+               File.exists();
+            }
+
+            if (var3 != false) {
+               if (var10018 != false) {
+                  JsonConfiguration.read(var7);
+                  ʀ.ɖ();
+                  Iterator var23 = List.iterator();
+
+                  while (Iterator.hasNext()) {
+                     ƞ var27 = (ƞ)Iterator.next();
+                     ListSetting.add(org.rusherhack.client.impl.ƞ.ɗ());
+                     if (var3 == false) {
+                        break label172;
+                     }
+                  }
+
+                  org.rusherhack.client.џ.ʬ();
+                  û.Ȩ();
+                  ɜ.Ё(var4.Ȉ);
+               }
+
+               var10018 = var8;
+               Configuration.getFile();
+               File.exists();
+            }
+
+            label177: {
+               if (var3 != false) {
+                  if (var10018 != false) {
+                     JsonConfiguration.read(var8);
+                     ʀ.ɖ();
+                     Iterator var24 = List.iterator();
+
+                     while (Iterator.hasNext()) {
+                        ƞ var28 = (ƞ)Iterator.next();
+                        ListSetting.add(org.rusherhack.client.impl.ƞ.ɗ());
+                        if (var3 == false) {
+                           break label172;
+                        }
+                     }
+
+                     org.rusherhack.client.џ.ʬ();
+                     û.Ȩ();
+                     ɜ.Ё(var4.ɻ);
+                  }
+
+                  var10018 = var9;
+                  if (var3 == false) {
+                     break label177;
+                  }
+
+                  Configuration.getFile();
+                  File.exists();
+               }
+
+               if (var10018 == false) {
+                  break label171;
+               }
+
+               JsonConfiguration.read(var9);
+            }
+
+            ʀ.ɖ();
+            List.iterator();
+         }
+
+         while (true) {
+            if (!Iterator.hasNext()) {
+               org.rusherhack.client.џ.ʬ();
+               û.Ȩ();
+               ɜ.Ё(var4.ŗ);
+               break;
+            }
+
+            ƞ var29 = (ƞ)Iterator.next();
+            if (var3 == false) {
+               break;
+            }
+
+            ListSetting.add(org.rusherhack.client.impl.ƞ.ɗ());
+         }
+      }
+
+      if (var3 == false) {
+         Setting.Ǭ(!Setting.ϓ());
+      }
+   }
+
+   @Subscribe
+   private void Ϗ(EventMouse$Key var1) {
+      int var4 = ͼ.Ӆ();
+      ҁ var5 = this;
+      class_437 var6 = Globals.mc.field_1755;
+      EventMouse$Key var10000 = Globals.mc.field_1755 instanceof class_465;
+      if (var4 != 0) {
+         if (var10000 == 0) {
+            return;
+         }
+
+         var10000 = var1;
+         EventMouse$Key.getAction();
+      }
+
+      int var10001 = 2 ^ 3;
+      int var10003 = 2 ^ 3;
+      if (var10000 == var10001) {
+         var7 = var5;
+         label78:
+         if (var4 != 0) {
+            if (var5.ƞ != null) {
+               var7 = var5;
+               if (var4 == 0) {
+                  break label78;
+               }
+
+               if (!class_342.method_49606()) {
+                  int var10002 = 5 >> 3;
+                  boolean var10004 = true;
+                  class_342.method_25365((var10002 != 0));
+               }
+            }
+
+            var7 = var5;
+         }
+
+         var8 = var7.х;
+         label71:
+         if (var4 != 0) {
+            if (var7.х != null) {
+               var8 = var5.х;
+               if (var4 == 0) {
+                  break label71;
+               }
+
+               if (!class_4185.method_49606()) {
+                  int var10 = 2 & 5;
+                  boolean var12 = true;
+                  class_4185.method_25365((var10 != 0));
+               }
+            }
+
+            var8 = var5.կ;
+         }
+
+         if ((var4 == 0 || var8 != null) && (var4 == 0 || !class_4185.method_49606())) {
+            var10001 = 3 & 4;
+            boolean var11 = true;
+            class_4185.method_25365((var10001 != 0));
+         }
+      }
+   }
+
+   @Subscribe
+   private void ԁ(EventScreen$BuildButtons var1) {
+      long var2 = a ^ 57281143851256L;
+      Object var4 = ͼ.ǘ();
+      ҁ var19 = this;
+      class_437 var5;
+      class_437 var10001 = var5 = EventScreen.getScreen();
+      if (var4 == 0) {
+         if (!(var10001 instanceof class_465)) {
+            return;
+         }
+
+         var10001 = var5;
+      }
+
+      class_465 var18;
+      if (!((var18 = (class_465)var10001) instanceof class_481)) {
+         IMixinAbstractContainerScreen var20 = (IMixinAbstractContainerScreen)var18;
+         Boolean var10002 = (Boolean)Setting.getValue();
+         IFeature var10003 = Boolean.booleanValue();
+         if (var4 == 0) {
+            if (var10003 != false) {
+               String var10004 = (String)var4;
+               if (var4 == 0 && var19.ƞ == null) {
+                  String var21 = "";
+               } else {
+                  var10004 = class_342.method_1882();
+               }
+
+               label64: {
+                  String var7 = var10004;
+                  int var6 = IMixinAbstractContainerScreen.getImageWidth();
+                  int var10005 = 3 >> 2;
+                  boolean var10007 = true;
+                  int var8 = var10005;
+                  class_342 var24 = new class_342;
+                  class_327 var10009 = Globals.mc.field_1772;
+                  int var10013 = 1;
+                  int var10010 = var18.field_22789 / 2;
+                  boolean var10014 = true;
+                  Object var36 = var10010 - var6 / 2;
+                  var10014 = true;
+                  int var10011 = var18.field_22790 / 2;
+                  var10013 = IMixinAbstractContainerScreen.getImageHeight();
+                  boolean var10016 = true;
+                  int var10012 = var20 - var10013 / 2;
+                  boolean var10015 = true;
+                  var10012 = var10012 - 14 + var8;
+                  var10016 = true;
+                  var10009./* $VF: Unable to resugar constructor */<init>(
+                     (class_327)var36, var10011, var10012, var6, 12, class_2561.method_43470(EnchantReference.$("b'P0R*"))
+                  );
+                  class_342 var13 = var24;
+                  ((ҁ)var24).ƞ = var13;
+                  if (var4 == false) {
+                     Boolean var25 = (Boolean)Setting.getValue();
+                     if (!Boolean.booleanValue()) {
+                        break label64;
+                     }
+                  }
+
+                  class_342.method_1852(var7);
+               }
+
+               IMixinScreen.invokeAddRenderableWidget(var19.ƞ);
+            }
+
+            var10003 = var19.Ă;
+            Boolean var22 = (Boolean)Setting.getValue();
+            Boolean.booleanValue();
+         }
+
+         if (var4 == 0) {
+            if (var10003 == false) {
+               return;
+            }
+
+            var10003 = var19;
+            ψ(var18);
+         }
+
+         if (var10003 != false) {
+            class_5250 var23 = class_2561.method_43470(org.rusherhack.client.impl.render.ԡ.Ǥ("f,P9Y"));
+            class_4241 var14 = var1x -> {
+               ҁ var9 = this;
+               Ȭ var8x = Ȭ.STEAL;
+               var9.ͷ = var8x;
+            };
+            class_4185.method_46430(var23, var14);
+            int var26 = 2 ^ 3;
+            Objects.requireNonNull(Globals.mc.field_1772);
+            int var10008 = 1;
+            boolean var32 = true;
+            class_7840.method_46437(35, 9 + 6);
+            var32 = true;
+            int var10006 = var18.field_22789 / 2;
+            var10008 = IMixinAbstractContainerScreen.getImageWidth();
+            int var38 = 1;
+            var26 = var20 + var10008 / 2;
+            var38 = true;
+            var10008 = var18.field_22790 / 2;
+            int var37 = IMixinAbstractContainerScreen.getImageHeight();
+            int var45 = 1;
+            class_7840 var30 = class_7840.method_46433(var10008, var20 - var37 / 2);
+            class_4185 var15 = class_7840.method_46431();
+            ((ҁ)var30).կ = var15;
+            var10008 = 30897;
+            long var34 = 3421093576176072898L ^ var2;
+            class_5250 var35 = class_2561.method_43470(EnchantReference.$("w+]."));
+            class_4241 var16 = var1x -> {
+               ҁ var9 = this;
+               Ȭ var8x = Ȭ.FILL;
+               var9.ͷ = var8x;
+            };
+            class_4185.method_46430(var35, var16);
+            int var42 = 3 & 5;
+            Objects.requireNonNull(Globals.mc.field_1772);
+            var45 = true;
+            int var51 = 1;
+            class_7840.method_46437(35, 9 + 6);
+            var51 = true;
+            var38 = var18.field_22789 / 2;
+            var45 = IMixinAbstractContainerScreen.getImageWidth();
+            boolean var57 = true;
+            var42 = var20 + var45 / 2;
+            var57 = true;
+            var45 = var18.field_22790 / 2;
+            int var55 = IMixinAbstractContainerScreen.getImageHeight();
+            boolean var10018 = true;
+            var51 = var20 - var55 / 2;
+            boolean var10017 = true;
+            var51 += 9;
+            var10017 = true;
+            class_7840 var49 = class_7840.method_46433(var45, var51 + 7);
+            class_4185 var17 = class_7840.method_46431();
+            ((ҁ)var49).х = var17;
+            IMixinScreen.invokeAddRenderableWidget(var19.կ);
+            IMixinScreen.invokeAddRenderableWidget(var19.х);
+         }
+      }
+   }
+
+   @Subscribe
+   private void ą(Ǽ var1) {
+      int var4;
+      ҁ var7;
+      label46: {
+         var4 = ͼ.Ӆ();
+         ҁ var5 = this;
+         class_437 var6 = Globals.mc.field_1755;
+         BooleanSetting var10000 = Globals.mc.field_1755 instanceof class_465;
+         if (var4 != 0) {
+            if (var10000 == false) {
+               return;
+            }
+
+            var7 = var5;
+            if (var4 == 0) {
+               break label46;
+            }
+
+            var10000 = var5.Ѡ;
+            Boolean var10001 = (Boolean)Setting.getValue();
+            Boolean.booleanValue();
+         }
+
+         if (var10000 == false) {
+            return;
+         }
+
+         var7 = var5;
+      }
+
+      if ((var4 == 0 || var7.ƞ != null) && class_342.method_25370()) {
+         int var10004 = 3 & 5;
+         EventCancellable.setCancelled(true & true);
+      }
+   }
+
+   private static class_151 a(class_151 var0) {
+      return var0;
+   }
+
+   private static String a(byte[] var0) {
+      int var1 = 0;
+      int var2;
+      char[] var3 = new char[var2 = var0.length];
+
+      for (int var4 = 0; var4 < var2; var4++) {
+         int var5;
+         if ((var5 = 255 & var0[var4]) < 192) {
+            var3[var1++] = (char)var5;
+         } else if (var5 < 224) {
+            int var6 = (char)((char)(var5 & 31) << 6);
+            var5 = var0[++var4];
+            var6 = (char)(var6 | (char)(var5 & 63));
+            var3[var1++] = (char)var6;
+         } else if (var4 < var2 - 2) {
+            int var12 = (char)((char)(var5 & 15) << '\f');
+            var5 = var0[++var4];
+            var12 = (char)(var12 | (char)(var5 & 63) << 6);
+            var5 = var0[++var4];
+            var12 = (char)(var12 | (char)(var5 & 63));
+            var3[var1++] = (char)var12;
+         }
+      }
+
+      return new String(var3, 0, var1);
+   }
+}

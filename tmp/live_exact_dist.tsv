@@ -1,0 +1,19 @@
+# start Tue Nov 03 18:59:32 CET 2026
+W	org.rusherhack.client.api.config.Configuration	4200	0	32*'
+W	org.rusherhack.client.api.config.Configuration	16129	0	>k}o
+H	org.rusherhack.client.api.config.Configuration	23322	9ddddfbb57b6989	6ada1ef9907d	13171167de86	4	\u0011&>+2#w38g452&#"w32*'g4(9!> w!>+2
+W	org.rusherhack.client.api.config.Configuration	25995	0	L1
+H	org.rusherhack.client.api.config.Configuration	3959	1a603ed3aad763d5	17f37fc1ce4e	13171167de86	3	Config/
+W	org.rusherhack.client.api.config.JsonConfiguration	28729	2	.json
+W	org.rusherhack.client.api.config.JsonConfiguration	26889	2	.json
+H	org.rusherhack.client.api.config.JsonConfiguration	1915	e40b0c6d9eda745	120a87d9e018	53778e2f6542	6	Could not create temp file for 
+H	org.rusherhack.client.api.config.TextConfiguration	9333	74b2b0c3735ec77e	79c1c6036d6f	38bccff5e835	6	Could not create temp file for 
+W	org.rusherhack.client.api.config.TextConfiguration	16503	2	.txt
+W	org.rusherhack.client.api.config.TextConfiguration	19697	2	.txt
+W	org.rusherhack.client.api.utils.WebUtils	3612	1	y}Tf_|N?nkJw
+H	org.rusherhack.client.api.utils.WebUtils	20215	18a9a0b8a1e62f00	46d5f4fd6a2a	2d31bf4c0023	7	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4758.102 Safari/537.36
+H	org.rusherhack.client.api.utils.WebUtils	30339	250c9b3ef9761773	46d5f4fd6a2a	2d31bf4c0023	3	RusherHack-Client/
+W	org.rusherhack.client.api.utils.WebUtils	23354	1	IUyT1g{CrR
+W	org.rusherhack.client.api.utils.WebUtils	27543	1	y}Tf_|N?nkJw
+# rows=533 noClass=462 noHelper=0 noSeed=0 decoded=16 strong=6 classesWithStrong=4
+# done

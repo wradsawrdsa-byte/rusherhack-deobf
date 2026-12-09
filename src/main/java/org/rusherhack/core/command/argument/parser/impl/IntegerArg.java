@@ -1,0 +1,467 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package org.rusherhack.core.command.argument.parser.impl;
+
+import java.lang.invoke.CallSite;
+import java.lang.invoke.MethodHandle;
+import java.lang.invoke.MethodHandles;
+import java.lang.invoke.MethodType;
+import java.lang.invoke.MutableCallSite;
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+import java.security.Key;
+import javax.crypto.Cipher;
+import javax.crypto.SecretKeyFactory;
+import javax.crypto.spec.DESKeySpec;
+import javax.crypto.spec.IvParameterSpec;
+import org.rusherhack.client.api.ui.ElementBase;
+import org.rusherhack.client.impl.RusherhackImpl47;
+import org.rusherhack.core.command.argument.parser.IArg;
+import org.rusherhack.core.command.exceptions.ArgumentException;
+import org.rusherhack.core.command.processing.CommandProcessingSink;
+import org.rusherhack.local.LocalAccess;
+
+public final class IntegerArg
+implements IArg<Integer> {
+    private static final long a = RusherhackImpl47.a(8251150820056004623L, -2887797820488614473L, MethodHandles.lookup().lookupClass()).a(74808925211241L);
+    private static final String c;
+    private static final Object[] d;
+    private static final String[] e;
+
+    @Override
+    public Integer parse(CommandProcessingSink commandProcessingSink, String object) {
+        long l = a ^ 0x36DD5EA76ABCL;
+        IntegerArg integerArg = object2;
+        Object object2 = object;
+        object = integerArg;
+        try {
+            return (int)Double.parseDouble((String)object2);
+        }
+        catch (Throwable throwable) {
+            throw new ArgumentException(ElementBase.$(c));
+        }
+    }
+
+    /*
+     * Enabled aggressive block sorting
+     */
+    static {
+        d = new Object[13];
+        e = new String[13];
+        IntegerArg.b();
+        long l = a ^ 0x60BF5B731B23L;
+        Cipher cipher = Cipher.getInstance("DES/CBC/PKCS5Padding");
+        SecretKeyFactory secretKeyFactory = SecretKeyFactory.getInstance("DES");
+        byte[] byArray = new byte[8];
+        byte[] byArray2 = byArray;
+        byArray[0] = (byte)(l >>> 56);
+        int n = 1;
+        while (true) {
+            if (n >= 8) {
+                cipher.init(2, (Key)secretKeyFactory.generateSecret(new DESKeySpec(byArray2)), new IvParameterSpec(new byte[8]));
+                byte[] byArray3 = cipher.doFinal("u\u00d4|\f\u00a4\u00e2;V\u0098f\u00ee\u009a$Y$\u00df".getBytes("ISO-8859-1"));
+                c = IntegerArg.a(byArray3).intern();
+                break;
+            }
+            byArray2 = byArray2;
+            byArray2[n] = (byte)(l << n * 8 >>> 56);
+            ++n;
+        }
+    }
+
+    private static String a(byte[] byArray) {
+        int n = 0;
+        int n2 = byArray.length;
+        char[] cArray = new char[n2];
+        for (int i = 0; i < n2; ++i) {
+            char c;
+            int n3 = 0xFF & byArray[i];
+            if (n3 < 192) {
+                cArray[n++] = (char)n3;
+                continue;
+            }
+            if (n3 < 224) {
+                c = (char)((char)(n3 & 0x1F) << 6);
+                n3 = byArray[++i];
+                c = (char)(c | (char)(n3 & 0x3F));
+                cArray[n++] = c;
+                continue;
+            }
+            if (i >= n2 - 2) continue;
+            c = (char)((char)(n3 & 0xF) << 12);
+            n3 = byArray[++i];
+            c = (char)(c | (char)(n3 & 0x3F) << 6);
+            n3 = byArray[++i];
+            c = (char)(c | (char)(n3 & 0x3F));
+            cArray[n++] = c;
+        }
+        return new String(cArray, 0, n);
+    }
+
+    private static int e(long l, long l2) {
+        int n;
+        int n2;
+        int n3 = (int)((l ^= l2 << 48 | l2) >>> 46);
+        if (e[n3] != null) {
+            return n3;
+        }
+        Object object = d[n3];
+        if (!(object instanceof String)) {
+            return n3;
+        }
+        int n4 = 0;
+        n4 = switch ((int)(l >>> 42 & 0x3FL)) {
+            case 0 -> 48;
+            case 1 -> 4;
+            case 2 -> 16;
+            case 3 -> 15;
+            case 4 -> 54;
+            case 5 -> 29;
+            case 6 -> 58;
+            case 7 -> 11;
+            case 8 -> 9;
+            case 9 -> 61;
+            case 10 -> 27;
+            case 11 -> 3;
+            case 12 -> 14;
+            case 13 -> 37;
+            case 14 -> 43;
+            case 15 -> 53;
+            case 16 -> 2;
+            case 17 -> 6;
+            case 18 -> 49;
+            case 19 -> 36;
+            case 20 -> 19;
+            case 21 -> 1;
+            case 22 -> 32;
+            case 23 -> 59;
+            case 24 -> 13;
+            case 25 -> 51;
+            case 26 -> 23;
+            case 27 -> 26;
+            case 28 -> 38;
+            case 29 -> 34;
+            case 30 -> 12;
+            case 31 -> 10;
+            case 32 -> 42;
+            case 33 -> 62;
+            case 34 -> 0;
+            case 35 -> 21;
+            case 36 -> 52;
+            case 37 -> 17;
+            case 38 -> 40;
+            case 39 -> 45;
+            case 40 -> 7;
+            case 41 -> 24;
+            case 42 -> 8;
+            case 43 -> 39;
+            case 44 -> 46;
+            case 45 -> 57;
+            case 46 -> 18;
+            case 47 -> 47;
+            case 48 -> 41;
+            case 49 -> 5;
+            case 50 -> 44;
+            case 51 -> 63;
+            case 52 -> 30;
+            case 53 -> 35;
+            case 54 -> 55;
+            case 55 -> 33;
+            case 56 -> 60;
+            case 57 -> 31;
+            case 58 -> 56;
+            case 59 -> 22;
+            case 60 -> 28;
+            case 61 -> 25;
+            case 62 -> 50;
+            default -> 20;
+        };
+        int[] nArray = new int[6];
+        int n5 = 0;
+        while (n5 < 6) {
+            n2 = 7 * (5 - n5);
+            n = (int)(l >>> n2 & 0x7FL);
+            if ((n -= n4) < 0) {
+                n += 128;
+            }
+            nArray[n5] = n;
+            ++n5;
+        }
+        char[] cArray = ((String)object).toCharArray();
+        n2 = 0;
+        while (n2 < cArray.length) {
+            n = nArray[n2 % nArray.length];
+            if (n == 0) break;
+            cArray[n2] = (char)(cArray[n2] ^ n);
+            ++n2;
+        }
+        IntegerArg.e[n3] = new String(cArray);
+        return n3;
+    }
+
+    private static void b() {
+        Object[] objectArray = d;
+        d[0] = "\u0013gqp\u001cH\u0018h`?{J\rc`t@";
+        objectArray[1] = Integer.TYPE;
+        IntegerArg.e[1] = "java/lang/Integer";
+        objectArray[2] = "#j\blM.(e\u0019#'-<i\u0012h";
+        objectArray[3] = "Jx\u0000ex\u001bAw\u0011*\u0005\u0003Rp\u0018c";
+        objectArray[4] = Double.TYPE;
+        IntegerArg.e[4] = "java/lang/Double";
+        objectArray[5] = "%^\u000f^>19D\r\u0002$%)GF\u0013 -/B\u001c^-4#\u0002\u001d\u0019b\u0001&I\u0005\u0015\"0\bM\u001b\u0015";
+        objectArray[6] = "\b\u001dX\u001c\u0006X\u0014\u0007Z@\u001cL\u0004\u0004\u0011Q\u001b_\u0002A\\]\u0019@\u0006\u0001[\u001c\u0015_\u0000\u001aRW\u001aYI\u001f^@\u0007H\u0015AV_\u0004AI&QF\u0011J\u0002\u001d~@\u0013";
+        objectArray[7] = "QOj%\r[MUhy\u0017O]V#h\u0010\\[\u0013nd\u0012C_Si%\u000f\\Q^hx\fGPZ#H\u0010CS\\co/\\Q^hx\fGPZ^b\u0011E";
+        objectArray[8] = "t;\u0011T11\u007f4\u0000\u001bP?t?\u0004A";
+        objectArray[9] = "!@]\u001a\u0013\no]\u0003\u000e/\rtXF\u0018/H|PC\u0016D\u000fd\u0013@u\u0015I`N\u0000\u0019\u0011\u0013yE=N\u0015\u0004gI\u0001O\u0017E\u001d";
+        objectArray[10] = "\u0015$#M67\u0014&b7#bJc?p3\u000b^f>\n<:K$(7f1_d9\u000bg3\u001e\u001e";
+        objectArray[11] = "U\u000ePo2p\u0003SD8Sb\u0005\u0013No\u001f}\u0011\u0003QoS P\u0014Y??$\n\rR\u0002hw\u0013\u0000N\u007fo\"T\r5";
+        Object[] objectArray2 = objectArray;
+        objectArray[12] = "}N\u000f.]\u0004,IY*&MANYiJ\\-J\u0003pAa{H\u0018x\u001b\r\u007f\u0012\u0001s&";
+    }
+
+    private static Class f(long l, long l2) {
+        Object object;
+        Class<?> clazz;
+        block2: {
+            clazz = null;
+            int n = IntegerArg.e(l, l2);
+            object = d[n];
+            try {
+                if (!(object instanceof String)) break block2;
+                IntegerArg.d[n] = clazz = Class.forName(e[n]);
+            }
+            catch (Exception exception) {
+                throw new RuntimeException(exception.toString());
+            }
+        }
+        clazz = (Class<?>)object;
+        return clazz;
+    }
+
+    private static Field c(Class clazz, String string, Class clazz2) {
+        for (Field field : clazz.getDeclaredFields()) {
+            if (!field.getName().equals(string) || field.getType() != clazz2) continue;
+            return field;
+        }
+        return null;
+    }
+
+    private static Field d(Class clazz, String string, Class clazz2) {
+        Field field = IntegerArg.c(clazz, string, clazz2);
+        if (field != null) {
+            return field;
+        }
+        Class<?>[] classArray = clazz.getInterfaces();
+        if (classArray != null) {
+            for (int i = 0; i < classArray.length; ++i) {
+                field = IntegerArg.d(classArray[i], string, clazz2);
+                if (field == null) continue;
+                return field;
+            }
+        }
+        return null;
+    }
+
+    private static Field g(long l, long l2) {
+        int n = IntegerArg.e(l, l2);
+        Object object = d[n];
+        if (object instanceof String) {
+            String string = e[n];
+            int n2 = string.indexOf(8);
+            Class clazz = IntegerArg.f(Long.parseLong(string.substring(0, n2), 36), 0L);
+            int n3 = string.indexOf(8, ++n2);
+            String string2 = string.substring(n2, n3);
+            Class clazz2 = IntegerArg.f(Long.parseLong(string.substring(++n3), 36), 0L);
+            Class clazz3 = clazz;
+            while (true) {
+                Field field;
+                if ((field = IntegerArg.c(clazz3, string2, clazz2)) != null) {
+                    IntegerArg.d[n] = field;
+                    return field;
+                }
+                Class<?>[] classArray = clazz3.getInterfaces();
+                if (classArray != null) {
+                    for (int i = 0; i < classArray.length; ++i) {
+                        field = IntegerArg.d(classArray[i], string2, clazz2);
+                        if (field == null) continue;
+                        IntegerArg.d[n] = field;
+                        return field;
+                    }
+                }
+                if (clazz3.getName().equals("java.lang.Object")) break;
+                if ((clazz3 = clazz3.getSuperclass()) != null) continue;
+                clazz3 = IntegerArg.f(631776596371986L, 0L);
+            }
+            StringBuffer stringBuffer = new StringBuffer();
+            stringBuffer.append("NoSuchFieldException in ").append(clazz.getName()).append(' ').append(clazz2.getName()).append(' ').append(string2);
+            throw new RuntimeException(stringBuffer.toString());
+        }
+        return (Field)object;
+    }
+
+    private static Method c(Class clazz, String string, Class clazz2, int n, Class[] classArray) {
+        block0: for (Method method : clazz.getDeclaredMethods()) {
+            Class<?>[] classArray2;
+            if (!method.getName().equals(string) || method.getReturnType() != clazz2 || (classArray2 = method.getParameterTypes()).length != n) continue;
+            for (int i = 0; i < n; ++i) {
+                if (classArray2[i] != classArray[i]) continue block0;
+            }
+            return method;
+        }
+        return null;
+    }
+
+    private static Method d(Class clazz, String string, Class clazz2, int n, Class[] classArray) {
+        Method method = IntegerArg.c(clazz, string, clazz2, n, classArray);
+        if (method != null) {
+            return method;
+        }
+        Class<?>[] classArray2 = clazz.getInterfaces();
+        if (classArray2 != null) {
+            for (int i = 0; i < classArray2.length; ++i) {
+                method = IntegerArg.d(classArray2[i], string, clazz2, n, classArray);
+                if (method == null) continue;
+                return method;
+            }
+        }
+        return null;
+    }
+
+    private static Method h(long l, long l2) {
+        int n = IntegerArg.e(l, l2);
+        Object object = d[n];
+        if (object instanceof String) {
+            Class<?>[] classArray;
+            Class clazz;
+            Class clazz2;
+            Class[] classArray2;
+            int n2;
+            String string;
+            Class clazz3;
+            block10: {
+                String string2 = e[n];
+                int n3 = string2.indexOf(8);
+                clazz3 = IntegerArg.f(Long.parseLong(string2.substring(0, n3), 36), 0L);
+                int n4 = string2.indexOf(8, ++n3);
+                string = string2.substring(n3, n4);
+                int n5 = -1;
+                int n6 = n4;
+                do {
+                    ++n5;
+                    ++n6;
+                } while ((n6 = string2.indexOf(8, n6)) > -1);
+                n2 = n5 - 1;
+                classArray2 = new Class[n2];
+                clazz2 = null;
+                n6 = n4 + 1;
+                for (int i = 0; i < n5; ++i) {
+                    int n7 = string2.indexOf(8, n6);
+                    clazz2 = IntegerArg.f(Long.parseLong(string2.substring(n6, n7), 36), 0L);
+                    if (i < n2) {
+                        classArray2[i] = clazz2;
+                    }
+                    n6 = n7 + 1;
+                }
+                clazz = clazz3;
+                do {
+                    if ((classArray = IntegerArg.c(clazz, string, clazz2, n2, classArray2)) != null) {
+                        IntegerArg.d[n] = classArray;
+                        return classArray;
+                    }
+                    if (clazz.getName().equals("java.lang.Object")) break block10;
+                } while ((clazz = clazz.getSuperclass()) != null);
+                clazz = IntegerArg.f(631776596371986L, 0L);
+            }
+            clazz = clazz3;
+            while (true) {
+                if ((classArray = clazz.getInterfaces()) != null) {
+                    for (int i = 0; i < classArray.length; ++i) {
+                        Method method = IntegerArg.d(classArray[i], string, clazz2, n2, classArray2);
+                        if (method == null) continue;
+                        IntegerArg.d[n] = method;
+                        return method;
+                    }
+                }
+                if (clazz.getName().equals("java.lang.Object")) break;
+                if ((clazz = clazz.getSuperclass()) != null) continue;
+                clazz = IntegerArg.f(631776596371986L, 0L);
+            }
+            StringBuffer stringBuffer = new StringBuffer();
+            stringBuffer.append("NoSuchMethodException in ").append(clazz3.getName()).append(' ').append(clazz2.getName()).append(' ').append(string).append('(');
+            int n8 = 0;
+            while (n8 < n2) {
+                stringBuffer.append(classArray2[n8].getName());
+                if (++n8 >= n2) continue;
+                stringBuffer.append(", ");
+            }
+            stringBuffer.append(')');
+            throw new RuntimeException(stringBuffer.toString());
+        }
+        return (Method)object;
+    }
+
+    private static MethodHandle b(MethodHandles.Lookup lookup, MutableCallSite mutableCallSite, String string, MethodType methodType, long l, long l2) {
+        char c = string.charAt(0);
+        MethodHandle methodHandle = null;
+        Field field = null;
+        Method method = null;
+        try {
+            if (c == 'R' || c == '\u00f5' || c == '\u00d3' || c == '\u00eb') {
+                field = IntegerArg.g(l, l2);
+                Class<?> clazz = field.getDeclaringClass();
+                String string2 = field.getName();
+                Class<?> clazz2 = field.getType();
+                methodHandle = c == 'R' ? lookup.findGetter(clazz, string2, clazz2) : (c == '\u00f5' ? lookup.findSetter(clazz, string2, clazz2) : (c == '\u00d3' ? lookup.findStaticGetter(clazz, string2, clazz2) : lookup.findStaticSetter(clazz, string2, clazz2)));
+            } else {
+                method = IntegerArg.h(l, l2);
+                Class<?> clazz = method.getDeclaringClass();
+                String string3 = method.getName();
+                MethodType methodType2 = MethodType.methodType(method.getReturnType(), method.getParameterTypes());
+                methodHandle = c == '\u00fe' ? LocalAccess.findVirtual(lookup, clazz, string3, methodType2) : (c == '\u00ef' ? LocalAccess.findStatic(lookup, clazz, string3, methodType2) : LocalAccess.findSpecial(lookup, clazz, string3, methodType2, clazz));
+            }
+            return MethodHandles.dropArguments(methodHandle, methodType.parameterCount() - 2, new Class[]{Long.TYPE, Long.TYPE});
+        }
+        catch (Exception exception) {
+            StringBuilder stringBuilder = new StringBuilder();
+            stringBuilder.append(exception.getClass().getName()).append(" : ").append(field != null ? field.toString() : (method != null ? method.toString() : " null ")).append(" : ").append(exception.toString());
+            throw new RuntimeException(stringBuilder.toString());
+        }
+    }
+
+    private static Object b(MethodHandles.Lookup lookup, MutableCallSite mutableCallSite, String string, MethodType methodType, Object[] objectArray) {
+        int n = objectArray.length - 2;
+        long l = (Long)objectArray[n];
+        long l2 = (Long)objectArray[++n];
+        MethodHandle methodHandle = IntegerArg.b(lookup, mutableCallSite, string, methodType, l, l2);
+        mutableCallSite.setTarget(MethodHandles.explicitCastArguments(methodHandle, methodType));
+        return methodHandle.asSpreader(Object[].class, objectArray.length).invoke(objectArray);
+    }
+
+    private static CallSite a(MethodHandles.Lookup lookup, String string, MethodType methodType) {
+        MutableCallSite mutableCallSite = new MutableCallSite(methodType);
+        try {
+            mutableCallSite.setTarget(MethodHandles.explicitCastArguments(MethodHandles.insertArguments(zkmHandle0().asCollector(Object[].class, methodType.parameterCount()), 0, lookup, mutableCallSite, string, methodType), methodType));
+        }
+        catch (Exception exception) {
+            throw new RuntimeException("org/rusherhack/core/command/argument/parser/impl/IntegerArg" + " : " + string + " : " + methodType.toString(), exception);
+        }
+        return mutableCallSite;
+    }
+
+    /*
+     * Works around MethodHandle LDC.
+     */
+    static MethodHandle zkmHandle0() {
+        try {
+            return MethodHandles.lookup().findStatic(IntegerArg.class, "b", MethodType.fromMethodDescriptorString("(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/invoke/MutableCallSite;Ljava/lang/String;Ljava/lang/invoke/MethodType;[Ljava/lang/Object;)Ljava/lang/Object;", null));
+        }
+        catch (NoSuchMethodException | IllegalAccessException except) {
+            throw new IllegalArgumentException(except);
+        }
+    }
+    // zkm-decryptor-overload
+    static <T> T a(Object... args) { return null; }
+    static <T> T b(Object... args) { return null; }
+}
+

@@ -1,0 +1,64 @@
+== zkm rewrite ==
+rewrite exit=0
+Auto-detected ZKM runtime: node=org/rusherhack/client/impl/yd, table=org/rusherhack/client/impl/n, iface=org/rusherhack/client/impl/u | targetPrefixes=[org/], extraExact=0
+Loaded obf=1550, jnic=1, localIndys=1102, desInfos=1108, liveOverrides=0 (3178ms)
+After Forward Prop (15134ms):
+  STR:  ok=5653+0 / 5653 (unres=0, fail=0)
+  NUM:  ok=1708 / 1708 (unres=0, fail=0)
+  INDY: ok=95682 / 95682 (unres=0, fail=0)
+Back-solve round 1 (cap=80000): newly solved 0 methods (24136ms)
+Back-solve round 2 (cap=2000000): newly solved 0 methods (25091ms)
+FINAL after Back-Solve (25091ms):
+  STR:  ok=5653+0 / 5653 (unres=0, fail=0)
+  NUM:  ok=1708 / 1708 (unres=0, fail=0)
+  INDY: ok=95682 / 95682 (unres=0, fail=0)
+Analysis done in 31175ms. Loading lib hierarchy & starting rewrite...
+  [Flow] Step 1: Fake catches=18283, fakeHelpers=131, inlineXor7=0, charJumps=0
+  [Flow] Step 2: Opaque predicates detected=179, verified=179 (disqualified=0, getters=238)
+  [Flow] Step 3: Opaque jumps folded=832 across 574 methods
+  [Flow] Step 4: Stripped 43 / 179 unused opaque predicate suites
+  [Flatten] attempted=0, solved=0, deflattened=0 (jumpsRewired=0) | +STR=0, +NUM=0, +INDY=0
+  [Flow] Step 1: Fake catches=0, fakeHelpers=0, inlineXor7=0, charJumps=0
+  [Flow] Step 2: Opaque predicates detected=136, verified=136 (disqualified=0, getters=180)
+  [Flow] Step 3: Opaque jumps folded=0 across 0 methods
+  [Flow] Step 4: Stripped 0 / 136 unused opaque predicate suites
+  [Pass 3B round 1] delta=0 (total flatten solved=0, +STR=0, +NUM=0, +INDY=0)
+  [Flow] Step 5: StringConcatFactory=0, enumInners=6
+  [Pass 5 SafeCFD] changed=88/1550 classes, rounds=2, perClassSkipped=2842 (report=C:\Users\Saturn\Downloads\rusherdeobf\zkm-out\report.txt.cfd.tsv)
+=== ZKM (auto) REWRITE SUMMARY (57113ms) ===
+  Classes: rewritten=1550, jnic=1, passthrough=590, verifyOk=880, verifyErr=670, fallbackMaxs=570
+  STR: 5653 replaced (0 unres) | NUM: 1708 replaced (0 unres) | INDY: 95682 replaced (0 unres)
+  Cleaned: opaqueJumps=0, fakeCatches=59, fakeHelpers=131, clinitDes=702(direct=640), noPad=207, localIndy=1102, keyFields=920, zkmHelpers=15140
+-rw-r--r-- 1 Saturn 197121 7296768 Dec  7 23:43 /c/Users/Saturn/Downloads/rusherdeobf/zkm-out/step1.jar
+== zkm lambdas ==
+lambdas exit=0
+CHANGED_TOP:org/rusherhack/client/impl/?
+CHANGED_TOP:org/rusherhack/client/impl/?
+CHANGED_TOP:org/rusherhack/client/impl/?
+CHANGED_TOP:org/rusherhack/client/impl/?
+CHANGED_TOP:org/rusherhack/client/ð
+CHANGED_TOP:org/rusherhack/client/?
+CHANGED_TOP:org/rusherhack/client/?
+CHANGED_TOP:org/rusherhack/client/?
+CHANGED_TOP:org/rusherhack/client/?
+CHANGED_TOP:org/rusherhack/client/?
+CHANGED_TOP:org/rusherhack/client/?
+CHANGED_TOP:org/rusherhack/client/?
+CHANGED_TOP:org/rusherhack/core/bind/BindManagerBase
+CHANGED_TOP:org/rusherhack/core/command/CommandUtils
+CHANGED_TOP:org/rusherhack/core/command/processing/CommandProcessor
+CHANGED_TOP:org/rusherhack/core/event/EventBus
+CHANGED_TOP:org/rusherhack/core/logging/Logger
+CHANGED_TOP:org/rusherhack/core/setting/Setting
+CHANGED_TOP:org/rusherhack/mixin/mixins/common/render/MixinLevelRenderer
+RestoreLambdaSynthetics DONE: classesChanged=130 markedSyn=0 wrappedCtors=0 wrappedNonPriv=174
+total 15496
+drwxr-xr-x 1 Saturn 197121       0 Dec  7 23:43 .
+drwxr-xr-x 1 Saturn 197121       0 Dec  7 23:42 ..
+drwxr-xr-x 1 Saturn 197121       0 Dec  7 23:43 logs
+-rw-r--r-- 1 Saturn 197121    7234 Dec  7 23:43 report.txt
+-rw-r--r-- 1 Saturn 197121  538626 Dec  7 23:43 report.txt.cfd.tsv
+-rw-r--r-- 1 Saturn 197121 7296768 Dec  7 23:43 step1.jar
+-rw-r--r-- 1 Saturn 197121 7304888 Dec  7 23:43 step2.jar
+-rw-r--r-- 1 Saturn 197121  642330 Dec  7 23:43 strings.txt
+DONE-PIPELINE1

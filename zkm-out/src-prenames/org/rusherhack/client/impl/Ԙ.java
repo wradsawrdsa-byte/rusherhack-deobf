@@ -1,0 +1,193 @@
+package org.rusherhack.client.impl;
+
+import java.awt.Color;
+import net.minecraft.class_151;
+import org.rusherhack.client.api.render.IRenderer2D;
+import org.rusherhack.client.api.render.RenderContext;
+import org.rusherhack.client.api.setting.ColorSetting;
+import org.rusherhack.core.setting.Setting;
+import org.rusherhack.core.utils.ColorUtils;
+import org.rusherhack.core.utils.MathUtils;
+
+public final class Ԙ extends Ĩ {
+   public double ȷ;
+   public final float ӂ;
+   public double ώ;
+   public boolean ʓ;
+
+   @Override
+   public boolean mouseClicked(double var1, double var3, int var5) {
+      int var13 = var5;
+      Ԙ var14 = this;
+      int var12;
+      int var15 = var12 = 4 ^ 5;
+      var14.ʓ = (var12 != 0);
+      var14.mouseClicked(var1, var3, var13);
+      boolean var10002 = true;
+      return (var15 != 0);
+   }
+
+   @Override
+   public double ƣ() {
+      return this.ӂ;
+   }
+
+   @Override
+   public void mouseReleased(double var1, double var3, int var5) {
+      Ԙ var13 = this;
+      int var10001 = 2 & 5;
+      boolean var10003 = true;
+      int var12 = var10001;
+      var13.ʓ = (var12 != 0);
+   }
+
+   @Override
+   public void render(RenderContext var1, double var2, double var4) {
+      boolean var8;
+      Ԙ var9;
+      float var10;
+      label49: {
+         Ԙ var30;
+         label52: {
+            var8 = Ĩ.ĕ();
+            var9 = this;
+            IRenderer2D var26 = Ĩ.getRenderer();
+            var25 = var9.Ƣ.Ȏ;
+            var10 = var9.Ƣ.Ħ.Ĭ;
+            var10001 = var9.ʓ;
+            label47:
+            if (!var8) {
+               if (var9.ʓ) {
+                  var10001 = var25;
+                  boolean var10002 = ColorSetting.isRainbow();
+                  if (var8) {
+                     break label47;
+                  }
+
+                  if (var10002) {
+                     int var10003 = 3 ^ 3;
+                     boolean var10005 = true;
+                     int var19 = var10003;
+                     var9.ʓ = (var19 != 0);
+                  }
+               }
+
+               var30 = var9;
+               if (var8) {
+                  break label52;
+               }
+
+               var10001 = var9.ʓ;
+            }
+
+            if (var10001 == false) {
+               break label49;
+            }
+
+            var30 = var9;
+         }
+
+         Չ var31 = var30.Ƣ;
+         double var11 = ŝ.Ʈ();
+         var31 = ((Ĩ)var31).Ƣ;
+         double var13 = ŝ.ü() + var9.Ɣ;
+         var2 = MathUtils.clamp(var2 - var11, 0.0, var9.ӂ);
+         var4 = MathUtils.clamp(var4 - var13, 0.0, var9.ӂ);
+         double var20 = var2;
+         var9.ώ = var20;
+         double var22 = var4;
+         ((Ԙ)var31).ȷ = var22;
+         new Color();
+         this(ŉ.ҿ(var2, var4));
+         int var24 = ColorSetting.getAlpha();
+         Setting.setValue(ColorUtils.transparency((Color)var25, var24));
+      }
+
+      double var10004 = 0.0;
+      double var10006 = 0.0;
+      IRenderer2D.drawRectangle(0.0, var9.Ɣ, var9.ӂ, var9.ӂ, Color.HSBtoRGB(var10, 1.0F, 1.0F));
+      double var10009 = var9.ӂ;
+      double var10011 = var9.ӂ;
+      double var10012 = var9.ӂ;
+      Color var10013 = Color.WHITE;
+      double var10014 = (double)Color.getRGB();
+      Color var10015 = Color.WHITE;
+      int var10016 = Color.getRGB();
+      int var10017 = 5 >> 3;
+      boolean var10019 = true;
+      IRenderer2D.drawGradientRectangle(
+         var10009, 0.0, var10011, var10012, (double)var10013, var10014, (int)var10015, ColorUtils.transparency(var10016, var10017)
+      );
+      var10011 = var9.Ɣ + var9.ӂ;
+      var10012 = var9.ӂ;
+      double var38 = var9.ӂ;
+      Color var40 = Color.WHITE;
+      int var41 = Color.getRGB();
+      var10016 = 2 & 5;
+      boolean var10018 = true;
+      IRenderer2D.drawGradientRectangle(
+         0.0, var10011, var10012, var38, (double)var40, (double)ColorUtils.transparency(var41, var10016), (int)Color.BLACK, Color.getRGB()
+      );
+      double[] var29;
+      double[] var10010 = var29 = Ŗ();
+      int var35 = 2 & 5;
+      boolean var39 = true;
+      double var33 = var10010[var35];
+      int var42 = 4 ^ 5;
+      var10011 = var9.Ɣ + var29[4 ^ 5];
+      boolean var44 = true;
+      IRenderer2D.drawCircleOutline(var33, var10011, 1.5, 0.5F, -1);
+      if (!Setting.ϓ()) {
+         Ĩ.Ȍ(!var8);
+      }
+   }
+
+   public double[] Ŗ() {
+      boolean var3 = Ĩ.З();
+      Ԙ var4 = this;
+      ColorSetting var5 = var4.Ƣ.Ȏ;
+      if (ColorSetting.isRainbow()) {
+         ColorSetting.getRed();
+         float[] var6 = Color.RGBtoHSB(ColorSetting.getGreen(), (int)var5, ColorSetting.getBlue(), (float[])null);
+         int var10006 = 1;
+         double[] var10004 = new double[2];
+         var10006 = true;
+         var10006 = 5 >> 3;
+         int var10008 = 1;
+         int var10011 = 4 ^ 5;
+         var10004[var10006] = var4.ӂ * var6[4 ^ 5];
+         var10006 = 3 >> 1;
+         var10008 = 3 >> 1;
+         boolean var10012 = true;
+         var10004[var10006] = var4.ӂ * (1.0F - var6[2]);
+         return var10004;
+      } else {
+         int var10003 = 1;
+         double[] var10001 = new double[2];
+         var10003 = true;
+         var10003 = 3 >> 2;
+         int var10005 = 1;
+         var10001[var10003] = var4.ώ;
+         var10005 = 3 & 5;
+         var10001[3 & 5] = var4.ȷ;
+         return var10001;
+      }
+   }
+
+   public Ԙ(Չ var1, int var2, Չ var3) {
+      Չ var13 = var3;
+      Ԙ var14 = this;
+      int var10005 = 3 ^ 3;
+      this(var1, var2, var13);
+      boolean var10007 = true;
+      int var10 = var10005;
+      var14.ʓ = (var10 != 0);
+      double var11 = 0.0;
+      var14.ȷ = var11;
+      var14.Ƣ.ӂ = (float)(ŝ.getWidth() - 2.0);
+   }
+
+   private static class_151 a(class_151 var0) {
+      return var0;
+   }
+}

@@ -1,0 +1,31 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  org.spongepowered.asm.mixin.Mixin
+ *  org.spongepowered.asm.mixin.Pseudo
+ *  org.spongepowered.asm.mixin.injection.At
+ *  org.spongepowered.asm.mixin.injection.Inject
+ *  org.spongepowered.asm.mixin.injection.callback.CallbackInfo
+ */
+package org.rusherhack.mixin.mixins.common.compatibility.sodium;
+
+import net.minecraft.class_1087;
+import net.minecraft.class_2338;
+import net.minecraft.class_2680;
+import org.rusherhack.mixin.MixinHelper;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Pseudo;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
+@Pseudo
+@Mixin(targets={"net.caffeinemc.mods.sodium.client.render.chunk.compile.pipeline.BlockRenderer"}, remap=false)
+public class MixinBlockRenderer {
+    @Inject(method={"renderModel"}, at={@At(value="HEAD")}, cancellable=true, require=0)
+    private void renderModel(class_1087 class_10872, class_2680 class_26802, class_2338 class_23382, class_2338 class_23383, CallbackInfo callbackInfo) {
+        MixinHelper.onRenderBlock(class_26802, callbackInfo);
+    }
+}
+

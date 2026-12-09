@@ -1,0 +1,45 @@
+blocker	count
+blocked:call:java/lang/invoke/MethodHandles.lookup	1058
+unknown	1
+
+folded=92 fields=1151
+org/rusherhack/client/B.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/G.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/RusherHackAPI.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/bind/IBindManager.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/bind/key/GLFWConstants.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/bind/key/GLFWKey.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/bind/key/KeyboardKey.b  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/bind/key/MouseKey.b  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/config/Configuration.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/config/JsonConfiguration.b  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/config/TextConfiguration.b  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/EventQuit$Reason.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/EventQuit.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/EventTimerSpeed.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/chat/EventAddChat.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/chat/EventChatCommand.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/chat/EventChatMessage.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/input/EventInputTick.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/input/EventKeyboard.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/input/EventMouse$Key.b  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/input/EventMouse$Scroll.b  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/input/EventMouse.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/internal/EventNotification.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/screen/EventScreen$BuildButtons.b  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/screen/EventScreen$Change.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/screen/EventScreen$Initialize.b  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/client/screen/EventScreen.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/internal/EventCommand.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/internal/EventKeybindPress$Type.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/internal/EventKeybindPress.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/network/EventPacket.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/network/EventPlayerConnection$Action.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/network/EventPlayerConnection.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/player/EventInteract$Action.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/player/EventInteract.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/player/EventMove$FallOnBlock.b  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/player/EventMove$Mount.b  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/player/EventMove.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/player/EventPlayerUpdate.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup
+org/rusherhack/client/api/events/player/EventTravel$Action.a  <- blocked:call:java/lang/invoke/MethodHandles.lookup

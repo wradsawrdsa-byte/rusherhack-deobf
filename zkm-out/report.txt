@@ -1,0 +1,63 @@
+ZKM (auto) Rewrite completed in 57101ms
+Classes rewritten=1550, jnicPreserved=1, passthrough=590, fallbackMaxs=570
+Static BasicVerifier: ok=880, err=670
+Strings replaced: 5653 (unresolved=0, uniqueDecrypted=5447)
+Nums replaced:    1708 (unresolved=0)
+Indys replaced:   95682 (unresolved=0)
+Opaque jumps pruned: 0
+Fake catches removed: 59 (fake helpers removed=131)
+Clinit cleaned: DES=702 (directInlined=640), NoPad=207, LocalIndy=1102
+ZKM key fields removed: 920, ZKM helpers removed: 15140
+Dead prologue stores removed: 7538
+
+Verify errors (50):
+  org/rusherhack/client/B: AnalyzerException: Error at instruction 8: Expected I, but found R
+  org/rusherhack/client/G: AnalyzerException: Error at instruction 18: Incompatible stack heights
+  org/rusherhack/client/api/bind/key/GLFWConstants: AnalyzerException: Error at instruction 52: Incompatible stack heights
+  org/rusherhack/client/api/bind/key/KeyboardKey: AnalyzerException: Error at instruction 13: First argument: expected I, but found R
+  org/rusherhack/client/api/bind/key/MouseKey: AnalyzerException: Error at instruction 13: First argument: expected I, but found R
+  org/rusherhack/client/api/config/JsonConfiguration: AnalyzerException: Error at instruction 131: Second argument: expected I, but found R
+  org/rusherhack/client/api/config/TextConfiguration: AnalyzerException: Error at instruction 156: Second argument: expected I, but found R
+  org/rusherhack/client/api/events/internal/EventKeybindPress: AnalyzerException: Error at instruction 264: Expected I, but found R
+  org/rusherhack/client/api/feature/command/FeatureCommand: AnalyzerException: Error at instruction 68: Incompatible stack heights
+  org/rusherhack/client/api/feature/command/arg/BlockReference: AnalyzerException: Error at instruction 49: Expected I, but found R
+  org/rusherhack/client/api/feature/command/arg/EnchantReference: AnalyzerException: Error at instruction 47: Expected I, but found R
+  org/rusherhack/client/api/feature/command/arg/ItemReference: AnalyzerException: Error at instruction 47: Expected I, but found R
+  org/rusherhack/client/api/feature/command/arg/PlayerReference: AnalyzerException: Error at instruction 45: Expected I, but found R
+  org/rusherhack/client/api/feature/hud/HudElement: AnalyzerException: Error at instruction 28: First argument: expected D, but found R
+  org/rusherhack/client/api/feature/hud/IHudElement: AnalyzerException: Error at instruction 13: Expected an object reference or a return address, but found D
+  org/rusherhack/client/api/feature/hud/ListHudElement$1: AnalyzerException: Error at instruction 16: Incompatible stack heights
+  org/rusherhack/client/api/feature/hud/ListHudElement$2: AnalyzerException: Error at instruction 66: Incompatible stack heights
+  org/rusherhack/client/api/feature/hud/ListHudElement$ListItem: AnalyzerException: Error at instruction 130: Incompatible stack heights
+  org/rusherhack/client/api/feature/hud/ListHudElement: AnalyzerException: Error at instruction 51: First argument: expected I, but found R
+  org/rusherhack/client/api/feature/hud/ResizeableHudElement: AnalyzerException: Error at instruction 76: Expected I, but found R
+  org/rusherhack/client/api/feature/hud/ShortListHudElement$1: AnalyzerException: Error at instruction 16: Incompatible stack heights
+  org/rusherhack/client/api/feature/hud/ShortListHudElement$2: AnalyzerException: Error at instruction 66: Incompatible stack heights
+  org/rusherhack/client/api/feature/hud/ShortListHudElement: AnalyzerException: Error at instruction 341: Incompatible stack heights
+  org/rusherhack/client/api/feature/hud/TextHudElement$1: AnalyzerException: Error at instruction 16: Incompatible stack heights
+  org/rusherhack/client/api/feature/hud/TextHudElement$2: AnalyzerException: Error at instruction 16: Incompatible stack heights
+  org/rusherhack/client/api/feature/hud/TextHudElement: AnalyzerException: Error at instruction 181: Incompatible stack heights
+  org/rusherhack/client/api/feature/module/Module: AnalyzerException: Error at instruction 17: Expected an object reference or a return address, but found I
+  org/rusherhack/client/api/feature/module/ModuleCategory: AnalyzerException: Error at instruction 37: Incompatible stack heights
+  org/rusherhack/client/api/feature/module/ToggleableModule: AnalyzerException: Error at instruction 33: Incompatible stack heights
+  org/rusherhack/client/api/feature/window/PinnableWindow: AnalyzerException: Error at instruction 54: Incompatible stack heights
+  org/rusherhack/client/api/feature/window/ResizeableWindow: AnalyzerException: Error at instruction 57: Expected I, but found R
+  org/rusherhack/client/api/feature/window/Window: AnalyzerException: Error at instruction 8: Expected an object reference or a return address, but found D
+  org/rusherhack/client/api/plugin/Plugin: AnalyzerException: Error at instruction 14: Expected I, but found R
+  org/rusherhack/client/api/render/DrawMode: AnalyzerException: Error at instruction 35: Expected I, but found R
+  org/rusherhack/client/api/render/IRenderable2D: AnalyzerException: Error at instruction 11: Expected an object reference or a return address, but found D
+  org/rusherhack/client/api/render/IRenderer2D: AnalyzerException: Error at instruction 14: Expected F, but found D
+  org/rusherhack/client/api/render/IRenderer3D$1: AnalyzerException: Error at instruction 290: Incompatible stack heights
+  org/rusherhack/client/api/render/IRenderer3D: AnalyzerException: Error at instruction 16: Expected D, but found I
+  org/rusherhack/client/api/render/RenderContext: AnalyzerException: Error at instruction 41: Expected I, but found R
+  org/rusherhack/client/api/render/font/IFontRenderer: AnalyzerException: Error at instruction 16: Expected I, but found D
+  org/rusherhack/client/api/render/graphic/AbstractGraphic: AnalyzerException: Error at instruction 53: Incompatible stack heights
+  org/rusherhack/client/api/setting/BindSetting: AnalyzerException: Error at instruction 9: Expected an object reference or a return address, but found I
+  org/rusherhack/client/api/setting/BlockListSetting$1: AnalyzerException: Error at instruction 50: Second argument: expected I, but found R
+  org/rusherhack/client/api/setting/BlockListSetting$2: AnalyzerException: Error at instruction 93: Second argument: expected I, but found R
+  org/rusherhack/client/api/setting/BlockListSetting$3: AnalyzerException: Error at instruction 55: Second argument: expected I, but found R
+  org/rusherhack/client/api/setting/BlockListSetting: AnalyzerException: Error at instruction 54: Second argument: expected I, but found R
+  org/rusherhack/client/api/setting/ColorSetting: AnalyzerException: Error at instruction 10: Argument 2: expected I, but found R
+  org/rusherhack/client/api/setting/EntityTypeListSetting$1: AnalyzerException: Error at instruction 54: Second argument: expected I, but found R
+  org/rusherhack/client/api/setting/EntityTypeListSetting$2: AnalyzerException: Error at instruction 93: Second argument: expected I, but found R
+  org/rusherhack/client/api/setting/EntityTypeListSetting$3: AnalyzerException: Error at instruction 55: Second argument: expected I, but found R

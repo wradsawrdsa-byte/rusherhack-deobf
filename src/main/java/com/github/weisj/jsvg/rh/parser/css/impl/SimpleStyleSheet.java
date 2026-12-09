@@ -1,0 +1,70 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  org.jetbrains.annotations.NotNull
+ */
+package com.github.weisj.jsvg.rh.parser.css.impl;
+
+import com.github.weisj.jsvg.rh.parser.DomElement;
+import com.github.weisj.jsvg.rh.parser.css.StyleProperty;
+import com.github.weisj.jsvg.rh.parser.css.StyleSheet;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import org.jetbrains.annotations.NotNull;
+
+public final class SimpleStyleSheet
+implements StyleSheet {
+
+    private final @NotNull Map<String,  List< StyleProperty>> classRules = new HashMap<String, List<StyleProperty>>();
+
+    private final @NotNull Map<String,  List< StyleProperty>> idRules = new HashMap<String, List<StyleProperty>>();
+
+    private final @NotNull Map<String,  List< StyleProperty>> tagNameRules = new HashMap<String, List<StyleProperty>>();
+
+
+    public @NotNull Map<String,  List< StyleProperty>> classRules() {
+        return this.classRules;
+    }
+
+
+    public @NotNull Map<String,  List< StyleProperty>> idRules() {
+        return this.idRules;
+    }
+
+
+    public @NotNull Map<String,  List< StyleProperty>> tagNameRules() {
+        return this.tagNameRules;
+    }
+
+    void addTagNameRules(@NotNull String tagName,   List< StyleProperty> rule) {
+        this.tagNameRules.computeIfAbsent(tagName, k -> new ArrayList()).addAll(rule);
+    }
+
+    void addClassRules(@NotNull String className,   List< StyleProperty> rule) {
+        this.classRules.computeIfAbsent(className, k -> new ArrayList()).addAll(rule);
+    }
+
+    void addIdRules(@NotNull String id,   List< StyleProperty> rule) {
+        this.idRules.computeIfAbsent(id, k -> new ArrayList()).addAll(rule);
+    }
+
+    @Override
+    public void forEachMatchingRule(@NotNull DomElement element, @NotNull StyleSheet.RuleConsumer ruleConsumer) {
+        List<@NotNull StyleProperty> rules = this.tagNameRules.get(element.tagName());
+        if (rules != null) {
+            rules.forEach(ruleConsumer::applyRule);
+        }
+        if (element.id() != null && (rules = this.idRules.get(element.id())) != null) {
+            rules.forEach(ruleConsumer::applyRule);
+        }
+        for (String className : element.classNames()) {
+            rules = this.classRules.get(className);
+            if (rules == null) continue;
+            rules.forEach(ruleConsumer::applyRule);
+        }
+    }
+}
+

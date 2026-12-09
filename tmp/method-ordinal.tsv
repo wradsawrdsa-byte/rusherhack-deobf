@@ -1,0 +1,14 @@
+distClass	origClass	method	marker	plaintext
+org.rusherhack.client.impl.Module_D2017B	org.rusherhack.client.impl.T	getMetadata()Ljava/lang/String;	<enc:17eb5858>	}
+org.rusherhack.client.impl.C_E8093B	org.rusherhack.client.impl.ƍ	getComponents()[Lnet/minecraft/class_2561;	<enc:196d7c9e>	h
+org.rusherhack.client.impl.C_A73B74	org.rusherhack.client.impl.ƕ	ȑ(Lorg/rusherhack/core/command/processing/CommandProcessingSink;Ljava/lang/String;)Lorg/rusherhack/core/setting/Setting$ValueHolder;	<enc:a0b8f79>	{
+org.rusherhack.client.impl.C_AFC0B0	org.rusherhack.client.impl.Ʉ	Ʈ(Ljava/util/Optional;)Ljava/lang/String;	<enc:76f65a8b>	
+org.rusherhack.client.impl.C_A28A6E	org.rusherhack.client.impl.ʊ	getText()Lnet/minecraft/class_2561;	<enc:4bac54cc>	I
+org.rusherhack.client.impl.C_5A4EA1	org.rusherhack.client.impl.ʚ	в(Lorg/rusherhack/client/api/feature/module/Module;)Ljava/lang/String;	<enc:47fc346e>	yOyxXb
+org.rusherhack.client.impl.Module_17DEAA	org.rusherhack.client.impl.ͽ	ŋ(Lorg/rusherhack/client/api/events/network/EventPacket$Receive;)V	<enc:1b4f245>	
+org.rusherhack.client.impl.C_6126B4	org.rusherhack.client.impl.ά	getComponents()[Lnet/minecraft/class_2561;	<enc:2645d6fd>	
+org.rusherhack.client.impl.C_21404A	org.rusherhack.client.impl.в	Բ(Lnet/minecraft/class_2596;Z)Ljava/lang/String;	<enc:3c75ffeb>	
+org.rusherhack.client.impl.C_21404A	org.rusherhack.client.impl.в	ʯ(Ljava/lang/Object;I)Ljava/lang/String;	<enc:702a2c6e>	
+org.rusherhack.client.impl.C_21404A	org.rusherhack.client.impl.в	ʯ(Ljava/lang/Object;I)Ljava/lang/String;	<enc:214ef199>	
+org.rusherhack.client.impl.C_21404A	org.rusherhack.client.impl.в	ʯ(Ljava/lang/Object;I)Ljava/lang/String;	<enc:63d478a7>	
+org.rusherhack.client.impl.Module_3DA9FF	org.rusherhack.client.impl.ն	ҹ(Lorg/rusherhack/client/api/events/network/EventPacket$Receive;)V	<enc:78e1625f>	

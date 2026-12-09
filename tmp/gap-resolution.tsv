@@ -1,0 +1,13 @@
+runtimeClass	distClass	semanticName	treeFile	verdict
+org.rusherhack.client.impl.render.Ț	org.rusherhack.client.impl.render.C_416E32	FontRendererImpl	org/rusherhack/client/impl/render/FontRendererImpl.java	UNCONFIRMED []
+org.rusherhack.client.impl.events.game.render.Ճ	org.rusherhack.client.impl.events.game.render.Enum_9629E1	Render$30	org/rusherhack/client/impl/events/game/render/Render$30.java	CONFIRMED [POTION_EFFECTS_INVENTORY, TOAST_NOTIFICATION, POTION_EFFECTS]
+org.rusherhack.client.impl.ӌ	org.rusherhack.client.impl.Enum_C15DB9	Rusherhack$271	org/rusherhack/client/impl/Rusherhack$271.java	CONFIRMED [CROSSHAIR_PRIORITY, ENTITIES_BLOCKING, OUT_OF_WALL_RANGE]
+org.rusherhack.client.impl.ŧ	org.rusherhack.client.impl.Enum_792E51	Rusherhack$221	org/rusherhack/client/impl/Rusherhack.java	UNCONFIRMED []
+org.rusherhack.client.impl.Ŧ	org.rusherhack.client.impl.Module_6E4AC5	Colors	org/rusherhack/client/impl/Colors.java	CONFIRMED [GRADIENT, MAGENTA, RAINBOW]
+org.rusherhack.client.impl.ɂ	org.rusherhack.client.impl.Module_C2B813	Nuker	org/rusherhack/client/impl/Nuker.java	CONFIRMED [SELECTIVE, WHITELIST, SURVIVAL]
+org.rusherhack.client.impl.ʰ	org.rusherhack.client.impl.Enum_45FC7E	Rusherhack$196	org/rusherhack/client/impl/Rusherhack.java	UNCONFIRMED []
+org.rusherhack.client.impl.ɶ	org.rusherhack.client.impl.Module_8A8ADC	AutoMine	org/rusherhack/client/impl/AutoMine.java	CONFIRMED [SlukrcoAipnpnat, CONTINUOUS, PLAYER]
+org.rusherhack.mixin.Ĵ	org.rusherhack.mixin.Mixin_7D923F	Mixin	org/rusherhack/mixin/Mixin.java	UNCONFIRMED []
+org.rusherhack.client.impl.ɹ	org.rusherhack.client.impl.Module_20654F	AutoDisconnect	org/rusherhack/client/impl/AutoDisconnect.java	CONFIRMED [PIPJmiadeupt, Dkhvcmiesat, Amuapkuot]
+org.rusherhack.client.impl.render.Ț	org.rusherhack.client.impl.render.C_416E32	FontRendererImpl	org/rusherhack/client/impl/render/FontRendererImpl.java	UNCONFIRMED []
+org.rusherhack.client.impl.render.ԣ	org.rusherhack.client.impl.render.C_035E1F	RenderImpl	org/rusherhack/client/impl/render/RenderImpl.java	UNCONFIRMED []

@@ -1,0 +1,3881 @@
+Compiled from "?.java"
+public final class org.rusherhack.client.impl.render.C_1DE792 {
+  private final java.util.HashSet<net.minecraft.class_238> ?;
+
+  private final java.util.ArrayList<org.rusherhack.client.impl.render.C_1F2043> ?;
+
+  private final java.util.HashSet<org.rusherhack.client.impl.render.C_151FDE> ?;
+
+  private static java.lang.String[] Y;
+
+  private static final long a;
+
+  private static final java.lang.Object[] b;
+
+  private static final java.lang.String[] c;
+
+  public void ?(org.rusherhack.client.impl.render.C_1DE792...);
+    Code:
+       0: getstatic     #28                 // Field a:J
+       3: ldc2_w        #29                 // long 136637828779692l
+       6: lxor
+       7: lstore_2
+       8: aload_0
+       9: astore        6
+      11: ldc2_w        #31                 // long -5497349566547291326l
+      14: lload_2
+      15: pop2
+      16: pop2
+      17: invokestatic  #36                 // Method ì:()[Ljava/lang/String;
+      20: aload_1
+      21: dup
+      22: astore_1
+      23: arraylength
+      24: istore        5
+      26: astore        4
+      28: iconst_3
+      29: iconst_4
+      30: iand
+      31: iconst_1
+      32: dup
+      33: pop2
+      34: dup
+      35: istore_0
+      36: iload         5
+      38: if_icmpge     106
+      41: aload_1
+      42: iload_0
+      43: aaload
+      44: astore        7
+      46: aload         6
+      48: ldc2_w        #40                 // long -5496375383297717678l
+      51: lload_2
+      52: pop2
+      53: pop2
+      54: getfield      #43                 // Field ?:Ljava/util/HashSet;
+      57: iinc          0, 1
+      60: aload         7
+      62: ldc2_w        #40                 // long -5496375383297717678l
+      65: lload_2
+      66: pop2
+      67: pop2
+      68: getfield      #43                 // Field ?:Ljava/util/HashSet;
+      71: ldc2_w        #44                 // long -5494793192647237316l
+      74: lload_2
+      75: pop2
+      76: pop2
+      77: checkcast     #47                 // class java/util/Collection
+      80: invokevirtual #53                 // Method java/util/AbstractCollection.addAll:(Ljava/util/Collection;)Z
+      83: pop
+      84: aload         4
+      86: ifnonnull     117
+      89: iload_0
+      90: goto          36
+      93: ldc2_w        #54                 // long -5496514172692666273l
+      96: lload_2
+      97: pop2
+      98: pop2
+      99: checkcast     #26                 // class net/minecraft/class_151
+     102: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     105: athrow
+     106: aload         6
+     108: ldc2_w        #59                 // long -5497690123930826565l
+     111: lload_2
+     112: pop2
+     113: pop2
+     114: invokevirtual #64                 // Method ?:()V
+     117: return
+    Exception table:
+       from    to  target type
+          46    93    93   Class net/minecraft/class_151
+
+  public void ?();
+    Code:
+       0: getstatic     #28                 // Field a:J
+       3: ldc2_w        #66                 // long 545854932953l
+       6: lxor
+       7: lstore_1
+       8: aload_0
+       9: dup
+      10: dup_x1
+      11: ldc2_w        #68                 // long -4989401448750940573l
+      14: lload_1
+      15: pop2
+      16: pop2
+      17: getfield      #71                 // Field ?:Ljava/util/HashSet;
+      20: ldc2_w        #72                 // long -4987145612405962436l
+      23: lload_1
+      24: pop2
+      25: pop2
+      26: invokevirtual #78                 // Method java/util/HashSet.clear:()V
+      29: ldc2_w        #79                 // long -4986171364595170521l
+      32: lload_1
+      33: pop2
+      34: pop2
+      35: getfield      #43                 // Field ?:Ljava/util/HashSet;
+      38: ldc2_w        #72                 // long -4987145612405962436l
+      41: lload_1
+      42: pop2
+      43: pop2
+      44: invokevirtual #78                 // Method java/util/HashSet.clear:()V
+      47: ldc2_w        #81                 // long -4986398339727084086l
+      50: lload_1
+      51: pop2
+      52: pop2
+      53: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+      56: ldc2_w        #85                 // long -4989275585374180498l
+      59: lload_1
+      60: pop2
+      61: pop2
+      62: invokevirtual #89                 // Method java/util/ArrayList.clear:()V
+      65: return
+
+  private void ?(net.minecraft.class_238, boolean, boolean, boolean, boolean, boolean, boolean);
+    Code:
+       0: getstatic     #28                 // Field a:J
+       3: ldc2_w        #92                 // long 37508862807382l
+       6: lxor
+       7: lstore        8
+       9: aload_0
+      10: iload         7
+      12: istore_0
+      13: astore        7
+      15: ldc2_w        #94                 // long 8092726544553988280l
+      18: lload         8
+      20: pop2
+      21: pop2
+      22: invokestatic  #36                 // Method ì:()[Ljava/lang/String;
+      25: aload_1
+      26: dup
+      27: dup2
+      28: dup2
+      29: ldc2_w        #96                 // long 8090313926277931638l
+      32: lload         8
+      34: pop2
+      35: pop2
+      36: getfield      #103                // Field net/minecraft/class_238.field_1323:D
+      39: dstore        11
+      41: ldc2_w        #104                // long 8088670679977013796l
+      44: lload         8
+      46: pop2
+      47: pop2
+      48: getfield      #108                // Field net/minecraft/class_238.field_1322:D
+      51: dstore        13
+      53: ldc2_w        #109                // long 8089676103016286499l
+      56: lload         8
+      58: pop2
+      59: pop2
+      60: getfield      #113                // Field net/minecraft/class_238.field_1321:D
+      63: dstore        15
+      65: ldc2_w        #114                // long 8089742212626162942l
+      68: lload         8
+      70: pop2
+      71: pop2
+      72: getfield      #118                // Field net/minecraft/class_238.field_1320:D
+      75: dstore        17
+      77: ldc2_w        #119                // long 8088963092241220556l
+      80: lload         8
+      82: pop2
+      83: pop2
+      84: getfield      #123                // Field net/minecraft/class_238.field_1325:D
+      87: dstore        19
+      89: ldc2_w        #124                // long 8092804873732618365l
+      92: lload         8
+      94: pop2
+      95: pop2
+      96: getfield      #128                // Field net/minecraft/class_238.field_1324:D
+      99: dstore        21
+     101: astore        10
+     103: iload         4
+     105: aload         10
+     107: ifnonnull     241
+     110: ifeq          239
+     113: goto          130
+     116: ldc2_w        #129                // long 8089075310547315621l
+     119: lload         8
+     121: pop2
+     122: pop2
+     123: checkcast     #26                 // class net/minecraft/class_151
+     126: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     129: athrow
+     130: aload         7
+     132: ldc2_w        #131                // long 8092185347870274796l
+     135: lload         8
+     137: pop2
+     138: pop2
+     139: getfield      #71                 // Field ?:Ljava/util/HashSet;
+     142: new           #134                // class org/rusherhack/client/impl/render/C_151FDE
+     145: dup
+     146: new           #136                // class net/minecraft/class_243
+     149: dup
+     150: dload         11
+     152: dload         13
+     154: dload         15
+     156: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     159: new           #136                // class net/minecraft/class_243
+     162: dup
+     163: dload         17
+     165: dload         13
+     167: dload         15
+     169: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     172: new           #136                // class net/minecraft/class_243
+     175: dup
+     176: dload         11
+     178: dload         19
+     180: dload         15
+     182: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     185: new           #136                // class net/minecraft/class_243
+     188: dup
+     189: dload         17
+     191: dload         19
+     193: dload         15
+     195: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     198: ldc2_w        #141                // long 8090282567440622074l
+     201: lload         8
+     203: pop2
+     204: pop2
+     205: getstatic     #148                // Field net/minecraft/class_2350.field_11043:Lnet/minecraft/class_2350;
+     208: invokespecial #151                // Method org/rusherhack/client/impl/render/C_151FDE."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_2350;)V
+     211: ldc2_w        #152                // long 8088827351335344188l
+     214: lload         8
+     216: pop2
+     217: pop2
+     218: invokevirtual #157                // Method java/util/HashSet.add:(Ljava/lang/Object;)Z
+     221: pop
+     222: goto          239
+     225: ldc2_w        #129                // long 8089075310547315621l
+     228: lload         8
+     230: pop2
+     231: pop2
+     232: checkcast     #26                 // class net/minecraft/class_151
+     235: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     238: athrow
+     239: iload         5
+     241: aload         10
+     243: ifnonnull     377
+     246: ifeq          375
+     249: goto          266
+     252: ldc2_w        #129                // long 8089075310547315621l
+     255: lload         8
+     257: pop2
+     258: pop2
+     259: checkcast     #26                 // class net/minecraft/class_151
+     262: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     265: athrow
+     266: aload         7
+     268: ldc2_w        #131                // long 8092185347870274796l
+     271: lload         8
+     273: pop2
+     274: pop2
+     275: getfield      #71                 // Field ?:Ljava/util/HashSet;
+     278: new           #134                // class org/rusherhack/client/impl/render/C_151FDE
+     281: dup
+     282: new           #136                // class net/minecraft/class_243
+     285: dup
+     286: dload         11
+     288: dload         13
+     290: dload         21
+     292: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     295: new           #136                // class net/minecraft/class_243
+     298: dup
+     299: dload         17
+     301: dload         13
+     303: dload         21
+     305: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     308: new           #136                // class net/minecraft/class_243
+     311: dup
+     312: dload         11
+     314: dload         19
+     316: dload         21
+     318: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     321: new           #136                // class net/minecraft/class_243
+     324: dup
+     325: dload         17
+     327: dload         19
+     329: dload         21
+     331: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     334: ldc2_w        #158                // long 8090164305125556458l
+     337: lload         8
+     339: pop2
+     340: pop2
+     341: getstatic     #162                // Field net/minecraft/class_2350.field_11035:Lnet/minecraft/class_2350;
+     344: invokespecial #151                // Method org/rusherhack/client/impl/render/C_151FDE."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_2350;)V
+     347: ldc2_w        #152                // long 8088827351335344188l
+     350: lload         8
+     352: pop2
+     353: pop2
+     354: invokevirtual #157                // Method java/util/HashSet.add:(Ljava/lang/Object;)Z
+     357: pop
+     358: goto          375
+     361: ldc2_w        #129                // long 8089075310547315621l
+     364: lload         8
+     366: pop2
+     367: pop2
+     368: checkcast     #26                 // class net/minecraft/class_151
+     371: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     374: athrow
+     375: iload         6
+     377: aload         10
+     379: ifnonnull     512
+     382: ifeq          511
+     385: goto          402
+     388: ldc2_w        #129                // long 8089075310547315621l
+     391: lload         8
+     393: pop2
+     394: pop2
+     395: checkcast     #26                 // class net/minecraft/class_151
+     398: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     401: athrow
+     402: aload         7
+     404: ldc2_w        #131                // long 8092185347870274796l
+     407: lload         8
+     409: pop2
+     410: pop2
+     411: getfield      #71                 // Field ?:Ljava/util/HashSet;
+     414: new           #134                // class org/rusherhack/client/impl/render/C_151FDE
+     417: dup
+     418: new           #136                // class net/minecraft/class_243
+     421: dup
+     422: dload         11
+     424: dload         13
+     426: dload         15
+     428: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     431: new           #136                // class net/minecraft/class_243
+     434: dup
+     435: dload         11
+     437: dload         13
+     439: dload         21
+     441: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     444: new           #136                // class net/minecraft/class_243
+     447: dup
+     448: dload         11
+     450: dload         19
+     452: dload         15
+     454: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     457: new           #136                // class net/minecraft/class_243
+     460: dup
+     461: dload         11
+     463: dload         19
+     465: dload         21
+     467: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     470: ldc2_w        #163                // long 8092933818959858595l
+     473: lload         8
+     475: pop2
+     476: pop2
+     477: getstatic     #167                // Field net/minecraft/class_2350.field_11039:Lnet/minecraft/class_2350;
+     480: invokespecial #151                // Method org/rusherhack/client/impl/render/C_151FDE."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_2350;)V
+     483: ldc2_w        #152                // long 8088827351335344188l
+     486: lload         8
+     488: pop2
+     489: pop2
+     490: invokevirtual #157                // Method java/util/HashSet.add:(Ljava/lang/Object;)Z
+     493: pop
+     494: goto          511
+     497: ldc2_w        #129                // long 8089075310547315621l
+     500: lload         8
+     502: pop2
+     503: pop2
+     504: checkcast     #26                 // class net/minecraft/class_151
+     507: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     510: athrow
+     511: iload_0
+     512: aload         10
+     514: ifnonnull     647
+     517: ifeq          646
+     520: goto          537
+     523: ldc2_w        #129                // long 8089075310547315621l
+     526: lload         8
+     528: pop2
+     529: pop2
+     530: checkcast     #26                 // class net/minecraft/class_151
+     533: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     536: athrow
+     537: aload         7
+     539: ldc2_w        #131                // long 8092185347870274796l
+     542: lload         8
+     544: pop2
+     545: pop2
+     546: getfield      #71                 // Field ?:Ljava/util/HashSet;
+     549: new           #134                // class org/rusherhack/client/impl/render/C_151FDE
+     552: dup
+     553: new           #136                // class net/minecraft/class_243
+     556: dup
+     557: dload         17
+     559: dload         13
+     561: dload         15
+     563: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     566: new           #136                // class net/minecraft/class_243
+     569: dup
+     570: dload         17
+     572: dload         13
+     574: dload         21
+     576: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     579: new           #136                // class net/minecraft/class_243
+     582: dup
+     583: dload         17
+     585: dload         19
+     587: dload         15
+     589: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     592: new           #136                // class net/minecraft/class_243
+     595: dup
+     596: dload         17
+     598: dload         19
+     600: dload         21
+     602: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     605: ldc2_w        #168                // long 8090432698183804325l
+     608: lload         8
+     610: pop2
+     611: pop2
+     612: getstatic     #172                // Field net/minecraft/class_2350.field_11034:Lnet/minecraft/class_2350;
+     615: invokespecial #151                // Method org/rusherhack/client/impl/render/C_151FDE."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_2350;)V
+     618: ldc2_w        #152                // long 8088827351335344188l
+     621: lload         8
+     623: pop2
+     624: pop2
+     625: invokevirtual #157                // Method java/util/HashSet.add:(Ljava/lang/Object;)Z
+     628: pop
+     629: goto          646
+     632: ldc2_w        #129                // long 8089075310547315621l
+     635: lload         8
+     637: pop2
+     638: pop2
+     639: checkcast     #26                 // class net/minecraft/class_151
+     642: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     645: athrow
+     646: iload_3
+     647: aload         10
+     649: ifnonnull     782
+     652: ifeq          781
+     655: goto          672
+     658: ldc2_w        #129                // long 8089075310547315621l
+     661: lload         8
+     663: pop2
+     664: pop2
+     665: checkcast     #26                 // class net/minecraft/class_151
+     668: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     671: athrow
+     672: aload         7
+     674: ldc2_w        #131                // long 8092185347870274796l
+     677: lload         8
+     679: pop2
+     680: pop2
+     681: getfield      #71                 // Field ?:Ljava/util/HashSet;
+     684: new           #134                // class org/rusherhack/client/impl/render/C_151FDE
+     687: dup
+     688: new           #136                // class net/minecraft/class_243
+     691: dup
+     692: dload         11
+     694: dload         13
+     696: dload         15
+     698: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     701: new           #136                // class net/minecraft/class_243
+     704: dup
+     705: dload         17
+     707: dload         13
+     709: dload         15
+     711: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     714: new           #136                // class net/minecraft/class_243
+     717: dup
+     718: dload         11
+     720: dload         13
+     722: dload         21
+     724: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     727: new           #136                // class net/minecraft/class_243
+     730: dup
+     731: dload         17
+     733: dload         13
+     735: dload         21
+     737: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     740: ldc2_w        #173                // long 8089297825099311018l
+     743: lload         8
+     745: pop2
+     746: pop2
+     747: getstatic     #177                // Field net/minecraft/class_2350.field_11033:Lnet/minecraft/class_2350;
+     750: invokespecial #151                // Method org/rusherhack/client/impl/render/C_151FDE."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_2350;)V
+     753: ldc2_w        #152                // long 8088827351335344188l
+     756: lload         8
+     758: pop2
+     759: pop2
+     760: invokevirtual #157                // Method java/util/HashSet.add:(Ljava/lang/Object;)Z
+     763: pop
+     764: goto          781
+     767: ldc2_w        #129                // long 8089075310547315621l
+     770: lload         8
+     772: pop2
+     773: pop2
+     774: checkcast     #26                 // class net/minecraft/class_151
+     777: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     780: athrow
+     781: iload_2
+     782: aload         10
+     784: ifnonnull     915
+     787: ifeq          916
+     790: goto          807
+     793: ldc2_w        #129                // long 8089075310547315621l
+     796: lload         8
+     798: pop2
+     799: pop2
+     800: checkcast     #26                 // class net/minecraft/class_151
+     803: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     806: athrow
+     807: aload         7
+     809: ldc2_w        #131                // long 8092185347870274796l
+     812: lload         8
+     814: pop2
+     815: pop2
+     816: getfield      #71                 // Field ?:Ljava/util/HashSet;
+     819: new           #134                // class org/rusherhack/client/impl/render/C_151FDE
+     822: dup
+     823: new           #136                // class net/minecraft/class_243
+     826: dup
+     827: dload         11
+     829: dload         19
+     831: dload         15
+     833: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     836: new           #136                // class net/minecraft/class_243
+     839: dup
+     840: dload         17
+     842: dload         19
+     844: dload         15
+     846: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     849: new           #136                // class net/minecraft/class_243
+     852: dup
+     853: dload         11
+     855: dload         19
+     857: dload         21
+     859: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     862: new           #136                // class net/minecraft/class_243
+     865: dup
+     866: dload         17
+     868: dload         19
+     870: dload         21
+     872: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     875: ldc2_w        #178                // long 8089142688946969166l
+     878: lload         8
+     880: pop2
+     881: pop2
+     882: getstatic     #182                // Field net/minecraft/class_2350.field_11036:Lnet/minecraft/class_2350;
+     885: invokespecial #151                // Method org/rusherhack/client/impl/render/C_151FDE."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_2350;)V
+     888: ldc2_w        #152                // long 8088827351335344188l
+     891: lload         8
+     893: pop2
+     894: pop2
+     895: invokevirtual #157                // Method java/util/HashSet.add:(Ljava/lang/Object;)Z
+     898: goto          915
+     901: ldc2_w        #129                // long 8089075310547315621l
+     904: lload         8
+     906: pop2
+     907: pop2
+     908: checkcast     #26                 // class net/minecraft/class_151
+     911: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     914: athrow
+     915: pop
+     916: return
+    Exception table:
+       from    to  target type
+         103   113   116   Class net/minecraft/class_151
+         110   222   225   Class net/minecraft/class_151
+         241   249   252   Class net/minecraft/class_151
+         246   358   361   Class net/minecraft/class_151
+         377   385   388   Class net/minecraft/class_151
+         382   494   497   Class net/minecraft/class_151
+         512   520   523   Class net/minecraft/class_151
+         517   629   632   Class net/minecraft/class_151
+         647   655   658   Class net/minecraft/class_151
+         652   764   767   Class net/minecraft/class_151
+         782   790   793   Class net/minecraft/class_151
+         787   898   901   Class net/minecraft/class_151
+
+  private void lambda$merge$0(net.minecraft.class_238);
+    Code:
+       0: getstatic     #28                 // Field a:J
+       3: ldc2_w        #185                // long 19308739201147l
+       6: lxor
+       7: lstore_2
+       8: aload_0
+       9: astore        5
+      11: iconst_3
+      12: iconst_3
+      13: ixor
+      14: iconst_1
+      15: dup
+      16: pop2
+      17: istore        14
+      19: iconst_3
+      20: iconst_2
+      21: ishr
+      22: iconst_1
+      23: dup
+      24: pop2
+      25: istore        6
+      27: iconst_3
+      28: iconst_4
+      29: iand
+      30: iconst_1
+      31: dup
+      32: pop2
+      33: istore        7
+      35: iconst_3
+      36: iconst_2
+      37: ishr
+      38: iconst_1
+      39: dup
+      40: pop2
+      41: istore        8
+      43: iconst_3
+      44: iconst_4
+      45: iand
+      46: iconst_1
+      47: dup
+      48: pop2
+      49: istore        9
+      51: ldc2_w        #187                // long 8458341161302021525l
+      54: lload_2
+      55: invokedynamic #196,  0            // InvokeDynamic #0:$:(JJ)[Ljava/lang/String;
+      60: iconst_2
+      61: iconst_5
+      62: iand
+      63: iconst_1
+      64: dup
+      65: pop2
+      66: istore        10
+      68: ldc2_w        #197                // long 8458855435978882371l
+      71: lload_2
+      72: invokedynamic #201,  0            // InvokeDynamic #0:$:(JJ)[Lnet/minecraft/class_2350;
+      77: dup
+      78: astore        11
+      80: arraylength
+      81: istore        12
+      83: astore        4
+      85: iconst_2
+      86: iconst_5
+      87: iand
+      88: iconst_1
+      89: dup
+      90: pop2
+      91: dup
+      92: istore        13
+      94: iload         12
+      96: if_icmpge     360
+      99: aload         11
+     101: iload         13
+     103: aaload
+     104: astore_0
+     105: aload_1
+     106: aload_0
+     107: ldc2_w        #204                // long 8461805588896040776l
+     110: lload_2
+     111: invokedynamic #209,  0            // InvokeDynamic #0:Ã:(Ljava/lang/Object;JJ)I
+     116: i2d
+     117: aload_0
+     118: ldc2_w        #210                // long 8461656129824490773l
+     121: lload_2
+     122: invokedynamic #209,  0            // InvokeDynamic #0:Ã:(Ljava/lang/Object;JJ)I
+     127: i2d
+     128: aload_0
+     129: ldc2_w        #212                // long 8461536977781428993l
+     132: lload_2
+     133: invokedynamic #209,  0            // InvokeDynamic #0:Ã:(Ljava/lang/Object;JJ)I
+     138: i2d
+     139: ldc2_w        #214                // long 8461179747623773868l
+     142: lload_2
+     143: invokedynamic #218,  0            // InvokeDynamic #0:Ã:(Ljava/lang/Object;DDDJJ)Lnet/minecraft/class_238;
+     148: astore        15
+     150: aload         5
+     152: aload         4
+     154: ifnonnull     362
+     157: ldc2_w        #219                // long 8462156494994099333l
+     160: lload_2
+     161: invokedynamic #224,  0            // InvokeDynamic #0:f:(Ljava/lang/Object;JJ)Ljava/util/HashSet;
+     166: aload         15
+     168: ldc2_w        #225                // long 8461457733592631840l
+     171: lload_2
+     172: invokedynamic #229,  0            // InvokeDynamic #0:Ã:(Ljava/lang/Object;Ljava/lang/Object;JJ)Z
+     177: aload         4
+     179: ifnonnull     234
+     182: goto          195
+     185: ldc2_w        #230                // long 8462009375529447048l
+     188: lload_2
+     189: invokedynamic #234,  0            // InvokeDynamic #0:$:(Ljava/lang/Object;JJ)Lnet/minecraft/class_151;
+     194: athrow
+     195: ifeq          214
+     198: goto          211
+     201: ldc2_w        #230                // long 8462009375529447048l
+     204: lload_2
+     205: invokedynamic #234,  0            // InvokeDynamic #0:$:(Ljava/lang/Object;JJ)Lnet/minecraft/class_151;
+     210: athrow
+     211: goto          352
+     214: ldc2_w        #235                // long 8460655869117493043l
+     217: lload_2
+     218: invokedynamic #240,  0            // InvokeDynamic #0:Ç:(JJ)[I
+     223: aload_0
+     224: ldc2_w        #241                // long 8460279539852976832l
+     227: lload_2
+     228: invokedynamic #209,  0            // InvokeDynamic #0:Ã:(Ljava/lang/Object;JJ)I
+     233: iaload
+     234: aload         4
+     236: ifnonnull     357
+     239: tableswitch   { // 1 to 6
+                     1: 286
+                     2: 301
+                     3: 312
+                     4: 323
+                     5: 334
+                     6: 346
+               default: 352
+          }
+     276: ldc2_w        #230                // long 8462009375529447048l
+     279: lload_2
+     280: invokedynamic #234,  0            // InvokeDynamic #0:$:(Ljava/lang/Object;JJ)Lnet/minecraft/class_151;
+     285: athrow
+     286: iconst_1
+     287: iconst_0
+     288: ifne          343
+     291: dup
+     292: dup
+     293: pop2
+     294: istore        14
+     296: aload         4
+     298: ifnull        352
+     301: iconst_1
+     302: dup
+     303: dup
+     304: pop2
+     305: istore        6
+     307: aload         4
+     309: ifnull        352
+     312: iconst_1
+     313: dup
+     314: dup
+     315: pop2
+     316: istore        7
+     318: aload         4
+     320: ifnull        352
+     323: iconst_1
+     324: dup
+     325: dup
+     326: pop2
+     327: istore        8
+     329: aload         4
+     331: ifnull        352
+     334: iconst_1
+     335: dup
+     336: dup
+     337: pop2
+     338: istore        9
+     340: goto          352
+     343: goto          287
+     346: iconst_1
+     347: dup
+     348: dup
+     349: pop2
+     350: istore        10
+     352: iinc          13, 1
+     355: iload         13
+     357: goto          94
+     360: aload         5
+     362: iload         14
+     364: aload         5
+     366: aload_1
+     367: dup_x2
+     368: iload         14
+     370: iload         6
+     372: iload         7
+     374: iload         8
+     376: iload         9
+     378: iload         10
+     380: ldc2_w        #243                // long 8461710089514953122l
+     383: lload_2
+     384: invokedynamic #247,  0            // InvokeDynamic #0:Ã:(Ljava/lang/Object;Ljava/lang/Object;ZZZZZZJJ)V
+     389: iload         6
+     391: iload         7
+     393: iload         8
+     395: iload         9
+     397: iload         10
+     399: ldc2_w        #248                // long 8457990146648240119l
+     402: lload_2
+     403: invokedynamic #247,  0            // InvokeDynamic #0:Ã:(Ljava/lang/Object;Ljava/lang/Object;ZZZZZZJJ)V
+     408: return
+    Exception table:
+       from    to  target type
+         150   182   185   Class net/minecraft/class_151
+         157   198   201   Class net/minecraft/class_151
+         234   276   276   Class net/minecraft/class_151
+
+  public java.lang.Iterable<org.rusherhack.client.impl.render.C_1F2043> ?();
+    Code:
+       0: getstatic     #28                 // Field a:J
+       3: ldc2_w        #253                // long 55766982170160l
+       6: lxor
+       7: lstore_1
+       8: aload_0
+       9: ldc2_w        #255                // long 7720845306969777187l
+      12: lload_1
+      13: pop2
+      14: pop2
+      15: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+      18: areturn
+
+  public void ?(net.minecraft.class_238);
+    Code:
+       0: getstatic     #28                 // Field a:J
+       3: ldc2_w        #258                // long 76044157405582l
+       6: lxor
+       7: lstore_2
+       8: aload_0
+       9: aload_1
+      10: astore_0
+      11: astore_1
+      12: aload_1
+      13: ldc2_w        #260                // long -5432806964166619792l
+      16: lload_2
+      17: pop2
+      18: pop2
+      19: getfield      #43                 // Field ?:Ljava/util/HashSet;
+      22: aload_0
+      23: ldc2_w        #262                // long -5433260164490568476l
+      26: lload_2
+      27: pop2
+      28: pop2
+      29: invokevirtual #157                // Method java/util/HashSet.add:(Ljava/lang/Object;)Z
+      32: pop
+      33: return
+
+  public java.lang.Iterable<org.rusherhack.client.impl.render.C_151FDE> ?();
+    Code:
+       0: getstatic     #28                 // Field a:J
+       3: ldc2_w        #266                // long 96679560333812l
+       6: lxor
+       7: lstore_1
+       8: aload_0
+       9: ldc2_w        #268                // long 3814340268640301134l
+      12: lload_1
+      13: pop2
+      14: pop2
+      15: getfield      #71                 // Field ?:Ljava/util/HashSet;
+      18: areturn
+
+  public org.rusherhack.client.impl.render.C_1DE792();
+    Code:
+       0: aload_0
+       1: dup
+       2: dup_x1
+       3: invokespecial #271                // Method java/lang/Object."<init>":()V
+       6: new           #75                 // class java/util/HashSet
+       9: aload_0
+      10: dup_x2
+      11: dup
+      12: pop2
+      13: dup
+      14: invokespecial #272                // Method java/util/HashSet."<init>":()V
+      17: putfield      #43                 // Field ?:Ljava/util/HashSet;
+      20: new           #75                 // class java/util/HashSet
+      23: aload_0
+      24: dup
+      25: pop2
+      26: dup
+      27: invokespecial #272                // Method java/util/HashSet."<init>":()V
+      30: putfield      #71                 // Field ?:Ljava/util/HashSet;
+      33: new           #88                 // class java/util/ArrayList
+      36: aload_0
+      37: dup
+      38: pop2
+      39: dup
+      40: invokespecial #273                // Method java/util/ArrayList."<init>":()V
+      43: putfield      #84                 // Field ?:Ljava/util/ArrayList;
+      46: return
+
+  public void ?(net.minecraft.class_238);
+    Code:
+       0: getstatic     #28                 // Field a:J
+       3: ldc2_w        #275                // long 57207949637487l
+       6: lxor
+       7: lstore_2
+       8: aload_0
+       9: aload_1
+      10: astore_0
+      11: astore_1
+      12: aload_1
+      13: ldc2_w        #277                // long -3856281986298678383l
+      16: lload_2
+      17: pop2
+      18: pop2
+      19: getfield      #43                 // Field ?:Ljava/util/HashSet;
+      22: aload_0
+      23: ldc2_w        #279                // long -3856089861043606653l
+      26: lload_2
+      27: pop2
+      28: pop2
+      29: invokevirtual #283                // Method java/util/HashSet.remove:(Ljava/lang/Object;)Z
+      32: pop
+      33: return
+
+  public void ?();
+    Code:
+       0: getstatic     #28                 // Field a:J
+       3: ldc2_w        #284                // long 78713632224699l
+       6: lxor
+       7: lstore_1
+       8: aload_0
+       9: ldc2_w        #286                // long -8597432822317207227l
+      12: lload_1
+      13: pop2
+      14: pop2
+      15: getfield      #43                 // Field ?:Ljava/util/HashSet;
+      18: aload_0
+      19: invokedynamic #304,  0            // InvokeDynamic #1:accept:(Lorg/rusherhack/client/impl/render/C_1DE792;)Ljava/util/function/Consumer;
+      24: ldc2_w        #305                // long -8598261760503397273l
+      27: lload_1
+      28: pop2
+      29: pop2
+      30: checkcast     #308                // class java/util/function/Consumer
+      33: invokeinterface #314,  2          // InterfaceMethod java/lang/Iterable.forEach:(Ljava/util/function/Consumer;)V
+      38: return
+
+  public static java.lang.String ?(java.lang.String);
+    Code:
+       0: getstatic     #28                 // Field a:J
+       3: ldc2_w        #317                // long 80382458651050l
+       6: lxor
+       7: lstore_1
+       8: aload_0
+       9: astore        5
+      11: iconst_3
+      12: iconst_5
+      13: ixor
+      14: iconst_3
+      15: ishl
+      16: iconst_5
+      17: ixor
+      18: iconst_4
+      19: iconst_3
+      20: ishl
+      21: iconst_3
+      22: iconst_5
+      23: ixor
+      24: ixor
+      25: iconst_5
+      26: iconst_4
+      27: ishl
+      28: iconst_4
+      29: iconst_3
+      30: iconst_5
+      31: iand
+      32: ishl
+      33: ixor
+      34: aload         5
+      36: checkcast     #320                // class java/lang/String
+      39: dup
+      40: astore        5
+      42: ldc2_w        #321                // long 2069930893247935327l
+      45: lload_1
+      46: pop2
+      47: pop2
+      48: invokevirtual #326                // Method java/lang/String.length:()I
+      51: dup
+      52: newarray       char
+      54: iconst_1
+      55: dup
+      56: pop2
+      57: swap
+      58: iconst_5
+      59: iconst_2
+      60: ishr
+      61: isub
+      62: dup_x2
+      63: istore_0
+      64: astore_3
+      65: istore        6
+      67: dup_x2
+      68: pop2
+      69: istore        4
+      71: iflt          155
+      74: aload_3
+      75: aload         5
+      77: iload_0
+      78: dup_x1
+      79: ldc2_w        #329                // long 2067948954367545964l
+      82: lload_1
+      83: pop2
+      84: pop2
+      85: invokevirtual #334                // Method java/lang/String.charAt:(I)C
+      88: iinc          0, -1
+      91: iload         4
+      93: ixor
+      94: i2c
+      95: castore
+      96: iload_0
+      97: iflt          155
+     100: goto          116
+     103: ldc2_w        #335                // long 2071163407756379993l
+     106: lload_1
+     107: pop2
+     108: pop2
+     109: checkcast     #26                 // class net/minecraft/class_151
+     112: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     115: athrow
+     116: aload_3
+     117: aload         5
+     119: iload_0
+     120: iinc          0, -1
+     123: dup_x1
+     124: ldc2_w        #329                // long 2067948954367545964l
+     127: lload_1
+     128: pop2
+     129: pop2
+     130: invokevirtual #334                // Method java/lang/String.charAt:(I)C
+     133: iload         6
+     135: ixor
+     136: i2c
+     137: castore
+     138: iload_0
+     139: goto          71
+     142: ldc2_w        #335                // long 2071163407756379993l
+     145: lload_1
+     146: pop2
+     147: pop2
+     148: checkcast     #26                 // class net/minecraft/class_151
+     151: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     154: athrow
+     155: new           #320                // class java/lang/String
+     158: dup
+     159: aload_3
+     160: invokespecial #339                // Method java/lang/String."<init>":([C)V
+     163: areturn
+    Exception table:
+       from    to  target type
+          71   100   103   Class net/minecraft/class_151
+          74   142   142   Class net/minecraft/class_151
+
+  public void ?(net.minecraft.class_238, boolean, boolean, boolean, boolean, boolean, boolean);
+    Code:
+       0: getstatic     #28                 // Field a:J
+       3: ldc2_w        #341                // long 118470576364811l
+       6: lxor
+       7: lstore        8
+       9: aload_0
+      10: iload         7
+      12: istore_0
+      13: astore        7
+      15: ldc2_w        #343                // long 2311026420197654757l
+      18: lload         8
+      20: pop2
+      21: pop2
+      22: invokestatic  #36                 // Method ì:()[Ljava/lang/String;
+      25: aload_1
+      26: dup
+      27: dup2
+      28: dup2
+      29: ldc2_w        #345                // long 2313680347220308523l
+      32: lload         8
+      34: pop2
+      35: pop2
+      36: getfield      #103                // Field net/minecraft/class_238.field_1323:D
+      39: dstore        11
+      41: ldc2_w        #347                // long 2314272424164254329l
+      44: lload         8
+      46: pop2
+      47: pop2
+      48: getfield      #108                // Field net/minecraft/class_238.field_1322:D
+      51: dstore        13
+      53: ldc2_w        #349                // long 2312884473453074814l
+      56: lload         8
+      58: pop2
+      59: pop2
+      60: getfield      #113                // Field net/minecraft/class_238.field_1321:D
+      63: dstore        15
+      65: ldc2_w        #351                // long 2313091045681788067l
+      68: lload         8
+      70: pop2
+      71: pop2
+      72: getfield      #118                // Field net/minecraft/class_238.field_1320:D
+      75: dstore        17
+      77: ldc2_w        #353                // long 2313879004167787409l
+      80: lload         8
+      82: pop2
+      83: pop2
+      84: getfield      #123                // Field net/minecraft/class_238.field_1325:D
+      87: dstore        19
+      89: ldc2_w        #355                // long 2310947513782151200l
+      92: lload         8
+      94: pop2
+      95: pop2
+      96: getfield      #128                // Field net/minecraft/class_238.field_1324:D
+      99: dstore        21
+     101: astore        10
+     103: iload_2
+     104: aload         10
+     106: ifnonnull     293
+     109: ifeq          292
+     112: goto          129
+     115: ldc2_w        #357                // long 2314677042842532856l
+     118: lload         8
+     120: pop2
+     121: pop2
+     122: checkcast     #26                 // class net/minecraft/class_151
+     125: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     128: athrow
+     129: iload         4
+     131: aload         10
+     133: ifnonnull     293
+     136: goto          153
+     139: ldc2_w        #357                // long 2314677042842532856l
+     142: lload         8
+     144: pop2
+     145: pop2
+     146: checkcast     #26                 // class net/minecraft/class_151
+     149: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     152: athrow
+     153: ifeq          292
+     156: goto          173
+     159: ldc2_w        #357                // long 2314677042842532856l
+     162: lload         8
+     164: pop2
+     165: pop2
+     166: checkcast     #26                 // class net/minecraft/class_151
+     169: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     172: athrow
+     173: aload         7
+     175: ldc2_w        #359                // long 2314475144142892824l
+     178: lload         8
+     180: pop2
+     181: pop2
+     182: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+     185: new           #362                // class org/rusherhack/client/impl/render/C_1F2043
+     188: dup
+     189: new           #136                // class net/minecraft/class_243
+     192: dup
+     193: dload         11
+     195: dload         19
+     197: dload         15
+     199: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     202: new           #136                // class net/minecraft/class_243
+     205: dup
+     206: dload         17
+     208: dload         19
+     210: dload         15
+     212: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     215: iconst_2
+     216: iconst_1
+     217: dup
+     218: pop2
+     219: anewarray     #144                // class net/minecraft/class_2350
+     222: iconst_1
+     223: dup
+     224: pop2
+     225: dup
+     226: iconst_3
+     227: iconst_4
+     228: iand
+     229: iconst_1
+     230: dup
+     231: pop2
+     232: ldc2_w        #363                // long 2314605877489732115l
+     235: lload         8
+     237: pop2
+     238: pop2
+     239: getstatic     #182                // Field net/minecraft/class_2350.field_11036:Lnet/minecraft/class_2350;
+     242: aastore
+     243: dup
+     244: iconst_4
+     245: iconst_5
+     246: ixor
+     247: dup
+     248: dup
+     249: pop2
+     250: ldc2_w        #365                // long 2313509367564612007l
+     253: lload         8
+     255: pop2
+     256: pop2
+     257: getstatic     #148                // Field net/minecraft/class_2350.field_11043:Lnet/minecraft/class_2350;
+     260: aastore
+     261: invokespecial #369                // Method org/rusherhack/client/impl/render/C_1F2043."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;[Lnet/minecraft/class_2350;)V
+     264: ldc2_w        #370                // long 2311199736317350353l
+     267: lload         8
+     269: pop2
+     270: pop2
+     271: invokevirtual #372                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     274: pop
+     275: goto          292
+     278: ldc2_w        #357                // long 2314677042842532856l
+     281: lload         8
+     283: pop2
+     284: pop2
+     285: checkcast     #26                 // class net/minecraft/class_151
+     288: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     291: athrow
+     292: iload_2
+     293: aload         10
+     295: ifnonnull     482
+     298: ifeq          481
+     301: goto          318
+     304: ldc2_w        #357                // long 2314677042842532856l
+     307: lload         8
+     309: pop2
+     310: pop2
+     311: checkcast     #26                 // class net/minecraft/class_151
+     314: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     317: athrow
+     318: iload         5
+     320: aload         10
+     322: ifnonnull     482
+     325: goto          342
+     328: ldc2_w        #357                // long 2314677042842532856l
+     331: lload         8
+     333: pop2
+     334: pop2
+     335: checkcast     #26                 // class net/minecraft/class_151
+     338: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     341: athrow
+     342: ifeq          481
+     345: goto          362
+     348: ldc2_w        #357                // long 2314677042842532856l
+     351: lload         8
+     353: pop2
+     354: pop2
+     355: checkcast     #26                 // class net/minecraft/class_151
+     358: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     361: athrow
+     362: aload         7
+     364: ldc2_w        #359                // long 2314475144142892824l
+     367: lload         8
+     369: pop2
+     370: pop2
+     371: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+     374: new           #362                // class org/rusherhack/client/impl/render/C_1F2043
+     377: dup
+     378: new           #136                // class net/minecraft/class_243
+     381: dup
+     382: dload         11
+     384: dload         19
+     386: dload         21
+     388: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     391: new           #136                // class net/minecraft/class_243
+     394: dup
+     395: dload         17
+     397: dload         19
+     399: dload         21
+     401: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     404: iconst_2
+     405: iconst_1
+     406: dup
+     407: pop2
+     408: anewarray     #144                // class net/minecraft/class_2350
+     411: iconst_1
+     412: dup
+     413: pop2
+     414: dup
+     415: iconst_2
+     416: iconst_5
+     417: iand
+     418: iconst_1
+     419: dup
+     420: pop2
+     421: ldc2_w        #363                // long 2314605877489732115l
+     424: lload         8
+     426: pop2
+     427: pop2
+     428: getstatic     #182                // Field net/minecraft/class_2350.field_11036:Lnet/minecraft/class_2350;
+     431: aastore
+     432: dup
+     433: iconst_2
+     434: iconst_3
+     435: ixor
+     436: dup
+     437: dup
+     438: pop2
+     439: ldc2_w        #373                // long 2313513411966832823l
+     442: lload         8
+     444: pop2
+     445: pop2
+     446: getstatic     #162                // Field net/minecraft/class_2350.field_11035:Lnet/minecraft/class_2350;
+     449: aastore
+     450: invokespecial #369                // Method org/rusherhack/client/impl/render/C_1F2043."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;[Lnet/minecraft/class_2350;)V
+     453: ldc2_w        #370                // long 2311199736317350353l
+     456: lload         8
+     458: pop2
+     459: pop2
+     460: invokevirtual #372                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     463: pop
+     464: goto          481
+     467: ldc2_w        #357                // long 2314677042842532856l
+     470: lload         8
+     472: pop2
+     473: pop2
+     474: checkcast     #26                 // class net/minecraft/class_151
+     477: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     480: athrow
+     481: iload_2
+     482: aload         10
+     484: ifnonnull     671
+     487: ifeq          670
+     490: goto          507
+     493: ldc2_w        #357                // long 2314677042842532856l
+     496: lload         8
+     498: pop2
+     499: pop2
+     500: checkcast     #26                 // class net/minecraft/class_151
+     503: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     506: athrow
+     507: iload         6
+     509: aload         10
+     511: ifnonnull     671
+     514: goto          531
+     517: ldc2_w        #357                // long 2314677042842532856l
+     520: lload         8
+     522: pop2
+     523: pop2
+     524: checkcast     #26                 // class net/minecraft/class_151
+     527: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     530: athrow
+     531: ifeq          670
+     534: goto          551
+     537: ldc2_w        #357                // long 2314677042842532856l
+     540: lload         8
+     542: pop2
+     543: pop2
+     544: checkcast     #26                 // class net/minecraft/class_151
+     547: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     550: athrow
+     551: aload         7
+     553: ldc2_w        #359                // long 2314475144142892824l
+     556: lload         8
+     558: pop2
+     559: pop2
+     560: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+     563: new           #362                // class org/rusherhack/client/impl/render/C_1F2043
+     566: dup
+     567: new           #136                // class net/minecraft/class_243
+     570: dup
+     571: dload         11
+     573: dload         19
+     575: dload         15
+     577: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     580: new           #136                // class net/minecraft/class_243
+     583: dup
+     584: dload         11
+     586: dload         19
+     588: dload         21
+     590: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     593: iconst_2
+     594: iconst_1
+     595: dup
+     596: pop2
+     597: anewarray     #144                // class net/minecraft/class_2350
+     600: iconst_1
+     601: dup
+     602: pop2
+     603: dup
+     604: iconst_3
+     605: iconst_3
+     606: ixor
+     607: iconst_1
+     608: dup
+     609: pop2
+     610: ldc2_w        #363                // long 2314605877489732115l
+     613: lload         8
+     615: pop2
+     616: pop2
+     617: getstatic     #182                // Field net/minecraft/class_2350.field_11036:Lnet/minecraft/class_2350;
+     620: aastore
+     621: dup
+     622: iconst_2
+     623: iconst_3
+     624: ixor
+     625: dup
+     626: dup
+     627: pop2
+     628: ldc2_w        #375                // long 2311096255640919038l
+     631: lload         8
+     633: pop2
+     634: pop2
+     635: getstatic     #167                // Field net/minecraft/class_2350.field_11039:Lnet/minecraft/class_2350;
+     638: aastore
+     639: invokespecial #369                // Method org/rusherhack/client/impl/render/C_1F2043."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;[Lnet/minecraft/class_2350;)V
+     642: ldc2_w        #370                // long 2311199736317350353l
+     645: lload         8
+     647: pop2
+     648: pop2
+     649: invokevirtual #372                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     652: pop
+     653: goto          670
+     656: ldc2_w        #357                // long 2314677042842532856l
+     659: lload         8
+     661: pop2
+     662: pop2
+     663: checkcast     #26                 // class net/minecraft/class_151
+     666: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     669: athrow
+     670: iload_2
+     671: aload         10
+     673: ifnonnull     859
+     676: ifeq          858
+     679: goto          696
+     682: ldc2_w        #357                // long 2314677042842532856l
+     685: lload         8
+     687: pop2
+     688: pop2
+     689: checkcast     #26                 // class net/minecraft/class_151
+     692: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     695: athrow
+     696: iload_0
+     697: aload         10
+     699: ifnonnull     859
+     702: goto          719
+     705: ldc2_w        #357                // long 2314677042842532856l
+     708: lload         8
+     710: pop2
+     711: pop2
+     712: checkcast     #26                 // class net/minecraft/class_151
+     715: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     718: athrow
+     719: ifeq          858
+     722: goto          739
+     725: ldc2_w        #357                // long 2314677042842532856l
+     728: lload         8
+     730: pop2
+     731: pop2
+     732: checkcast     #26                 // class net/minecraft/class_151
+     735: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     738: athrow
+     739: aload         7
+     741: ldc2_w        #359                // long 2314475144142892824l
+     744: lload         8
+     746: pop2
+     747: pop2
+     748: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+     751: new           #362                // class org/rusherhack/client/impl/render/C_1F2043
+     754: dup
+     755: new           #136                // class net/minecraft/class_243
+     758: dup
+     759: dload         17
+     761: dload         19
+     763: dload         15
+     765: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     768: new           #136                // class net/minecraft/class_243
+     771: dup
+     772: dload         17
+     774: dload         19
+     776: dload         21
+     778: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     781: iconst_2
+     782: iconst_1
+     783: dup
+     784: pop2
+     785: anewarray     #144                // class net/minecraft/class_2350
+     788: iconst_1
+     789: dup
+     790: pop2
+     791: dup
+     792: iconst_3
+     793: iconst_3
+     794: ixor
+     795: iconst_1
+     796: dup
+     797: pop2
+     798: ldc2_w        #363                // long 2314605877489732115l
+     801: lload         8
+     803: pop2
+     804: pop2
+     805: getstatic     #182                // Field net/minecraft/class_2350.field_11036:Lnet/minecraft/class_2350;
+     808: aastore
+     809: dup
+     810: iconst_2
+     811: iconst_3
+     812: ixor
+     813: dup
+     814: dup
+     815: pop2
+     816: ldc2_w        #377                // long 2313640806555858424l
+     819: lload         8
+     821: pop2
+     822: pop2
+     823: getstatic     #172                // Field net/minecraft/class_2350.field_11034:Lnet/minecraft/class_2350;
+     826: aastore
+     827: invokespecial #369                // Method org/rusherhack/client/impl/render/C_1F2043."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;[Lnet/minecraft/class_2350;)V
+     830: ldc2_w        #370                // long 2311199736317350353l
+     833: lload         8
+     835: pop2
+     836: pop2
+     837: invokevirtual #372                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     840: pop
+     841: goto          858
+     844: ldc2_w        #357                // long 2314677042842532856l
+     847: lload         8
+     849: pop2
+     850: pop2
+     851: checkcast     #26                 // class net/minecraft/class_151
+     854: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     857: athrow
+     858: iload_0
+     859: aload         10
+     861: ifnonnull     1049
+     864: ifeq          1047
+     867: goto          884
+     870: ldc2_w        #357                // long 2314677042842532856l
+     873: lload         8
+     875: pop2
+     876: pop2
+     877: checkcast     #26                 // class net/minecraft/class_151
+     880: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     883: athrow
+     884: iload         4
+     886: aload         10
+     888: ifnonnull     1049
+     891: goto          908
+     894: ldc2_w        #357                // long 2314677042842532856l
+     897: lload         8
+     899: pop2
+     900: pop2
+     901: checkcast     #26                 // class net/minecraft/class_151
+     904: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     907: athrow
+     908: ifeq          1047
+     911: goto          928
+     914: ldc2_w        #357                // long 2314677042842532856l
+     917: lload         8
+     919: pop2
+     920: pop2
+     921: checkcast     #26                 // class net/minecraft/class_151
+     924: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+     927: athrow
+     928: aload         7
+     930: ldc2_w        #359                // long 2314475144142892824l
+     933: lload         8
+     935: pop2
+     936: pop2
+     937: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+     940: new           #362                // class org/rusherhack/client/impl/render/C_1F2043
+     943: dup
+     944: new           #136                // class net/minecraft/class_243
+     947: dup
+     948: dload         17
+     950: dload         13
+     952: dload         15
+     954: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     957: new           #136                // class net/minecraft/class_243
+     960: dup
+     961: dload         17
+     963: dload         19
+     965: dload         15
+     967: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+     970: iconst_2
+     971: iconst_1
+     972: dup
+     973: pop2
+     974: anewarray     #144                // class net/minecraft/class_2350
+     977: iconst_1
+     978: dup
+     979: pop2
+     980: dup
+     981: iconst_3
+     982: iconst_3
+     983: ixor
+     984: iconst_1
+     985: dup
+     986: pop2
+     987: ldc2_w        #377                // long 2313640806555858424l
+     990: lload         8
+     992: pop2
+     993: pop2
+     994: getstatic     #172                // Field net/minecraft/class_2350.field_11034:Lnet/minecraft/class_2350;
+     997: aastore
+     998: dup
+     999: iconst_4
+    1000: iconst_5
+    1001: ixor
+    1002: dup
+    1003: dup
+    1004: pop2
+    1005: ldc2_w        #365                // long 2313509367564612007l
+    1008: lload         8
+    1010: pop2
+    1011: pop2
+    1012: getstatic     #148                // Field net/minecraft/class_2350.field_11043:Lnet/minecraft/class_2350;
+    1015: aastore
+    1016: invokespecial #369                // Method org/rusherhack/client/impl/render/C_1F2043."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;[Lnet/minecraft/class_2350;)V
+    1019: ldc2_w        #370                // long 2311199736317350353l
+    1022: lload         8
+    1024: pop2
+    1025: pop2
+    1026: invokevirtual #372                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1029: pop
+    1030: goto          1047
+    1033: ldc2_w        #357                // long 2314677042842532856l
+    1036: lload         8
+    1038: pop2
+    1039: pop2
+    1040: checkcast     #26                 // class net/minecraft/class_151
+    1043: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1046: athrow
+    1047: iload         4
+    1049: aload         10
+    1051: ifnonnull     1239
+    1054: ifeq          1237
+    1057: goto          1074
+    1060: ldc2_w        #357                // long 2314677042842532856l
+    1063: lload         8
+    1065: pop2
+    1066: pop2
+    1067: checkcast     #26                 // class net/minecraft/class_151
+    1070: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1073: athrow
+    1074: iload         6
+    1076: aload         10
+    1078: ifnonnull     1239
+    1081: goto          1098
+    1084: ldc2_w        #357                // long 2314677042842532856l
+    1087: lload         8
+    1089: pop2
+    1090: pop2
+    1091: checkcast     #26                 // class net/minecraft/class_151
+    1094: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1097: athrow
+    1098: ifeq          1237
+    1101: goto          1118
+    1104: ldc2_w        #357                // long 2314677042842532856l
+    1107: lload         8
+    1109: pop2
+    1110: pop2
+    1111: checkcast     #26                 // class net/minecraft/class_151
+    1114: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1117: athrow
+    1118: aload         7
+    1120: ldc2_w        #359                // long 2314475144142892824l
+    1123: lload         8
+    1125: pop2
+    1126: pop2
+    1127: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+    1130: new           #362                // class org/rusherhack/client/impl/render/C_1F2043
+    1133: dup
+    1134: new           #136                // class net/minecraft/class_243
+    1137: dup
+    1138: dload         11
+    1140: dload         13
+    1142: dload         15
+    1144: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    1147: new           #136                // class net/minecraft/class_243
+    1150: dup
+    1151: dload         11
+    1153: dload         19
+    1155: dload         15
+    1157: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    1160: iconst_2
+    1161: iconst_1
+    1162: dup
+    1163: pop2
+    1164: anewarray     #144                // class net/minecraft/class_2350
+    1167: iconst_1
+    1168: dup
+    1169: pop2
+    1170: dup
+    1171: iconst_3
+    1172: iconst_4
+    1173: iand
+    1174: iconst_1
+    1175: dup
+    1176: pop2
+    1177: ldc2_w        #365                // long 2313509367564612007l
+    1180: lload         8
+    1182: pop2
+    1183: pop2
+    1184: getstatic     #148                // Field net/minecraft/class_2350.field_11043:Lnet/minecraft/class_2350;
+    1187: aastore
+    1188: dup
+    1189: iconst_5
+    1190: iconst_2
+    1191: ishr
+    1192: dup
+    1193: dup
+    1194: pop2
+    1195: ldc2_w        #375                // long 2311096255640919038l
+    1198: lload         8
+    1200: pop2
+    1201: pop2
+    1202: getstatic     #167                // Field net/minecraft/class_2350.field_11039:Lnet/minecraft/class_2350;
+    1205: aastore
+    1206: invokespecial #369                // Method org/rusherhack/client/impl/render/C_1F2043."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;[Lnet/minecraft/class_2350;)V
+    1209: ldc2_w        #370                // long 2311199736317350353l
+    1212: lload         8
+    1214: pop2
+    1215: pop2
+    1216: invokevirtual #372                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1219: pop
+    1220: goto          1237
+    1223: ldc2_w        #357                // long 2314677042842532856l
+    1226: lload         8
+    1228: pop2
+    1229: pop2
+    1230: checkcast     #26                 // class net/minecraft/class_151
+    1233: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1236: athrow
+    1237: iload         6
+    1239: aload         10
+    1241: ifnonnull     1429
+    1244: ifeq          1427
+    1247: goto          1264
+    1250: ldc2_w        #357                // long 2314677042842532856l
+    1253: lload         8
+    1255: pop2
+    1256: pop2
+    1257: checkcast     #26                 // class net/minecraft/class_151
+    1260: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1263: athrow
+    1264: iload         5
+    1266: aload         10
+    1268: ifnonnull     1429
+    1271: goto          1288
+    1274: ldc2_w        #357                // long 2314677042842532856l
+    1277: lload         8
+    1279: pop2
+    1280: pop2
+    1281: checkcast     #26                 // class net/minecraft/class_151
+    1284: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1287: athrow
+    1288: ifeq          1427
+    1291: goto          1308
+    1294: ldc2_w        #357                // long 2314677042842532856l
+    1297: lload         8
+    1299: pop2
+    1300: pop2
+    1301: checkcast     #26                 // class net/minecraft/class_151
+    1304: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1307: athrow
+    1308: aload         7
+    1310: ldc2_w        #359                // long 2314475144142892824l
+    1313: lload         8
+    1315: pop2
+    1316: pop2
+    1317: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+    1320: new           #362                // class org/rusherhack/client/impl/render/C_1F2043
+    1323: dup
+    1324: new           #136                // class net/minecraft/class_243
+    1327: dup
+    1328: dload         11
+    1330: dload         13
+    1332: dload         21
+    1334: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    1337: new           #136                // class net/minecraft/class_243
+    1340: dup
+    1341: dload         11
+    1343: dload         19
+    1345: dload         21
+    1347: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    1350: iconst_2
+    1351: iconst_1
+    1352: dup
+    1353: pop2
+    1354: anewarray     #144                // class net/minecraft/class_2350
+    1357: iconst_1
+    1358: dup
+    1359: pop2
+    1360: dup
+    1361: iconst_3
+    1362: iconst_4
+    1363: iand
+    1364: iconst_1
+    1365: dup
+    1366: pop2
+    1367: ldc2_w        #375                // long 2311096255640919038l
+    1370: lload         8
+    1372: pop2
+    1373: pop2
+    1374: getstatic     #167                // Field net/minecraft/class_2350.field_11039:Lnet/minecraft/class_2350;
+    1377: aastore
+    1378: dup
+    1379: iconst_2
+    1380: iconst_3
+    1381: ixor
+    1382: dup
+    1383: dup
+    1384: pop2
+    1385: ldc2_w        #373                // long 2313513411966832823l
+    1388: lload         8
+    1390: pop2
+    1391: pop2
+    1392: getstatic     #162                // Field net/minecraft/class_2350.field_11035:Lnet/minecraft/class_2350;
+    1395: aastore
+    1396: invokespecial #369                // Method org/rusherhack/client/impl/render/C_1F2043."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;[Lnet/minecraft/class_2350;)V
+    1399: ldc2_w        #370                // long 2311199736317350353l
+    1402: lload         8
+    1404: pop2
+    1405: pop2
+    1406: invokevirtual #372                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1409: pop
+    1410: goto          1427
+    1413: ldc2_w        #357                // long 2314677042842532856l
+    1416: lload         8
+    1418: pop2
+    1419: pop2
+    1420: checkcast     #26                 // class net/minecraft/class_151
+    1423: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1426: athrow
+    1427: iload         5
+    1429: aload         10
+    1431: ifnonnull     1617
+    1434: ifeq          1616
+    1437: goto          1454
+    1440: ldc2_w        #357                // long 2314677042842532856l
+    1443: lload         8
+    1445: pop2
+    1446: pop2
+    1447: checkcast     #26                 // class net/minecraft/class_151
+    1450: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1453: athrow
+    1454: iload_0
+    1455: aload         10
+    1457: ifnonnull     1617
+    1460: goto          1477
+    1463: ldc2_w        #357                // long 2314677042842532856l
+    1466: lload         8
+    1468: pop2
+    1469: pop2
+    1470: checkcast     #26                 // class net/minecraft/class_151
+    1473: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1476: athrow
+    1477: ifeq          1616
+    1480: goto          1497
+    1483: ldc2_w        #357                // long 2314677042842532856l
+    1486: lload         8
+    1488: pop2
+    1489: pop2
+    1490: checkcast     #26                 // class net/minecraft/class_151
+    1493: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1496: athrow
+    1497: aload         7
+    1499: ldc2_w        #359                // long 2314475144142892824l
+    1502: lload         8
+    1504: pop2
+    1505: pop2
+    1506: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+    1509: new           #362                // class org/rusherhack/client/impl/render/C_1F2043
+    1512: dup
+    1513: new           #136                // class net/minecraft/class_243
+    1516: dup
+    1517: dload         17
+    1519: dload         13
+    1521: dload         21
+    1523: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    1526: new           #136                // class net/minecraft/class_243
+    1529: dup
+    1530: dload         17
+    1532: dload         19
+    1534: dload         21
+    1536: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    1539: iconst_2
+    1540: iconst_1
+    1541: dup
+    1542: pop2
+    1543: anewarray     #144                // class net/minecraft/class_2350
+    1546: iconst_1
+    1547: dup
+    1548: pop2
+    1549: dup
+    1550: iconst_3
+    1551: iconst_3
+    1552: ixor
+    1553: iconst_1
+    1554: dup
+    1555: pop2
+    1556: ldc2_w        #373                // long 2313513411966832823l
+    1559: lload         8
+    1561: pop2
+    1562: pop2
+    1563: getstatic     #162                // Field net/minecraft/class_2350.field_11035:Lnet/minecraft/class_2350;
+    1566: aastore
+    1567: dup
+    1568: iconst_5
+    1569: iconst_2
+    1570: ishr
+    1571: dup
+    1572: dup
+    1573: pop2
+    1574: ldc2_w        #377                // long 2313640806555858424l
+    1577: lload         8
+    1579: pop2
+    1580: pop2
+    1581: getstatic     #172                // Field net/minecraft/class_2350.field_11034:Lnet/minecraft/class_2350;
+    1584: aastore
+    1585: invokespecial #369                // Method org/rusherhack/client/impl/render/C_1F2043."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;[Lnet/minecraft/class_2350;)V
+    1588: ldc2_w        #370                // long 2311199736317350353l
+    1591: lload         8
+    1593: pop2
+    1594: pop2
+    1595: invokevirtual #372                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1598: pop
+    1599: goto          1616
+    1602: ldc2_w        #357                // long 2314677042842532856l
+    1605: lload         8
+    1607: pop2
+    1608: pop2
+    1609: checkcast     #26                 // class net/minecraft/class_151
+    1612: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1615: athrow
+    1616: iload_3
+    1617: aload         10
+    1619: ifnonnull     1806
+    1622: ifeq          1805
+    1625: goto          1642
+    1628: ldc2_w        #357                // long 2314677042842532856l
+    1631: lload         8
+    1633: pop2
+    1634: pop2
+    1635: checkcast     #26                 // class net/minecraft/class_151
+    1638: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1641: athrow
+    1642: iload         6
+    1644: aload         10
+    1646: ifnonnull     1806
+    1649: goto          1666
+    1652: ldc2_w        #357                // long 2314677042842532856l
+    1655: lload         8
+    1657: pop2
+    1658: pop2
+    1659: checkcast     #26                 // class net/minecraft/class_151
+    1662: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1665: athrow
+    1666: ifeq          1805
+    1669: goto          1686
+    1672: ldc2_w        #357                // long 2314677042842532856l
+    1675: lload         8
+    1677: pop2
+    1678: pop2
+    1679: checkcast     #26                 // class net/minecraft/class_151
+    1682: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1685: athrow
+    1686: aload         7
+    1688: ldc2_w        #359                // long 2314475144142892824l
+    1691: lload         8
+    1693: pop2
+    1694: pop2
+    1695: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+    1698: new           #362                // class org/rusherhack/client/impl/render/C_1F2043
+    1701: dup
+    1702: new           #136                // class net/minecraft/class_243
+    1705: dup
+    1706: dload         11
+    1708: dload         13
+    1710: dload         15
+    1712: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    1715: new           #136                // class net/minecraft/class_243
+    1718: dup
+    1719: dload         11
+    1721: dload         13
+    1723: dload         21
+    1725: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    1728: iconst_2
+    1729: iconst_1
+    1730: dup
+    1731: pop2
+    1732: anewarray     #144                // class net/minecraft/class_2350
+    1735: iconst_1
+    1736: dup
+    1737: pop2
+    1738: dup
+    1739: iconst_2
+    1740: iconst_5
+    1741: iand
+    1742: iconst_1
+    1743: dup
+    1744: pop2
+    1745: ldc2_w        #379                // long 2314775587464230903l
+    1748: lload         8
+    1750: pop2
+    1751: pop2
+    1752: getstatic     #177                // Field net/minecraft/class_2350.field_11033:Lnet/minecraft/class_2350;
+    1755: aastore
+    1756: dup
+    1757: iconst_3
+    1758: iconst_5
+    1759: iand
+    1760: dup
+    1761: dup
+    1762: pop2
+    1763: ldc2_w        #375                // long 2311096255640919038l
+    1766: lload         8
+    1768: pop2
+    1769: pop2
+    1770: getstatic     #167                // Field net/minecraft/class_2350.field_11039:Lnet/minecraft/class_2350;
+    1773: aastore
+    1774: invokespecial #369                // Method org/rusherhack/client/impl/render/C_1F2043."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;[Lnet/minecraft/class_2350;)V
+    1777: ldc2_w        #370                // long 2311199736317350353l
+    1780: lload         8
+    1782: pop2
+    1783: pop2
+    1784: invokevirtual #372                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1787: pop
+    1788: goto          1805
+    1791: ldc2_w        #357                // long 2314677042842532856l
+    1794: lload         8
+    1796: pop2
+    1797: pop2
+    1798: checkcast     #26                 // class net/minecraft/class_151
+    1801: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1804: athrow
+    1805: iload_3
+    1806: aload         10
+    1808: ifnonnull     1994
+    1811: ifeq          1993
+    1814: goto          1831
+    1817: ldc2_w        #357                // long 2314677042842532856l
+    1820: lload         8
+    1822: pop2
+    1823: pop2
+    1824: checkcast     #26                 // class net/minecraft/class_151
+    1827: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1830: athrow
+    1831: iload_0
+    1832: aload         10
+    1834: ifnonnull     1994
+    1837: goto          1854
+    1840: ldc2_w        #357                // long 2314677042842532856l
+    1843: lload         8
+    1845: pop2
+    1846: pop2
+    1847: checkcast     #26                 // class net/minecraft/class_151
+    1850: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1853: athrow
+    1854: ifeq          1993
+    1857: goto          1874
+    1860: ldc2_w        #357                // long 2314677042842532856l
+    1863: lload         8
+    1865: pop2
+    1866: pop2
+    1867: checkcast     #26                 // class net/minecraft/class_151
+    1870: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1873: athrow
+    1874: aload         7
+    1876: ldc2_w        #359                // long 2314475144142892824l
+    1879: lload         8
+    1881: pop2
+    1882: pop2
+    1883: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+    1886: new           #362                // class org/rusherhack/client/impl/render/C_1F2043
+    1889: dup
+    1890: new           #136                // class net/minecraft/class_243
+    1893: dup
+    1894: dload         17
+    1896: dload         13
+    1898: dload         15
+    1900: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    1903: new           #136                // class net/minecraft/class_243
+    1906: dup
+    1907: dload         17
+    1909: dload         13
+    1911: dload         21
+    1913: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    1916: iconst_2
+    1917: iconst_1
+    1918: dup
+    1919: pop2
+    1920: anewarray     #144                // class net/minecraft/class_2350
+    1923: iconst_1
+    1924: dup
+    1925: pop2
+    1926: dup
+    1927: iconst_2
+    1928: iconst_5
+    1929: iand
+    1930: iconst_1
+    1931: dup
+    1932: pop2
+    1933: ldc2_w        #379                // long 2314775587464230903l
+    1936: lload         8
+    1938: pop2
+    1939: pop2
+    1940: getstatic     #177                // Field net/minecraft/class_2350.field_11033:Lnet/minecraft/class_2350;
+    1943: aastore
+    1944: dup
+    1945: iconst_3
+    1946: iconst_5
+    1947: iand
+    1948: dup
+    1949: dup
+    1950: pop2
+    1951: ldc2_w        #377                // long 2313640806555858424l
+    1954: lload         8
+    1956: pop2
+    1957: pop2
+    1958: getstatic     #172                // Field net/minecraft/class_2350.field_11034:Lnet/minecraft/class_2350;
+    1961: aastore
+    1962: invokespecial #369                // Method org/rusherhack/client/impl/render/C_1F2043."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;[Lnet/minecraft/class_2350;)V
+    1965: ldc2_w        #370                // long 2311199736317350353l
+    1968: lload         8
+    1970: pop2
+    1971: pop2
+    1972: invokevirtual #372                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1975: pop
+    1976: goto          1993
+    1979: ldc2_w        #357                // long 2314677042842532856l
+    1982: lload         8
+    1984: pop2
+    1985: pop2
+    1986: checkcast     #26                 // class net/minecraft/class_151
+    1989: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    1992: athrow
+    1993: iload_3
+    1994: aload         10
+    1996: ifnonnull     2183
+    1999: ifeq          2182
+    2002: goto          2019
+    2005: ldc2_w        #357                // long 2314677042842532856l
+    2008: lload         8
+    2010: pop2
+    2011: pop2
+    2012: checkcast     #26                 // class net/minecraft/class_151
+    2015: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    2018: athrow
+    2019: iload         4
+    2021: aload         10
+    2023: ifnonnull     2183
+    2026: goto          2043
+    2029: ldc2_w        #357                // long 2314677042842532856l
+    2032: lload         8
+    2034: pop2
+    2035: pop2
+    2036: checkcast     #26                 // class net/minecraft/class_151
+    2039: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    2042: athrow
+    2043: ifeq          2182
+    2046: goto          2063
+    2049: ldc2_w        #357                // long 2314677042842532856l
+    2052: lload         8
+    2054: pop2
+    2055: pop2
+    2056: checkcast     #26                 // class net/minecraft/class_151
+    2059: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    2062: athrow
+    2063: aload         7
+    2065: ldc2_w        #359                // long 2314475144142892824l
+    2068: lload         8
+    2070: pop2
+    2071: pop2
+    2072: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+    2075: new           #362                // class org/rusherhack/client/impl/render/C_1F2043
+    2078: dup
+    2079: new           #136                // class net/minecraft/class_243
+    2082: dup
+    2083: dload         11
+    2085: dload         13
+    2087: dload         15
+    2089: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    2092: new           #136                // class net/minecraft/class_243
+    2095: dup
+    2096: dload         17
+    2098: dload         13
+    2100: dload         15
+    2102: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    2105: iconst_2
+    2106: iconst_1
+    2107: dup
+    2108: pop2
+    2109: anewarray     #144                // class net/minecraft/class_2350
+    2112: iconst_1
+    2113: dup
+    2114: pop2
+    2115: dup
+    2116: iconst_3
+    2117: iconst_2
+    2118: ishr
+    2119: iconst_1
+    2120: dup
+    2121: pop2
+    2122: ldc2_w        #379                // long 2314775587464230903l
+    2125: lload         8
+    2127: pop2
+    2128: pop2
+    2129: getstatic     #177                // Field net/minecraft/class_2350.field_11033:Lnet/minecraft/class_2350;
+    2132: aastore
+    2133: dup
+    2134: iconst_3
+    2135: iconst_5
+    2136: iand
+    2137: dup
+    2138: dup
+    2139: pop2
+    2140: ldc2_w        #365                // long 2313509367564612007l
+    2143: lload         8
+    2145: pop2
+    2146: pop2
+    2147: getstatic     #148                // Field net/minecraft/class_2350.field_11043:Lnet/minecraft/class_2350;
+    2150: aastore
+    2151: invokespecial #369                // Method org/rusherhack/client/impl/render/C_1F2043."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;[Lnet/minecraft/class_2350;)V
+    2154: ldc2_w        #370                // long 2311199736317350353l
+    2157: lload         8
+    2159: pop2
+    2160: pop2
+    2161: invokevirtual #372                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    2164: pop
+    2165: goto          2182
+    2168: ldc2_w        #357                // long 2314677042842532856l
+    2171: lload         8
+    2173: pop2
+    2174: pop2
+    2175: checkcast     #26                 // class net/minecraft/class_151
+    2178: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    2181: athrow
+    2182: iload_3
+    2183: aload         10
+    2185: ifnonnull     2210
+    2188: ifeq          2354
+    2191: goto          2208
+    2194: ldc2_w        #357                // long 2314677042842532856l
+    2197: lload         8
+    2199: pop2
+    2200: pop2
+    2201: checkcast     #26                 // class net/minecraft/class_151
+    2204: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    2207: athrow
+    2208: iload         5
+    2210: aload         10
+    2212: ifnonnull     2353
+    2215: ifeq          2354
+    2218: goto          2235
+    2221: ldc2_w        #357                // long 2314677042842532856l
+    2224: lload         8
+    2226: pop2
+    2227: pop2
+    2228: checkcast     #26                 // class net/minecraft/class_151
+    2231: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    2234: athrow
+    2235: aload         7
+    2237: ldc2_w        #359                // long 2314475144142892824l
+    2240: lload         8
+    2242: pop2
+    2243: pop2
+    2244: getfield      #84                 // Field ?:Ljava/util/ArrayList;
+    2247: new           #362                // class org/rusherhack/client/impl/render/C_1F2043
+    2250: dup
+    2251: new           #136                // class net/minecraft/class_243
+    2254: dup
+    2255: dload         11
+    2257: dload         13
+    2259: dload         21
+    2261: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    2264: new           #136                // class net/minecraft/class_243
+    2267: dup
+    2268: dload         17
+    2270: dload         13
+    2272: dload         21
+    2274: invokespecial #140                // Method net/minecraft/class_243."<init>":(DDD)V
+    2277: iconst_2
+    2278: iconst_1
+    2279: dup
+    2280: pop2
+    2281: anewarray     #144                // class net/minecraft/class_2350
+    2284: iconst_1
+    2285: dup
+    2286: pop2
+    2287: dup
+    2288: iconst_3
+    2289: iconst_2
+    2290: ishr
+    2291: iconst_1
+    2292: dup
+    2293: pop2
+    2294: ldc2_w        #379                // long 2314775587464230903l
+    2297: lload         8
+    2299: pop2
+    2300: pop2
+    2301: getstatic     #177                // Field net/minecraft/class_2350.field_11033:Lnet/minecraft/class_2350;
+    2304: aastore
+    2305: dup
+    2306: iconst_3
+    2307: iconst_1
+    2308: ishr
+    2309: dup
+    2310: dup
+    2311: pop2
+    2312: ldc2_w        #373                // long 2313513411966832823l
+    2315: lload         8
+    2317: pop2
+    2318: pop2
+    2319: getstatic     #162                // Field net/minecraft/class_2350.field_11035:Lnet/minecraft/class_2350;
+    2322: aastore
+    2323: invokespecial #369                // Method org/rusherhack/client/impl/render/C_1F2043."<init>":(Lnet/minecraft/class_243;Lnet/minecraft/class_243;[Lnet/minecraft/class_2350;)V
+    2326: ldc2_w        #370                // long 2311199736317350353l
+    2329: lload         8
+    2331: pop2
+    2332: pop2
+    2333: invokevirtual #372                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    2336: goto          2353
+    2339: ldc2_w        #357                // long 2314677042842532856l
+    2342: lload         8
+    2344: pop2
+    2345: pop2
+    2346: checkcast     #26                 // class net/minecraft/class_151
+    2349: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    2352: athrow
+    2353: pop
+    2354: aload         10
+    2356: ifnull        2418
+    2359: ldc2_w        #381                // long 2314519767334442376l
+    2362: lload         8
+    2364: pop2
+    2365: pop2
+    2366: invokestatic  #388                // Method org/rusherhack/core/setting/Setting.?:()Z
+    2369: ifeq          2407
+    2372: goto          2389
+    2375: ldc2_w        #357                // long 2314677042842532856l
+    2378: lload         8
+    2380: pop2
+    2381: pop2
+    2382: checkcast     #26                 // class net/minecraft/class_151
+    2385: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    2388: athrow
+    2389: iconst_0
+    2390: goto          2408
+    2393: ldc2_w        #357                // long 2314677042842532856l
+    2396: lload         8
+    2398: pop2
+    2399: pop2
+    2400: checkcast     #26                 // class net/minecraft/class_151
+    2403: invokestatic  #58                 // Method a:(Lnet/minecraft/class_151;)Lnet/minecraft/class_151;
+    2406: athrow
+    2407: iconst_1
+    2408: ldc2_w        #389                // long 2311131794896696373l
+    2411: lload         8
+    2413: pop2
+    2414: pop2
+    2415: invokestatic  #394                // Method org/rusherhack/core/setting/Setting.?:(Z)V
+    2418: return
+    Exception table:
+       from    to  target type
+         103   112   115   Class net/minecraft/class_151
+         109   136   139   Class net/minecraft/class_151
+         129   156   159   Class net/minecraft/class_151
+         153   275   278   Class net/minecraft/class_151
+         293   301   304   Class net/minecraft/class_151
+         298   325   328   Class net/minecraft/class_151
+         318   345   348   Class net/minecraft/class_151
+         342   464   467   Class net/minecraft/class_151
+         482   490   493   Class net/minecraft/class_151
+         487   514   517   Class net/minecraft/class_151
+         507   534   537   Class net/minecraft/class_151
+         531   653   656   Class net/minecraft/class_151
+         671   679   682   Class net/minecraft/class_151
+         676   702   705   Class net/minecraft/class_151
+         696   722   725   Class net/minecraft/class_151
+         719   841   844   Class net/minecraft/class_151
+         859   867   870   Class net/minecraft/class_151
+         864   891   894   Class net/minecraft/class_151
+         884   911   914   Class net/minecraft/class_151
+         908  1030  1033   Class net/minecraft/class_151
+        1049  1057  1060   Class net/minecraft/class_151
+        1054  1081  1084   Class net/minecraft/class_151
+        1074  1101  1104   Class net/minecraft/class_151
+        1098  1220  1223   Class net/minecraft/class_151
+        1239  1247  1250   Class net/minecraft/class_151
+        1244  1271  1274   Class net/minecraft/class_151
+        1264  1291  1294   Class net/minecraft/class_151
+        1288  1410  1413   Class net/minecraft/class_151
+        1429  1437  1440   Class net/minecraft/class_151
+        1434  1460  1463   Class net/minecraft/class_151
+        1454  1480  1483   Class net/minecraft/class_151
+        1477  1599  1602   Class net/minecraft/class_151
+        1617  1625  1628   Class net/minecraft/class_151
+        1622  1649  1652   Class net/minecraft/class_151
+        1642  1669  1672   Class net/minecraft/class_151
+        1666  1788  1791   Class net/minecraft/class_151
+        1806  1814  1817   Class net/minecraft/class_151
+        1811  1837  1840   Class net/minecraft/class_151
+        1831  1857  1860   Class net/minecraft/class_151
+        1854  1976  1979   Class net/minecraft/class_151
+        1994  2002  2005   Class net/minecraft/class_151
+        1999  2026  2029   Class net/minecraft/class_151
+        2019  2046  2049   Class net/minecraft/class_151
+        2043  2165  2168   Class net/minecraft/class_151
+        2183  2191  2194   Class net/minecraft/class_151
+        2210  2218  2221   Class net/minecraft/class_151
+        2215  2336  2339   Class net/minecraft/class_151
+        2354  2372  2375   Class net/minecraft/class_151
+        2359  2393  2393   Class net/minecraft/class_151
+
+  public static void Ó(java.lang.String[]);
+    Code:
+       0: aload_0
+       1: putstatic     #398                // Field Y:[Ljava/lang/String;
+       4: return
+
+  public static java.lang.String[] ì();
+    Code:
+       0: getstatic     #398                // Field Y:[Ljava/lang/String;
+       3: areturn
+
+  static {};
+    Code:
+       0: ldc2_w        #400                // long -1618621489839370974l
+       3: ldc2_w        #402                // long 774556622507381967l
+       6: invokestatic  #409                // Method java/lang/invoke/MethodHandles.lookup:()Ljava/lang/invoke/MethodHandles$Lookup;
+       9: invokevirtual #415                // Method java/lang/invoke/MethodHandles$Lookup.lookupClass:()Ljava/lang/Class;
+      12: invokestatic  #420                // Method org/rusherhack/client/impl/C_D10D50.a:(JJLjava/lang/Object;)Lorg/rusherhack/client/impl/C_0DED99;
+      15: ldc2_w        #421                // long 152264789660593l
+      18: invokeinterface #427,  3          // InterfaceMethod org/rusherhack/client/impl/C_0DED99.a:(J)J
+      23: putstatic     #28                 // Field a:J
+      26: getstatic     #28                 // Field a:J
+      29: ldc2_w        #428                // long 137440474108290l
+      32: lxor
+      33: lstore_0
+      34: bipush        61
+      36: anewarray     #4                  // class java/lang/Object
+      39: putstatic     #431                // Field b:[Ljava/lang/Object;
+      42: bipush        61
+      44: anewarray     #320                // class java/lang/String
+      47: putstatic     #433                // Field c:[Ljava/lang/String;
+      50: invokestatic  #435                // Method a:()V
+      53: ldc2_w        #436                // long -1397385858460332948l
+      56: lload_0
+      57: pop2
+      58: pop2
+      59: invokestatic  #36                 // Method ì:()[Ljava/lang/String;
+      62: ifnull        78
+      65: iconst_3
+      66: anewarray     #320                // class java/lang/String
+      69: ldc2_w        #438                // long -1400485249299453945l
+      72: lload_0
+      73: invokedynamic #442,  0            // InvokeDynamic #0:$:(Ljava/lang/Object;JJ)V
+      78: return
+
+  private static net.minecraft.class_151 a(net.minecraft.class_151);
+    Code:
+       0: aload_0
+       1: areturn
+
+  private static int a(long, long);
+    Code:
+       0: lload_0
+       1: lload_2
+       2: bipush        48
+       4: lshl
+       5: lload_2
+       6: lor
+       7: lxor
+       8: lstore_0
+       9: lload_0
+      10: bipush        46
+      12: lushr
+      13: l2i
+      14: istore        4
+      16: getstatic     #433                // Field c:[Ljava/lang/String;
+      19: iload         4
+      21: aaload
+      22: ifnull        28
+      25: iload         4
+      27: ireturn
+      28: getstatic     #431                // Field b:[Ljava/lang/Object;
+      31: iload         4
+      33: aaload
+      34: astore        5
+      36: aload         5
+      38: instanceof    #320                // class java/lang/String
+      41: ifne          47
+      44: iload         4
+      46: ireturn
+      47: iconst_0
+      48: istore        6
+      50: lload_0
+      51: bipush        42
+      53: lushr
+      54: ldc2_w        #444                // long 63l
+      57: land
+      58: l2i
+      59: tableswitch   { // 0 to 62
+                     0: 324
+                     1: 329
+                     2: 334
+                     3: 338
+                     4: 343
+                     5: 348
+                     6: 352
+                     7: 356
+                     8: 361
+                     9: 366
+                    10: 371
+                    11: 376
+                    12: 381
+                    13: 386
+                    14: 391
+                    15: 395
+                    16: 400
+                    17: 405
+                    18: 410
+                    19: 415
+                    20: 420
+                    21: 425
+                    22: 430
+                    23: 434
+                    24: 439
+                    25: 444
+                    26: 449
+                    27: 454
+                    28: 459
+                    29: 464
+                    30: 469
+                    31: 474
+                    32: 479
+                    33: 484
+                    34: 489
+                    35: 494
+                    36: 499
+                    37: 504
+                    38: 509
+                    39: 514
+                    40: 519
+                    41: 524
+                    42: 529
+                    43: 534
+                    44: 539
+                    45: 544
+                    46: 549
+                    47: 554
+                    48: 559
+                    49: 564
+                    50: 569
+                    51: 574
+                    52: 579
+                    53: 584
+                    54: 589
+                    55: 594
+                    56: 599
+                    57: 604
+                    58: 609
+                    59: 613
+                    60: 618
+                    61: 623
+                    62: 628
+               default: 633
+          }
+     324: bipush        18
+     326: goto          635
+     329: bipush        21
+     331: goto          635
+     334: iconst_1
+     335: goto          635
+     338: bipush        8
+     340: goto          635
+     343: bipush        57
+     345: goto          635
+     348: iconst_0
+     349: goto          635
+     352: iconst_4
+     353: goto          635
+     356: bipush        33
+     358: goto          635
+     361: bipush        30
+     363: goto          635
+     366: bipush        14
+     368: goto          635
+     371: bipush        40
+     373: goto          635
+     376: bipush        19
+     378: goto          635
+     381: bipush        44
+     383: goto          635
+     386: bipush        35
+     388: goto          635
+     391: iconst_3
+     392: goto          635
+     395: bipush        52
+     397: goto          635
+     400: bipush        47
+     402: goto          635
+     405: bipush        15
+     407: goto          635
+     410: bipush        22
+     412: goto          635
+     415: bipush        42
+     417: goto          635
+     420: bipush        54
+     422: goto          635
+     425: bipush        6
+     427: goto          635
+     430: iconst_5
+     431: goto          635
+     434: bipush        11
+     436: goto          635
+     439: bipush        26
+     441: goto          635
+     444: bipush        31
+     446: goto          635
+     449: bipush        29
+     451: goto          635
+     454: bipush        24
+     456: goto          635
+     459: bipush        23
+     461: goto          635
+     464: bipush        46
+     466: goto          635
+     469: bipush        12
+     471: goto          635
+     474: bipush        50
+     476: goto          635
+     479: bipush        36
+     481: goto          635
+     484: bipush        55
+     486: goto          635
+     489: bipush        45
+     491: goto          635
+     494: bipush        17
+     496: goto          635
+     499: bipush        10
+     501: goto          635
+     504: bipush        48
+     506: goto          635
+     509: bipush        53
+     511: goto          635
+     514: bipush        13
+     516: goto          635
+     519: bipush        63
+     521: goto          635
+     524: bipush        16
+     526: goto          635
+     529: bipush        39
+     531: goto          635
+     534: bipush        7
+     536: goto          635
+     539: bipush        28
+     541: goto          635
+     544: bipush        25
+     546: goto          635
+     549: bipush        9
+     551: goto          635
+     554: bipush        27
+     556: goto          635
+     559: bipush        32
+     561: goto          635
+     564: bipush        51
+     566: goto          635
+     569: bipush        20
+     571: goto          635
+     574: bipush        61
+     576: goto          635
+     579: bipush        59
+     581: goto          635
+     584: bipush        62
+     586: goto          635
+     589: bipush        60
+     591: goto          635
+     594: bipush        58
+     596: goto          635
+     599: bipush        49
+     601: goto          635
+     604: bipush        56
+     606: goto          635
+     609: iconst_2
+     610: goto          635
+     613: bipush        38
+     615: goto          635
+     618: bipush        34
+     620: goto          635
+     623: bipush        41
+     625: goto          635
+     628: bipush        43
+     630: goto          635
+     633: bipush        37
+     635: istore        6
+     637: bipush        6
+     639: newarray       int
+     641: astore        7
+     643: iconst_0
+     644: istore        8
+     646: goto          697
+     649: bipush        7
+     651: iconst_5
+     652: iload         8
+     654: isub
+     655: imul
+     656: istore        9
+     658: lload_0
+     659: iload         9
+     661: lushr
+     662: ldc2_w        #448                // long 127l
+     665: land
+     666: l2i
+     667: istore        10
+     669: iload         10
+     671: iload         6
+     673: isub
+     674: istore        10
+     676: iload         10
+     678: ifge          687
+     681: iinc_w        10, 128
+     687: aload         7
+     689: iload         8
+     691: iload         10
+     693: iastore
+     694: iinc          8, 1
+     697: iload         8
+     699: bipush        6
+     701: if_icmplt     649
+     704: aload         5
+     706: checkcast     #320                // class java/lang/String
+     709: invokevirtual #453                // Method java/lang/String.toCharArray:()[C
+     712: astore        8
+     714: iconst_0
+     715: istore        9
+     717: goto          753
+     720: aload         7
+     722: iload         9
+     724: aload         7
+     726: arraylength
+     727: irem
+     728: iaload
+     729: istore        10
+     731: iload         10
+     733: ifeq          761
+     736: aload         8
+     738: iload         9
+     740: aload         8
+     742: iload         9
+     744: caload
+     745: iload         10
+     747: ixor
+     748: i2c
+     749: castore
+     750: iinc          9, 1
+     753: iload         9
+     755: aload         8
+     757: arraylength
+     758: if_icmplt     720
+     761: getstatic     #433                // Field c:[Ljava/lang/String;
+     764: iload         4
+     766: new           #320                // class java/lang/String
+     769: dup
+     770: aload         8
+     772: invokespecial #339                // Method java/lang/String."<init>":([C)V
+     775: aastore
+     776: iload         4
+     778: ireturn
+
+  private static void a();
+    Code:
+       0: getstatic     #431                // Field b:[Ljava/lang/Object;
+       3: dup
+       4: iconst_0
+       5: ldc_w         #455                // String \u001bC\f9k6\u0007Y\u000eeq\"\u0017ZEtu*\u0011_\u001f9p.\u0004]Ee|-\u0010T\u00199?
+       8: aastore
+       9: dup
+      10: iconst_1
+      11: ldc_w         #457                // String \u0018w!2\\B\u0006\u007f;}:V\u0001~\u00046\u0006
+      14: aastore
+      15: dup
+      16: iconst_2
+      17: ldc_w         #459                // String )5Ag]-7=[(2*15NJ\u001a+7
+      20: aastore
+      21: dup
+      22: iconst_3
+      23: getstatic     #465                // Field java/lang/Void.TYPE:Ljava/lang/Class;
+      26: aastore
+      27: getstatic     #433                // Field c:[Ljava/lang/String;
+      30: iconst_3
+      31: ldc_w         #466                // String java/lang/Void
+      34: aastore
+      35: dup
+      36: iconst_4
+      37: ldc_w         #468                // String Li\u001a`\u001c6Gf\u000b/}8Lm\u000fu
+      40: aastore
+      41: dup
+      42: iconst_5
+      43: getstatic     #471                // Field java/lang/Boolean.TYPE:Ljava/lang/Class;
+      46: aastore
+      47: getstatic     #433                // Field c:[Ljava/lang/String;
+      50: iconst_5
+      51: ldc_w         #472                // String java/lang/Boolean
+      54: aastore
+      55: dup
+      56: bipush        6
+      58: ldc_w         #474                // String \u001b~$gL7\u001b~3;@8\u000153%@-\u0006Dbz\u0019
+      61: aastore
+      62: dup
+      63: bipush        7
+      65: getstatic     #477                // Field java/lang/Double.TYPE:Ljava/lang/Class;
+      68: aastore
+      69: getstatic     #433                // Field c:[Ljava/lang/String;
+      72: bipush        7
+      74: ldc_w         #478                // String java/lang/Double
+      77: aastore
+      78: dup
+      79: bipush        8
+      81: ldc_w         #480                // String N}?:*\u0007N}(f&\bT6(x&\u001dSGy\'r^
+      84: aastore
+      85: dup
+      86: bipush        9
+      88: ldc_w         #482                // String \u0010,\u0015b\u0012e\u0010,\u0002>\u001ej\ng\u0002 \u001e\u007f\r\u0016PyN
+      91: aastore
+      92: dup
+      93: bipush        10
+      95: ldc_w         #484                // String \b\u0010a\u001e\u0001/\u0014\ncB\u001b;\u0004\t(S\u001c(\u0002LuU\u0007.\u000e\fa\u001e ?\u0013\u0016o^\u0014
+      98: aastore
+      99: dup
+     100: bipush        11
+     102: ldc_w         #486                // String \u0016):_\u0002\u001cc\t1P\u0013S\u001e\u0011\"W\u001a\u001av
+     105: aastore
+     106: dup
+     107: bipush        12
+     109: ldc_w         #488                // String \u0002k\'\u0010,\u0001\u001cc=_A\u001b\u0004f4\u0012v\u001d\u0007d
+     112: aastore
+     113: dup
+     114: bipush        13
+     116: ldc_w         #490                // String \u0011[<\u001f|_d{7\u0010m\u0010\u0019c$\u0017dYq
+     119: aastore
+     120: dup
+     121: bipush        14
+     123: ldc_w         #492                // String Oj</`&Qb&`(&Kh>\'!=\u000bH% =&Hn8
+     126: aastore
+     127: dup
+     128: bipush        15
+     130: getstatic     #495                // Field java/lang/Integer.TYPE:Ljava/lang/Class;
+     133: aastore
+     134: getstatic     #433                // Field c:[Ljava/lang/String;
+     137: bipush        15
+     139: ldc_w         #496                // String java/lang/Integer
+     142: aastore
+     143: dup
+     144: bipush        16
+     146: ldc_w         #498                // String ^\u007f\u0005\u001c\u001dKhZ\u0005\u001c\n\u0017dU\u001fW\n\td@\u0018&[V0\u0003P
+     149: aastore
+     150: dup
+     151: bipush        17
+     153: ldc_w         #500                // String 2.\u0011<)\u0006.4\u0013`3\u0012>7Xq7\u001a82\u0002<2\u001e-0X`>\u001d99\u0004<\u0089
+     156: aastore
+     157: dup
+     158: bipush        18
+     160: ldc_w         #502                // String w\u001c
+     163: aastore
+     164: dup
+     165: bipush        19
+     167: ldc_w         #504                // String <dPk7>7kA$J&$lHm
+     170: aastore
+     171: dup
+     172: bipush        20
+     174: getstatic     #507                // Field java/lang/Character.TYPE:Ljava/lang/Class;
+     177: aastore
+     178: getstatic     #433                // Field c:[Ljava/lang/String;
+     181: bipush        20
+     183: ldc_w         #508                // String java/lang/Character
+     186: aastore
+     187: dup
+     188: bipush        21
+     190: ldc_w         #510                // String S#,b\u0014)U:;X?\u0011I 8%MxPq;
+     193: aastore
+     194: dup
+     195: bipush        22
+     197: ldc_w         #512                // String XN)\u0007bU^W>=?m\u0007C?ElVVQdS\u0000V\\Oa^1\u0001\u000b\u001db=;\nX\u00168\fl]\n\u0015[\u0006g\u000e\u0001OjQ0\\\u0002,`ZcWX\u001d7\r1T;\u0017<^:\u000e\n@k\f9m\u0000K8\u0007c\\W\u001cj\u0004\u0000W\\R0BxP]S+=
+     200: aastore
+     201: dup
+     202: bipush        23
+     204: ldc_w         #514                // String bv}d6y3ru3\u000bj<#rt\u000b;?0pqs<>1k\u000e
+     207: aastore
+     208: dup
+     209: bipush        24
+     211: ldc_w         #516                // String \\n(0`F\rj g]W\n:Na`\u0004\u001a=,>eP\u001dVu=>\u0004\u0005g\"jl\u0007f
+     214: aastore
+     215: dup
+     216: bipush        25
+     218: ldc_w         #518                // String \u0002O:e5B\u0004V-_?z[J64(\u0002\\K7/W
+     221: aastore
+     222: dup
+     223: bipush        26
+     225: ldc_w         #520                // String \u0013-iiBh\u0016>,`}}G0jg\u0006\u0003DkgvC:E6gr}
+     228: aastore
+     229: dup
+     230: bipush        27
+     232: ldc_w         #522                // String lMQK3\u007fr\u0012P^Wy`COh+\u0012iTV^4hl[\u0005\\W\u007f?H\r[2xk\u001bO!
+     235: aastore
+     236: dup
+     237: bipush        28
+     239: ldc_w         #524                // String \u000bkK(\u001a\u0010Zy\u0010>vEViK<!\u0012\f>\u0013PK\u0016]jL>\u000fWS=
+     242: aastore
+     243: dup
+     244: bipush        29
+     246: ldc_w         #526                // String YAJ~Aj_X]DÇR\u000b\u001f[x\u0012?[G@|#
+     249: aastore
+     250: dup
+     251: bipush        30
+     253: ldc_w         #528                // String >&I7}];5\f>BXb2S8\u0015\u000f:g\feB\u000bz!Tk)\u000eid]
+     256: aastore
+     257: dup
+     258: bipush        31
+     260: ldc_w         #530                // String wP\u0018\u0015C\u007f3Y\u0003W.?H\u000b\u0007\u000f\u0014uy\\P]\u0017\u0016rW\u001e\u0007QnuV\u001f\u001c.
+     263: aastore
+     264: dup
+     265: bipush        32
+     267: ldc_w         #532                // String O$\\$\u0017[J7\u0019-(U\u001f!B DgKe\u001by\u00150\u001b#A8KJ\u001e,\u0012:(
+     270: aastore
+     271: dup
+     272: bipush        33
+     274: ldc_w         #534                // String }4\u0019}AXde\u001a\u0000\u0011Vb)\u0016a\u001cJ\u0004nB:\u0006Zf1Gn\u00011?2\u001c:\u0019\u0000heN9z
+     277: aastore
+     278: dup
+     279: bipush        34
+     281: ldc_w         #536                // String ,\u001dASx<)\u000e\u0004ZG2|\u0018_W+\u0000(\\\u0006\u000e{Wx\u001a\\O$-}\u0015\u000fMG
+     284: aastore
+     285: dup
+     286: bipush        35
+     288: ldc_w         #538                // String \"T|0-\u0002sF\'&AW\u007fV|$\u0016\u0000%\u0001\"H|\u0004tU{&8Ez\u0002
+     291: aastore
+     292: dup
+     293: bipush        36
+     295: ldc_w         #540                // String \u0019\u0007 L\u00017\u0000V#1S2\ff}\f\u0000\"\u000b\u0004\"\tT%`]!R\u0000=Q\nv\u0000\u0003^
+     298: aastore
+     299: dup
+     300: bipush        37
+     302: ldc_w         #542                // String e\u0012u_\u0011$4\u0000.I}z4\u0001q@\u0011HhM \'@\"3\u0013rI\u0004c=D\u0011\u001a@u7\u001e\u007f^\u0001{`},\u001a\u0017q:\u0013h[\u0019&YA~C\u0005sb\u0010l\u0018\u0013\u001f
+     305: aastore
+     306: dup
+     307: bipush        38
+     309: ldc_w         #544                // String $-e8\u0004Nu?>.h\u001by/e,?L#x<@UHr,b.\u0011\t|{
+     312: aastore
+     313: dup
+     314: bipush        39
+     316: ldc_w         #546                // String ~Cq8ngg\u0012rE;i}o~.5\u000e6Pp}1q?\u0012e>U4`\\|:-3a]gE
+     319: aastore
+     320: dup
+     321: bipush        40
+     323: ldc_w         #548                // String \u0013H\u00073u\u0017\u0016[B:J\u0012O\\\u001d<\u001dE\u0017\tBnJAWO\u001ao!DD\n\u0013
+     326: aastore
+     327: dup
+     328: bipush        41
+     330: ldc_w         #550                // String IO=\u0014b\u000eOV*.i6\u0014C#A|[Q\u0014?C\u0000\bDA RmM\u0013]\".
+     333: aastore
+     334: dup
+     335: bipush        42
+     337: ldc_w         #552                // String M2z<\u00156H!?5*3\u0011&`3}dIs?d*`\t5g`Ae\u001apn
+     340: aastore
+     341: dup
+     342: bipush        43
+     344: ldc_w         #554                // String >m-k*\u001d8t:Q?%$n9,sL=?:
+     347: aastore
+     348: dup
+     349: bipush        44
+     351: ldc_w         #556                // String \"3\u001a@x{\' _IGur6\u0004D+G&r]\u001fw\u0010v4\u0007\\$js;T^G
+     354: aastore
+     355: dup
+     356: bipush        45
+     358: ldc_w         #558                // String y\u0004.\u007fi!\u007f\u001d9E?\u0019&\t8=g\"w\u001bc+\u000b\"}\u0005f&:u*WeE0~y\\?tg)+_\\~lz \u0005m);(#fg\"h#yW0u: \u001a];&1z+\nlt2\u0019!\u0001?\u007fh(vVm|\u000b#}\u00187:s$|\u0019,E
+     361: aastore
+     362: dup
+     363: bipush        46
+     365: ldc_w         #560                // String [@R#\u001bP]YE\u0019?h\u0002\u001aFsD\u0010S\u001eN$
+     368: aastore
+     369: dup
+     370: bipush        47
+     372: ldc_w         #562                // String zs\'\u0018,\u001a>z<ZA?E(8\u0002{\u0010t\u007foPxs
+     375: aastore
+     376: dup
+     377: bipush        48
+     379: ldc_w         #564                // String B\u0010~\u0011\u0000n\u0013\u0002%\u0007l;\u001f\u0012~\u0005;lEE#iQh\u0014\u0011y\u0007\u0015)\u001aF
+     382: aastore
+     383: dup
+     384: bipush        49
+     386: ldc_w         #566                // String \u0001(vx5A\u00071aB\u008cySvg~f\u0014\u0003.|zWC\u00054o=/D\u00045tB
+     389: aastore
+     390: dup
+     391: bipush        50
+     393: ldc_w         #568                // String i{VH&\u001fp*U5t\u001a|STQ\u001dFpkMY%\t.|P5&\u0011s S\u0004qF!#0
+     396: aastore
+     397: dup
+     398: bipush        51
+     400: ldc_w         #570                // String {(]\u000e\u001c6*:\u0006\u0018pc&*]\u001a\'4|}\u0001vM0-)Z\u0018\tq#~
+     403: aastore
+     404: dup
+     405: bipush        52
+     407: ldc_w         #572                // String Q\u0019\u0017Dp\u0013HH\u001491\u0017M\u001f\u000fTKA\u0015B\rR)\u001e\u0010\u0016\n9p\u001dKB\u0012\b\'J\u0019Aq
+     410: aastore
+     411: dup
+     412: bipush        53
+     414: ldc_w         #574                // String Q\t%a\u0002$HX&\u001cR)E\u00019\u001c\u0003*V\u0003<d\u0004+W\u0018C
+     417: aastore
+     418: dup
+     419: bipush        54
+     421: ldc_w         #576                // String 6H1u?\u001d3[t|\u0000\u0011q].pi\u0012\u000bX1u\u007f\u0015q]>&}v
+     424: aastore
+     425: dup
+     426: bipush        55
+     428: ldc_w         #578                // String \u0012Ge\u0005IT\f\u0018d\u0010-]\u0013Fn\u0013M9\u0017^b\u0010NC\u0012Q1\u0012-
+     431: aastore
+     432: dup
+     433: bipush        56
+     435: ldc_w         #580                // String E-u|5r@>0u\nw\u00199os] Al7$\n$\u0001*h a!\u0012oa
+     438: aastore
+     439: dup
+     440: bipush        57
+     442: ldc_w         #582                // String XX\"+pk]Kg\"On\u0004L8$\u00189\\\u0019guO=\u001c_?w$8\u000f\u001a6
+     445: aastore
+     446: dup
+     447: bipush        58
+     449: ldc_w         #584                // String e\f7\u001bL^`\u001fr\u0012s[9\u0018-\u0014$\faMrDs\b!\u000b*G\u0018\r2N#
+     452: aastore
+     453: dup
+     454: bipush        59
+     456: ldc_w         #586                // String b:\f\u000e\u001d 3(W\u0018qu?8\f\u001a&\"eoSvL&4;\u000b\u0018\bg:l
+     459: aastore
+     460: dup
+     461: bipush        60
+     463: ldc_w         #588                // String [\t#v\boL\u000b%:s?1\u001d&}CmU\u0017b6\u000b
+     466: aastore
+     467: return
+
+  private static java.lang.Class b(long, long);
+    Code:
+       0: aconst_null
+       1: astore        5
+       3: lload_0
+       4: lload_2
+       5: invokestatic  #593                // Method a:(JJ)I
+       8: istore        4
+      10: getstatic     #431                // Field b:[Ljava/lang/Object;
+      13: iload         4
+      15: aaload
+      16: astore        6
+      18: aload         6
+      20: instanceof    #320                // class java/lang/String
+      23: ifeq          48
+      26: getstatic     #433                // Field c:[Ljava/lang/String;
+      29: iload         4
+      31: aaload
+      32: invokestatic  #599                // Method java/lang/Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+      35: astore        5
+      37: getstatic     #431                // Field b:[Ljava/lang/Object;
+      40: iload         4
+      42: aload         5
+      44: aastore
+      45: goto          73
+      48: aload         6
+      50: checkcast     #595                // class java/lang/Class
+      53: astore        5
+      55: goto          73
+      58: astore        7
+      60: new           #601                // class java/lang/RuntimeException
+      63: dup
+      64: aload         7
+      66: invokevirtual #605                // Method java/lang/Exception.toString:()Ljava/lang/String;
+      69: invokespecial #608                // Method java/lang/RuntimeException."<init>":(Ljava/lang/String;)V
+      72: athrow
+      73: aload         5
+      75: areturn
+    Exception table:
+       from    to  target type
+          20    45    58   Class java/lang/Exception
+
+  private static java.lang.reflect.Field a(java.lang.Class, java.lang.String, java.lang.Class);
+    Code:
+       0: aload_0
+       1: invokevirtual #613                // Method java/lang/Class.getDeclaredFields:()[Ljava/lang/reflect/Field;
+       4: astore_3
+       5: aload_3
+       6: arraylength
+       7: istore        4
+       9: iconst_0
+      10: istore        5
+      12: iload         5
+      14: iload         4
+      16: if_icmpge     55
+      19: aload_3
+      20: iload         5
+      22: aaload
+      23: astore        6
+      25: aload         6
+      27: invokevirtual #620                // Method java/lang/reflect/Field.getName:()Ljava/lang/String;
+      30: aload_1
+      31: invokevirtual #623                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      34: ifeq          49
+      37: aload         6
+      39: invokevirtual #626                // Method java/lang/reflect/Field.getType:()Ljava/lang/Class;
+      42: aload_2
+      43: if_acmpne     49
+      46: aload         6
+      48: areturn
+      49: iinc          5, 1
+      52: goto          12
+      55: aconst_null
+      56: areturn
+
+  private static java.lang.reflect.Field b(java.lang.Class, java.lang.String, java.lang.Class);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #628                // Method a:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/reflect/Field;
+       6: astore_3
+       7: aload_3
+       8: ifnull        13
+      11: aload_3
+      12: areturn
+      13: aload_0
+      14: invokevirtual #632                // Method java/lang/Class.getInterfaces:()[Ljava/lang/Class;
+      17: astore        4
+      19: aload         4
+      21: ifnull        58
+      24: iconst_0
+      25: istore        5
+      27: iload         5
+      29: aload         4
+      31: arraylength
+      32: if_icmpge     58
+      35: aload         4
+      37: iload         5
+      39: aaload
+      40: aload_1
+      41: aload_2
+      42: invokestatic  #636                // Method b:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/reflect/Field;
+      45: astore_3
+      46: aload_3
+      47: ifnull        52
+      50: aload_3
+      51: areturn
+      52: iinc          5, 1
+      55: goto          27
+      58: aconst_null
+      59: areturn
+
+  private static java.lang.reflect.Field c(long, long);
+    Code:
+       0: lload_0
+       1: lload_2
+       2: invokestatic  #593                // Method a:(JJ)I
+       5: istore        4
+       7: getstatic     #431                // Field b:[Ljava/lang/Object;
+      10: iload         4
+      12: aaload
+      13: astore        5
+      15: aload         5
+      17: instanceof    #320                // class java/lang/String
+      20: ifeq          295
+      23: getstatic     #433                // Field c:[Ljava/lang/String;
+      26: iload         4
+      28: aaload
+      29: astore        6
+      31: aload         6
+      33: bipush        8
+      35: invokevirtual #641                // Method java/lang/String.indexOf:(I)I
+      38: istore        7
+      40: aload         6
+      42: iconst_0
+      43: iload         7
+      45: invokevirtual #645                // Method java/lang/String.substring:(II)Ljava/lang/String;
+      48: bipush        36
+      50: invokestatic  #651                // Method java/lang/Long.parseLong:(Ljava/lang/String;I)J
+      53: lconst_0
+      54: invokestatic  #653                // Method b:(JJ)Ljava/lang/Class;
+      57: astore        8
+      59: iinc          7, 1
+      62: aload         6
+      64: bipush        8
+      66: iload         7
+      68: invokevirtual #656                // Method java/lang/String.indexOf:(II)I
+      71: istore        9
+      73: aload         6
+      75: iload         7
+      77: iload         9
+      79: invokevirtual #645                // Method java/lang/String.substring:(II)Ljava/lang/String;
+      82: astore        10
+      84: iinc          9, 1
+      87: aload         6
+      89: iload         9
+      91: invokevirtual #659                // Method java/lang/String.substring:(I)Ljava/lang/String;
+      94: bipush        36
+      96: invokestatic  #651                // Method java/lang/Long.parseLong:(Ljava/lang/String;I)J
+      99: lconst_0
+     100: invokestatic  #653                // Method b:(JJ)Ljava/lang/Class;
+     103: astore        11
+     105: aload         8
+     107: astore        12
+     109: aload         12
+     111: aload         10
+     113: aload         11
+     115: invokestatic  #628                // Method a:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/reflect/Field;
+     118: astore        13
+     120: aload         13
+     122: ifnull        136
+     125: getstatic     #431                // Field b:[Ljava/lang/Object;
+     128: iload         4
+     130: aload         13
+     132: aastore
+     133: aload         13
+     135: areturn
+     136: aload         12
+     138: invokevirtual #632                // Method java/lang/Class.getInterfaces:()[Ljava/lang/Class;
+     141: astore        14
+     143: aload         14
+     145: ifnull        195
+     148: iconst_0
+     149: istore        15
+     151: iload         15
+     153: aload         14
+     155: arraylength
+     156: if_icmpge     195
+     159: aload         14
+     161: iload         15
+     163: aaload
+     164: aload         10
+     166: aload         11
+     168: invokestatic  #636                // Method b:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/reflect/Field;
+     171: astore        13
+     173: aload         13
+     175: ifnull        189
+     178: getstatic     #431                // Field b:[Ljava/lang/Object;
+     181: iload         4
+     183: aload         13
+     185: aastore
+     186: aload         13
+     188: areturn
+     189: iinc          15, 1
+     192: goto          151
+     195: aload         12
+     197: invokevirtual #660                // Method java/lang/Class.getName:()Ljava/lang/String;
+     200: ldc_w         #662                // String java.lang.Object
+     203: invokevirtual #623                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     206: ifne          233
+     209: aload         12
+     211: invokevirtual #665                // Method java/lang/Class.getSuperclass:()Ljava/lang/Class;
+     214: astore        12
+     216: aload         12
+     218: ifnonnull     109
+     221: ldc2_w        #666                // long 319006033045624l
+     224: lconst_0
+     225: invokestatic  #653                // Method b:(JJ)Ljava/lang/Class;
+     228: astore        12
+     230: goto          109
+     233: new           #669                // class java/lang/StringBuffer
+     236: dup
+     237: invokespecial #670                // Method java/lang/StringBuffer."<init>":()V
+     240: astore        15
+     242: aload         15
+     244: ldc_w         #672                // String NoSuchFieldException in
+     247: invokevirtual #676                // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+     250: aload         8
+     252: invokevirtual #660                // Method java/lang/Class.getName:()Ljava/lang/String;
+     255: invokevirtual #676                // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+     258: bipush        32
+     260: invokevirtual #679                // Method java/lang/StringBuffer.append:(C)Ljava/lang/StringBuffer;
+     263: aload         11
+     265: invokevirtual #660                // Method java/lang/Class.getName:()Ljava/lang/String;
+     268: invokevirtual #676                // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+     271: bipush        32
+     273: invokevirtual #679                // Method java/lang/StringBuffer.append:(C)Ljava/lang/StringBuffer;
+     276: aload         10
+     278: invokevirtual #676                // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+     281: pop
+     282: new           #601                // class java/lang/RuntimeException
+     285: dup
+     286: aload         15
+     288: invokevirtual #680                // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+     291: invokespecial #608                // Method java/lang/RuntimeException."<init>":(Ljava/lang/String;)V
+     294: athrow
+     295: aload         5
+     297: checkcast     #617                // class java/lang/reflect/Field
+     300: areturn
+
+  private static java.lang.reflect.Method a(java.lang.Class, java.lang.String, java.lang.Class, int, java.lang.Class[]);
+    Code:
+       0: aload_0
+       1: invokevirtual #685                // Method java/lang/Class.getDeclaredMethods:()[Ljava/lang/reflect/Method;
+       4: astore        5
+       6: aload         5
+       8: arraylength
+       9: istore        6
+      11: iconst_0
+      12: istore        7
+      14: iload         7
+      16: iload         6
+      18: if_icmpge     103
+      21: aload         5
+      23: iload         7
+      25: aaload
+      26: astore        8
+      28: aload         8
+      30: invokevirtual #690                // Method java/lang/reflect/Method.getName:()Ljava/lang/String;
+      33: aload_1
+      34: invokevirtual #623                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      37: ifeq          97
+      40: aload         8
+      42: invokevirtual #693                // Method java/lang/reflect/Method.getReturnType:()Ljava/lang/Class;
+      45: aload_2
+      46: if_acmpne     97
+      49: aload         8
+      51: invokevirtual #696                // Method java/lang/reflect/Method.getParameterTypes:()[Ljava/lang/Class;
+      54: astore        9
+      56: aload         9
+      58: arraylength
+      59: iload_3
+      60: if_icmpne     97
+      63: iconst_0
+      64: istore        10
+      66: iload         10
+      68: iload_3
+      69: if_icmpge     94
+      72: aload         9
+      74: iload         10
+      76: aaload
+      77: aload         4
+      79: iload         10
+      81: aaload
+      82: if_acmpeq     88
+      85: goto          97
+      88: iinc          10, 1
+      91: goto          66
+      94: aload         8
+      96: areturn
+      97: iinc          7, 1
+     100: goto          14
+     103: aconst_null
+     104: areturn
+
+  private static java.lang.reflect.Method b(java.lang.Class, java.lang.String, java.lang.Class, int, java.lang.Class[]);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: iload_3
+       4: aload         4
+       6: invokestatic  #698                // Method a:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;I[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+       9: astore        5
+      11: aload         5
+      13: ifnull        19
+      16: aload         5
+      18: areturn
+      19: aload_0
+      20: invokevirtual #632                // Method java/lang/Class.getInterfaces:()[Ljava/lang/Class;
+      23: astore        6
+      25: aload         6
+      27: ifnull        70
+      30: iconst_0
+      31: istore        7
+      33: iload         7
+      35: aload         6
+      37: arraylength
+      38: if_icmpge     70
+      41: aload         6
+      43: iload         7
+      45: aaload
+      46: aload_1
+      47: aload_2
+      48: iload_3
+      49: aload         4
+      51: invokestatic  #700                // Method b:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;I[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      54: astore        5
+      56: aload         5
+      58: ifnull        64
+      61: aload         5
+      63: areturn
+      64: iinc          7, 1
+      67: goto          33
+      70: aconst_null
+      71: areturn
+
+  private static java.lang.reflect.Method d(long, long);
+    Code:
+       0: lload_0
+       1: lload_2
+       2: invokestatic  #593                // Method a:(JJ)I
+       5: istore        4
+       7: getstatic     #431                // Field b:[Ljava/lang/Object;
+      10: iload         4
+      12: aaload
+      13: astore        5
+      15: aload         5
+      17: instanceof    #320                // class java/lang/String
+      20: ifeq          494
+      23: getstatic     #433                // Field c:[Ljava/lang/String;
+      26: iload         4
+      28: aaload
+      29: astore        6
+      31: aload         6
+      33: bipush        8
+      35: invokevirtual #641                // Method java/lang/String.indexOf:(I)I
+      38: istore        7
+      40: aload         6
+      42: iconst_0
+      43: iload         7
+      45: invokevirtual #645                // Method java/lang/String.substring:(II)Ljava/lang/String;
+      48: bipush        36
+      50: invokestatic  #651                // Method java/lang/Long.parseLong:(Ljava/lang/String;I)J
+      53: lconst_0
+      54: invokestatic  #653                // Method b:(JJ)Ljava/lang/Class;
+      57: astore        8
+      59: iinc          7, 1
+      62: aload         6
+      64: bipush        8
+      66: iload         7
+      68: invokevirtual #656                // Method java/lang/String.indexOf:(II)I
+      71: istore        9
+      73: aload         6
+      75: iload         7
+      77: iload         9
+      79: invokevirtual #645                // Method java/lang/String.substring:(II)Ljava/lang/String;
+      82: astore        10
+      84: iconst_m1
+      85: istore        11
+      87: iload         9
+      89: istore        12
+      91: iinc          11, 1
+      94: aload         6
+      96: bipush        8
+      98: iinc          12, 1
+     101: iload         12
+     103: invokevirtual #656                // Method java/lang/String.indexOf:(II)I
+     106: dup
+     107: istore        12
+     109: iconst_m1
+     110: if_icmpgt     91
+     113: iload         11
+     115: iconst_1
+     116: isub
+     117: dup
+     118: istore        13
+     120: anewarray     #595                // class java/lang/Class
+     123: astore        14
+     125: aconst_null
+     126: astore        15
+     128: iload         9
+     130: iconst_1
+     131: iadd
+     132: istore        12
+     134: iconst_0
+     135: istore        16
+     137: iload         16
+     139: iload         11
+     141: if_icmpge     201
+     144: aload         6
+     146: bipush        8
+     148: iload         12
+     150: invokevirtual #656                // Method java/lang/String.indexOf:(II)I
+     153: istore        17
+     155: aload         6
+     157: iload         12
+     159: iload         17
+     161: invokevirtual #645                // Method java/lang/String.substring:(II)Ljava/lang/String;
+     164: bipush        36
+     166: invokestatic  #651                // Method java/lang/Long.parseLong:(Ljava/lang/String;I)J
+     169: lconst_0
+     170: invokestatic  #653                // Method b:(JJ)Ljava/lang/Class;
+     173: astore        15
+     175: iload         16
+     177: iload         13
+     179: if_icmpge     189
+     182: aload         14
+     184: iload         16
+     186: aload         15
+     188: aastore
+     189: iload         17
+     191: iconst_1
+     192: iadd
+     193: istore        12
+     195: iinc          16, 1
+     198: goto          137
+     201: aload         8
+     203: astore        16
+     205: aload         16
+     207: aload         10
+     209: aload         15
+     211: iload         13
+     213: aload         14
+     215: invokestatic  #698                // Method a:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;I[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+     218: astore        17
+     220: aload         17
+     222: ifnull        236
+     225: getstatic     #431                // Field b:[Ljava/lang/Object;
+     228: iload         4
+     230: aload         17
+     232: aastore
+     233: aload         17
+     235: areturn
+     236: aload         16
+     238: invokevirtual #660                // Method java/lang/Class.getName:()Ljava/lang/String;
+     241: ldc_w         #662                // String java.lang.Object
+     244: invokevirtual #623                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     247: ifne          270
+     250: aload         16
+     252: invokevirtual #665                // Method java/lang/Class.getSuperclass:()Ljava/lang/Class;
+     255: dup
+     256: astore        16
+     258: ifnonnull     205
+     261: ldc2_w        #666                // long 319006033045624l
+     264: lconst_0
+     265: invokestatic  #653                // Method b:(JJ)Ljava/lang/Class;
+     268: astore        16
+     270: aload         8
+     272: astore        16
+     274: aload         16
+     276: invokevirtual #632                // Method java/lang/Class.getInterfaces:()[Ljava/lang/Class;
+     279: dup
+     280: astore        17
+     282: ifnull        336
+     285: iconst_0
+     286: istore        18
+     288: iload         18
+     290: aload         17
+     292: arraylength
+     293: if_icmpge     336
+     296: aload         17
+     298: iload         18
+     300: aaload
+     301: aload         10
+     303: aload         15
+     305: iload         13
+     307: aload         14
+     309: invokestatic  #700                // Method b:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;I[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+     312: astore        19
+     314: aload         19
+     316: ifnull        330
+     319: getstatic     #431                // Field b:[Ljava/lang/Object;
+     322: iload         4
+     324: aload         19
+     326: aastore
+     327: aload         19
+     329: areturn
+     330: iinc          18, 1
+     333: goto          288
+     336: aload         16
+     338: invokevirtual #660                // Method java/lang/Class.getName:()Ljava/lang/String;
+     341: ldc_w         #662                // String java.lang.Object
+     344: invokevirtual #623                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     347: ifne          373
+     350: aload         16
+     352: invokevirtual #665                // Method java/lang/Class.getSuperclass:()Ljava/lang/Class;
+     355: dup
+     356: astore        16
+     358: ifnonnull     274
+     361: ldc2_w        #666                // long 319006033045624l
+     364: lconst_0
+     365: invokestatic  #653                // Method b:(JJ)Ljava/lang/Class;
+     368: astore        16
+     370: goto          274
+     373: new           #669                // class java/lang/StringBuffer
+     376: dup
+     377: invokespecial #670                // Method java/lang/StringBuffer."<init>":()V
+     380: astore        18
+     382: aload         18
+     384: ldc_w         #704                // String NoSuchMethodException in
+     387: invokevirtual #676                // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+     390: aload         8
+     392: invokevirtual #660                // Method java/lang/Class.getName:()Ljava/lang/String;
+     395: invokevirtual #676                // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+     398: bipush        32
+     400: invokevirtual #679                // Method java/lang/StringBuffer.append:(C)Ljava/lang/StringBuffer;
+     403: aload         15
+     405: invokevirtual #660                // Method java/lang/Class.getName:()Ljava/lang/String;
+     408: invokevirtual #676                // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+     411: bipush        32
+     413: invokevirtual #679                // Method java/lang/StringBuffer.append:(C)Ljava/lang/StringBuffer;
+     416: aload         10
+     418: invokevirtual #676                // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+     421: bipush        40
+     423: invokevirtual #679                // Method java/lang/StringBuffer.append:(C)Ljava/lang/StringBuffer;
+     426: pop
+     427: iconst_0
+     428: istore        19
+     430: iload         19
+     432: iload         13
+     434: if_icmpge     473
+     437: aload         18
+     439: aload         14
+     441: iload         19
+     443: aaload
+     444: invokevirtual #660                // Method java/lang/Class.getName:()Ljava/lang/String;
+     447: invokevirtual #676                // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+     450: pop
+     451: iinc          19, 1
+     454: iload         19
+     456: iload         13
+     458: if_icmpge     430
+     461: aload         18
+     463: ldc_w         #706                // String ,
+     466: invokevirtual #676                // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+     469: pop
+     470: goto          430
+     473: aload         18
+     475: bipush        41
+     477: invokevirtual #679                // Method java/lang/StringBuffer.append:(C)Ljava/lang/StringBuffer;
+     480: pop
+     481: new           #601                // class java/lang/RuntimeException
+     484: dup
+     485: aload         18
+     487: invokevirtual #680                // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+     490: invokespecial #608                // Method java/lang/RuntimeException."<init>":(Ljava/lang/String;)V
+     493: athrow
+     494: aload         5
+     496: checkcast     #689                // class java/lang/reflect/Method
+     499: areturn
+
+  private static java.lang.invoke.MethodHandle a(java.lang.invoke.MethodHandles$Lookup, java.lang.invoke.MutableCallSite, java.lang.String, java.lang.invoke.MethodType, long, long);
+    Code:
+       0: aload_2
+       1: iconst_0
+       2: invokevirtual #334                // Method java/lang/String.charAt:(I)C
+       5: istore        8
+       7: aconst_null
+       8: astore        9
+      10: aconst_null
+      11: astore        10
+      13: aconst_null
+      14: astore        11
+      16: iload         8
+      18: bipush        102
+      20: if_icmpeq     46
+      23: iload         8
+      25: bipush        116
+      27: if_icmpeq     46
+      30: iload         8
+      32: sipush        199
+      35: if_icmpeq     46
+      38: iload         8
+      40: sipush        210
+      43: if_icmpne     158
+      46: lload         4
+      48: lload         6
+      50: invokestatic  #713                // Method c:(JJ)Ljava/lang/reflect/Field;
+      53: astore        10
+      55: aload         10
+      57: invokevirtual #716                // Method java/lang/reflect/Field.getDeclaringClass:()Ljava/lang/Class;
+      60: astore        12
+      62: aload         10
+      64: invokevirtual #620                // Method java/lang/reflect/Field.getName:()Ljava/lang/String;
+      67: astore        13
+      69: aload         10
+      71: invokevirtual #626                // Method java/lang/reflect/Field.getType:()Ljava/lang/Class;
+      74: astore        14
+      76: iload         8
+      78: bipush        102
+      80: if_icmpne     98
+      83: aload_0
+      84: aload         12
+      86: aload         13
+      88: aload         14
+      90: invokevirtual #720                // Method java/lang/invoke/MethodHandles$Lookup.findGetter:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/invoke/MethodHandle;
+      93: astore        9
+      95: goto          255
+      98: iload         8
+     100: bipush        116
+     102: if_icmpne     120
+     105: aload_0
+     106: aload         12
+     108: aload         13
+     110: aload         14
+     112: invokevirtual #723                // Method java/lang/invoke/MethodHandles$Lookup.findSetter:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/invoke/MethodHandle;
+     115: astore        9
+     117: goto          255
+     120: iload         8
+     122: sipush        199
+     125: if_icmpne     143
+     128: aload_0
+     129: aload         12
+     131: aload         13
+     133: aload         14
+     135: invokevirtual #726                // Method java/lang/invoke/MethodHandles$Lookup.findStaticGetter:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/invoke/MethodHandle;
+     138: astore        9
+     140: goto          255
+     143: aload_0
+     144: aload         12
+     146: aload         13
+     148: aload         14
+     150: invokevirtual #729                // Method java/lang/invoke/MethodHandles$Lookup.findStaticSetter:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/invoke/MethodHandle;
+     153: astore        9
+     155: goto          255
+     158: lload         4
+     160: lload         6
+     162: invokestatic  #731                // Method d:(JJ)Ljava/lang/reflect/Method;
+     165: astore        11
+     167: aload         11
+     169: invokevirtual #732                // Method java/lang/reflect/Method.getDeclaringClass:()Ljava/lang/Class;
+     172: astore        12
+     174: aload         11
+     176: invokevirtual #690                // Method java/lang/reflect/Method.getName:()Ljava/lang/String;
+     179: astore        13
+     181: aload         11
+     183: invokevirtual #693                // Method java/lang/reflect/Method.getReturnType:()Ljava/lang/Class;
+     186: aload         11
+     188: invokevirtual #696                // Method java/lang/reflect/Method.getParameterTypes:()[Ljava/lang/Class;
+     191: invokestatic  #736                // Method java/lang/invoke/MethodType.methodType:(Ljava/lang/Class;[Ljava/lang/Class;)Ljava/lang/invoke/MethodType;
+     194: astore        14
+     196: iload         8
+     198: sipush        195
+     201: if_icmpne     219
+     204: aload_0
+     205: aload         12
+     207: aload         13
+     209: aload         14
+     211: invokestatic  #742                // Method org/rusherhack/local/LocalAccess.findVirtual:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/MethodHandle;
+     214: astore        9
+     216: goto          255
+     219: iload         8
+     221: bipush        36
+     223: if_icmpne     241
+     226: aload_0
+     227: aload         12
+     229: aload         13
+     231: aload         14
+     233: invokestatic  #745                // Method org/rusherhack/local/LocalAccess.findStatic:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/MethodHandle;
+     236: astore        9
+     238: goto          255
+     241: aload_0
+     242: aload         12
+     244: aload         13
+     246: aload         14
+     248: aload         12
+     250: invokestatic  #749                // Method org/rusherhack/local/LocalAccess.findSpecial:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/Class;)Ljava/lang/invoke/MethodHandle;
+     253: astore        9
+     255: aload         9
+     257: aload_3
+     258: invokevirtual #756                // Method java/lang/invoke/MethodType.parameterCount:()I
+     261: iconst_2
+     262: isub
+     263: iconst_2
+     264: anewarray     #595                // class java/lang/Class
+     267: dup
+     268: iconst_0
+     269: getstatic     #757                // Field java/lang/Long.TYPE:Ljava/lang/Class;
+     272: aastore
+     273: dup
+     274: iconst_1
+     275: getstatic     #757                // Field java/lang/Long.TYPE:Ljava/lang/Class;
+     278: aastore
+     279: invokestatic  #761                // Method java/lang/invoke/MethodHandles.dropArguments:(Ljava/lang/invoke/MethodHandle;I[Ljava/lang/Class;)Ljava/lang/invoke/MethodHandle;
+     282: areturn
+     283: astore        12
+     285: new           #763                // class java/lang/StringBuilder
+     288: dup
+     289: invokespecial #764                // Method java/lang/StringBuilder."<init>":()V
+     292: astore        13
+     294: aload         13
+     296: aload         12
+     298: invokevirtual #767                // Method java/lang/Object.getClass:()Ljava/lang/Class;
+     301: invokevirtual #660                // Method java/lang/Class.getName:()Ljava/lang/String;
+     304: invokevirtual #770                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     307: ldc_w         #772                // String  :
+     310: invokevirtual #770                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     313: aload         10
+     315: ifnull        326
+     318: aload         10
+     320: invokevirtual #773                // Method java/lang/reflect/Field.toString:()Ljava/lang/String;
+     323: goto          342
+     326: aload         11
+     328: ifnull        339
+     331: aload         11
+     333: invokevirtual #774                // Method java/lang/reflect/Method.toString:()Ljava/lang/String;
+     336: goto          342
+     339: ldc_w         #776                // String  null
+     342: invokevirtual #770                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     345: ldc_w         #772                // String  :
+     348: invokevirtual #770                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     351: aload         12
+     353: invokevirtual #605                // Method java/lang/Exception.toString:()Ljava/lang/String;
+     356: invokevirtual #770                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     359: pop
+     360: new           #601                // class java/lang/RuntimeException
+     363: dup
+     364: aload         13
+     366: invokevirtual #777                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     369: invokespecial #608                // Method java/lang/RuntimeException."<init>":(Ljava/lang/String;)V
+     372: athrow
+    Exception table:
+       from    to  target type
+          16   282   283   Class java/lang/Exception
+
+  private static java.lang.Object a(java.lang.invoke.MethodHandles$Lookup, java.lang.invoke.MutableCallSite, java.lang.String, java.lang.invoke.MethodType, java.lang.Object[]);
+    Code:
+       0: aload         4
+       2: arraylength
+       3: iconst_2
+       4: isub
+       5: istore        5
+       7: aload         4
+       9: iload         5
+      11: aaload
+      12: checkcast     #647                // class java/lang/Long
+      15: invokevirtual #782                // Method java/lang/Long.longValue:()J
+      18: lstore        6
+      20: aload         4
+      22: iinc          5, 1
+      25: iload         5
+      27: aaload
+      28: checkcast     #647                // class java/lang/Long
+      31: invokevirtual #782                // Method java/lang/Long.longValue:()J
+      34: lstore        9
+      36: aload_0
+      37: aload_1
+      38: aload_2
+      39: aload_3
+      40: lload         6
+      42: lload         9
+      44: invokestatic  #784                // Method a:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/invoke/MutableCallSite;Ljava/lang/String;Ljava/lang/invoke/MethodType;JJ)Ljava/lang/invoke/MethodHandle;
+      47: astore        8
+      49: aload_1
+      50: aload         8
+      52: aload_3
+      53: invokestatic  #788                // Method java/lang/invoke/MethodHandles.explicitCastArguments:(Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/MethodHandle;
+      56: invokevirtual #792                // Method java/lang/invoke/MutableCallSite.setTarget:(Ljava/lang/invoke/MethodHandle;)V
+      59: aload         8
+      61: ldc_w         #793                // class "[Ljava/lang/Object;"
+      64: aload         4
+      66: arraylength
+      67: invokevirtual #797                // Method java/lang/invoke/MethodHandle.asSpreader:(Ljava/lang/Class;I)Ljava/lang/invoke/MethodHandle;
+      70: aload         4
+      72: invokevirtual #801                // Method java/lang/invoke/MethodHandle.invoke:([Ljava/lang/Object;)Ljava/lang/Object;
+      75: areturn
+
+  private static java.lang.invoke.CallSite a(java.lang.invoke.MethodHandles$Lookup, java.lang.String, java.lang.invoke.MethodType);
+    Code:
+       0: new           #709                // class java/lang/invoke/MutableCallSite
+       3: dup
+       4: aload_2
+       5: invokespecial #804                // Method java/lang/invoke/MutableCallSite."<init>":(Ljava/lang/invoke/MethodType;)V
+       8: astore_3
+       9: aload_3
+      10: ldc_w         #807                // MethodHandle REF_invokeStatic org/rusherhack/client/impl/render/C_1DE792.a:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/invoke/MutableCallSite;Ljava/lang/String;Ljava/lang/invoke/MethodType;[Ljava/lang/Object;)Ljava/lang/Object;
+      13: ldc_w         #793                // class "[Ljava/lang/Object;"
+      16: aload_2
+      17: invokevirtual #756                // Method java/lang/invoke/MethodType.parameterCount:()I
+      20: invokevirtual #810                // Method java/lang/invoke/MethodHandle.asCollector:(Ljava/lang/Class;I)Ljava/lang/invoke/MethodHandle;
+      23: iconst_0
+      24: iconst_4
+      25: anewarray     #4                  // class java/lang/Object
+      28: dup
+      29: iconst_0
+      30: aload_0
+      31: aastore
+      32: dup
+      33: iconst_1
+      34: aload_3
+      35: aastore
+      36: dup
+      37: iconst_2
+      38: aload_1
+      39: aastore
+      40: dup
+      41: iconst_3
+      42: aload_2
+      43: aastore
+      44: invokestatic  #814                // Method java/lang/invoke/MethodHandles.insertArguments:(Ljava/lang/invoke/MethodHandle;I[Ljava/lang/Object;)Ljava/lang/invoke/MethodHandle;
+      47: aload_2
+      48: invokestatic  #788                // Method java/lang/invoke/MethodHandles.explicitCastArguments:(Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/MethodHandle;
+      51: invokevirtual #792                // Method java/lang/invoke/MutableCallSite.setTarget:(Ljava/lang/invoke/MethodHandle;)V
+      54: goto          108
+      57: astore        4
+      59: new           #601                // class java/lang/RuntimeException
+      62: dup
+      63: new           #763                // class java/lang/StringBuilder
+      66: dup
+      67: invokespecial #764                // Method java/lang/StringBuilder."<init>":()V
+      70: ldc_w         #815                // String org/rusherhack/client/impl/render/C_1DE792
+      73: invokevirtual #770                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      76: ldc_w         #772                // String  :
+      79: invokevirtual #770                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      82: aload_1
+      83: invokevirtual #770                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      86: ldc_w         #772                // String  :
+      89: invokevirtual #770                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      92: aload_2
+      93: invokevirtual #816                // Method java/lang/invoke/MethodType.toString:()Ljava/lang/String;
+      96: invokevirtual #770                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      99: invokevirtual #777                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     102: aload         4
+     104: invokespecial #819                // Method java/lang/RuntimeException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+     107: athrow
+     108: aload_3
+     109: areturn
+    Exception table:
+       from    to  target type
+           9    54    57   Class java/lang/Exception
+}
