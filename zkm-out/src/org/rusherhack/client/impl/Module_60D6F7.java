@@ -15,7 +15,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.player.RemotePlayer;
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.world.entity.Entity.class_5529;
+import net.minecraft.world.entity.Entity.RemovalReason;
 import org.rusherhack.client.api.Globals;
 import org.rusherhack.client.api.events.client.EventQuit;
 import org.rusherhack.client.api.events.client.EventUpdate;

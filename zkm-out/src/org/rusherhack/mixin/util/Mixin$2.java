@@ -1,6 +1,6 @@
 package org.rusherhack.mixin.util;
 
-import net.minecraft.client.gui.Font.class_6415;
+import net.minecraft.client.gui.Font.DisplayMode;
 
 // $VF: synthetic class
 public final class Mixin$2 {

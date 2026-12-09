@@ -16,7 +16,7 @@ import net.minecraft.client.multiplayer.ClientPacketListener;
 import net.minecraft.client.multiplayer.MultiPlayerGameMode;
 import net.minecraft.client.multiplayer.prediction.BlockStatePredictionHandler;
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.network.protocol.game.ServerboundPlayerActionPacket.class_2847;
+import net.minecraft.network.protocol.game.ServerboundPlayerActionPacket.Action;
 import org.rusherhack.client.api.Globals;
 import org.rusherhack.client.api.accessors.client.IMixinMinecraft;
 import org.rusherhack.client.api.accessors.client.IMixinMultiPlayerGameMode;

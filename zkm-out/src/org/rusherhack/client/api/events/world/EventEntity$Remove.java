@@ -1,7 +1,7 @@
 package org.rusherhack.client.api.events.world;
 
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.Entity.class_5529;
+import net.minecraft.world.entity.Entity.RemovalReason;
 import org.rusherhack.core.event.stage.Stage;
 
 public final class EventEntity$Remove extends EventEntity {

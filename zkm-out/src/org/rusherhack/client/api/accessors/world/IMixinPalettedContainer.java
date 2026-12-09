@@ -1,7 +1,7 @@
 package org.rusherhack.client.api.accessors.world;
 
 import net.minecraft.world.level.chunk.PalettedContainer;
-import net.minecraft.world.level.chunk.PalettedContainer.class_6561;
+import net.minecraft.world.level.chunk.PalettedContainer.Data;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.gen.Accessor;
 

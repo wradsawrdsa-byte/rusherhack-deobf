@@ -8,7 +8,7 @@ import net.minecraft.client.renderer.state.CameraRenderState;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderDispatcher;
-import net.minecraft.client.renderer.feature.ModelFeatureRenderer.class_11792;
+import net.minecraft.client.renderer.feature.ModelFeatureRenderer.CrumblingOverlay;
 import org.jetbrains.annotations.Nullable;
 import org.rusherhack.client.api.events.render.EventRenderBlockEntity;
 import org.rusherhack.mixin.MixinHelper;

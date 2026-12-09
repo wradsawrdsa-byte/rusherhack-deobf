@@ -39,10 +39,10 @@ import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.item.enchantment.ConditionalEffect;
 import net.minecraft.world.item.enchantment.EnchantmentEffectComponents;
 import net.minecraft.world.item.enchantment.effects.EnchantmentValueEffect;
-import net.minecraft.core.Holder.class_6883;
-import net.minecraft.core.HolderLookup.class_7226;
-import net.minecraft.core.HolderLookup.class_7874;
-import net.minecraft.world.level.storage.loot.LootParams.class_8568;
+import net.minecraft.core.Holder.Reference;
+import net.minecraft.core.HolderLookup.RegistryLookup;
+import net.minecraft.core.HolderLookup.Provider;
+import net.minecraft.world.level.storage.loot.LootParams.Builder;
 import org.rusherhack.client.api.Globals;
 import org.rusherhack.client.api.utils.PlayerUtils;
 

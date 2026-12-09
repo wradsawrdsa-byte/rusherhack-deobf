@@ -1,7 +1,7 @@
 package org.rusherhack.client.impl;
 
 import net.minecraft.world.InteractionHand;
-import net.minecraft.network.protocol.game.ServerboundPlayerCommandPacket.class_2849;
+import net.minecraft.network.protocol.game.ServerboundPlayerCommandPacket.Action;
 
 // $VF: synthetic class
 public final class Rusherhack$157 {

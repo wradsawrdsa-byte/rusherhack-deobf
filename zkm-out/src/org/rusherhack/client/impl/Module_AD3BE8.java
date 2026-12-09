@@ -65,7 +65,7 @@ extends ToggleableModule {
     /*
      * Exception decompiling
      */
-    private static /* synthetic */ BlockPos lambda$getCollidingPositions$4(SortedSet var0, BlockPos.class_2339 var1, VoxelShape var2) {
+    private static /* synthetic */ BlockPos lambda$getCollidingPositions$4(SortedSet var0, BlockPos.MutableBlockPos var1, VoxelShape var2) {
         /*
          * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
          * 
@@ -447,7 +447,7 @@ extends ToggleableModule {
     }
 
     private static /* synthetic */ BlockPos lambda$wrap$1(SortedSet sortedSet, Object object, Object object2) {
-        return Module_AD3BE8.lambda$getCollidingPositions$4(sortedSet, (BlockPos.class_2339)object, (VoxelShape)object2);
+        return Module_AD3BE8.lambda$getCollidingPositions$4(sortedSet, (BlockPos.MutableBlockPos)object, (VoxelShape)object2);
     }
 }
 

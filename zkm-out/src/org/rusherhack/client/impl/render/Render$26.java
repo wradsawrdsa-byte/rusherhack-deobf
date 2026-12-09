@@ -5,7 +5,7 @@ import net.minecraft.client.gui.GlyphSource;
 import net.minecraft.network.chat.FontDescription;
 import net.minecraft.client.gui.font.glyphs.EffectGlyph;
 import net.minecraft.client.gui.font.FontSet;
-import net.minecraft.client.gui.Font.class_11602;
+import net.minecraft.client.gui.Font.Provider;
 
 public final class Render$26 implements class_11602 {
    private final FontSet field_0398;

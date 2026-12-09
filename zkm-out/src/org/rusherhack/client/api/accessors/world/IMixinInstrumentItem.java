@@ -5,7 +5,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.core.Holder;
 import net.minecraft.world.item.InstrumentItem;
 import net.minecraft.world.item.Instrument;
-import net.minecraft.core.HolderLookup.class_7874;
+import net.minecraft.core.HolderLookup.Provider;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.gen.Invoker;
 

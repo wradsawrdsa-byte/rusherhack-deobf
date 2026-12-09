@@ -24,7 +24,7 @@ import net.minecraft.network.protocol.game.ServerboundInteractPacket;
 import net.minecraft.util.Mth;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.world.level.ServerExplosion;
-import net.minecraft.world.entity.Entity.class_5529;
+import net.minecraft.world.entity.Entity.RemovalReason;
 import org.rusherhack.client.api.Globals;
 import org.rusherhack.client.api.accessors.packet.IMixinServerboundInteractPacket;
 import org.rusherhack.client.api.events.client.EventQuit;

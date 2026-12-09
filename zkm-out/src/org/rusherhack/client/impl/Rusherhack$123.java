@@ -15,7 +15,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.core.DefaultedRegistry;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.core.Holder.class_6883;
+import net.minecraft.core.Holder.Reference;
 import org.rusherhack.client.api.feature.module.Module;
 import org.rusherhack.core.command.argument.StringCapture;
 import org.rusherhack.core.logging.ILog;

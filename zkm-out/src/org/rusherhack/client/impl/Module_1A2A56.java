@@ -77,7 +77,7 @@ import net.minecraft.core.component.DataComponentMap;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.component.TypedDataComponent;
-import net.minecraft.world.phys.HitResult.class_240;
+import net.minecraft.world.phys.HitResult.Type;
 import org.joml.Matrix3x2fStack;
 import org.joml.Vector2ic;
 import org.rusherhack.client.DataOutputImpl;

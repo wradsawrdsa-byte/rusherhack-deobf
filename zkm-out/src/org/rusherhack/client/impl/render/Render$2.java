@@ -3,7 +3,7 @@ package org.rusherhack.client.impl.render;
 import com.mojang.blaze3d.buffers.Std140Builder;
 import java.lang.runtime.ObjectMethods;
 import java.nio.ByteBuffer;
-import net.minecraft.client.renderer.DynamicUniformStorage.class_11281;
+import net.minecraft.client.renderer.DynamicUniformStorage.DynamicUniform;
 
 public final class Render$2 implements class_11281 {
    private final float member_0546;

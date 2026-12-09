@@ -214,11 +214,11 @@ extends ToggleableModule {
         object5 = object5;
         Object object6 = object2;
         Object object7 = object4;
-        Button.class_4241 class_42412 = arg_0 -> Module_C1821F.lambda$wrap$0((Module_C1821F)object7, (MerchantScreen)object6, arg_0);
-        Button.class_7840 class_78403 = Button.builder((Component)((Component)Component.literal((String)CommandException.$("SOfUFHs^w"))), (Button.class_4241)class_42412);
-        class_78403 = Button.class_7840.size((int)88, (int)15);
+        Button.OnPress class_42412 = arg_0 -> Module_C1821F.lambda$wrap$0((Module_C1821F)object7, (MerchantScreen)object6, arg_0);
+        Button.Builder class_78403 = Button.builder((Component)((Component)Component.literal((String)CommandException.$("SOfUFHs^w"))), (Button.OnPress)class_42412);
+        class_78403 = Button.Builder.size((int)88, (int)15);
         reference v8 = var5_5 + 5;
-        ((Module_C1821F)Button.class_7840.pos((int)var6_6, (int)((IMixinAbstractContainerScreen)object2 + IMixinAbstractContainerScreen.getImageHeight()))).Rusherhack$123 = class_41852 = Button.class_7840.build();
+        ((Module_C1821F)Button.Builder.pos((int)var6_6, (int)((IMixinAbstractContainerScreen)object2 + IMixinAbstractContainerScreen.getImageHeight()))).Rusherhack$123 = class_41852 = Button.Builder.build();
         int n4 = 2 & 5;
         ((Module_C1821F)object).Rusherhack$123.active = n4;
         IMixinScreen iMixinScreen = (IMixinScreen)object2;

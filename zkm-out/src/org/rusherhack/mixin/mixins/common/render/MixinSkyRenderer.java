@@ -4,7 +4,7 @@ import net.minecraft.client.renderer.state.SkyRenderState;
 import net.minecraft.client.Camera;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.SkyRenderer;
-import net.minecraft.world.level.dimension.DimensionType.class_12326;
+import net.minecraft.world.level.dimension.DimensionType.Skybox;
 import org.rusherhack.mixin.MixinHelper;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

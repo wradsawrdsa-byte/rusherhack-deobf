@@ -5,7 +5,7 @@ import java.util.UUID;
 import net.minecraft.client.multiplayer.ClientPacketListener;
 import net.minecraft.client.multiplayer.PlayerInfo;
 import net.minecraft.network.chat.LastSeenMessagesTracker;
-import net.minecraft.network.chat.SignedMessageChain.class_7612;
+import net.minecraft.network.chat.SignedMessageChain.Encoder;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.gen.Accessor;
 

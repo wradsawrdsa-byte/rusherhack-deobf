@@ -23,7 +23,7 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.world.phys.HitResult.class_240;
+import net.minecraft.world.phys.HitResult.Type;
 import org.rusherhack.client.api.Globals;
 import org.rusherhack.client.api.config.Configuration;
 import org.rusherhack.client.api.config.JsonConfiguration;

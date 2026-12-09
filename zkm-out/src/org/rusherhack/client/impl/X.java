@@ -62,7 +62,7 @@ extends Module {
     private final DynamicUniformStorage<Rusherhack$99> field_0240;
     private final BooleanSetting Module_5F6448;
     private static final File Rusherhack$65;
-    private VertexFormat.class_5595 ListHudElementImpl4;
+    private VertexFormat.IndexType ListHudElementImpl4;
     private boolean Rusherhack$61;
     private final BooleanSetting RusherhackImpl8;
     private GpuBuffer Rusherhack$64;
@@ -128,8 +128,8 @@ extends Module {
         RenderPipeline.Builder builder2 = RenderPipeline.Builder.withCull((3 ^ 3) != 0);
         String string = StringCapture.$("=*!+*=;6?*`?.<<;'= :('");
         RenderPipeline.Builder builder3 = RenderPipeline.Builder.withVertexShader((Identifier)Identifier.fromNamespaceAndPath((String)"rusherhack", (String)string));
-        VertexFormat.class_5596 class_55962 = VertexFormat.class_5596.QUADS;
-        RenderPipeline.Builder builder4 = RenderPipeline.Builder.withVertexFormat((VertexFormat)DefaultVertexFormat.POSITION, (VertexFormat.class_5596)class_55962);
+        VertexFormat.Mode class_55962 = VertexFormat.Mode.QUADS;
+        RenderPipeline.Builder builder4 = RenderPipeline.Builder.withVertexFormat((VertexFormat)DefaultVertexFormat.POSITION, (VertexFormat.Mode)class_55962);
         UniformType class_107892 = UniformType.UNIFORM_BUFFER;
         RenderPipeline.Builder builder5 = RenderPipeline.Builder.withUniform((String)Rusherhack$73.Module_2F0796("\n6.9\n2)\"9.1(%*$"), (UniformType)class_107892);
         Module_812EEF = RenderPipeline.Builder.buildSnippet();

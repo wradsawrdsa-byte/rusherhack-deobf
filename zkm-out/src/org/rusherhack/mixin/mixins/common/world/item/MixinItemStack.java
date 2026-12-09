@@ -5,7 +5,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.network.chat.Component;
-import net.minecraft.world.item.Item.class_9635;
+import net.minecraft.world.item.Item.TooltipContext;
 import org.jetbrains.annotations.Nullable;
 import org.rusherhack.mixin.MixinHelper;
 import org.spongepowered.asm.mixin.Mixin;

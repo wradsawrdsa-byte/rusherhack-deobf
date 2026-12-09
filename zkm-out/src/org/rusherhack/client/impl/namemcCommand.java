@@ -3,7 +3,7 @@ package org.rusherhack.client.impl;
 import java.util.HashMap;
 import java.util.Map;
 import net.minecraft.util.Util;
-import net.minecraft.util.Util.class_158;
+import net.minecraft.util.Util.OS;
 import org.rusherhack.client.api.feature.command.Command;
 import org.rusherhack.client.api.feature.command.arg.PlayerReference;
 import org.rusherhack.client.api.render.DrawMode;

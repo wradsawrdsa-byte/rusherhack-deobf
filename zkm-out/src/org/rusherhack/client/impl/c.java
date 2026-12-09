@@ -1,6 +1,6 @@
 package org.rusherhack.client.impl;
 
-import net.minecraft.network.protocol.game.ServerboundPlayerActionPacket.class_2847;
+import net.minecraft.network.protocol.game.ServerboundPlayerActionPacket.Action;
 import org.rusherhack.core.event.stage.Stage;
 
 // $VF: synthetic class

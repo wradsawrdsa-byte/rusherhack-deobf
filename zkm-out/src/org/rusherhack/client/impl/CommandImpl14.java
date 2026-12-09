@@ -9,7 +9,7 @@ import java.util.Optional;
 import java.util.Set;
 import net.minecraft.IdentifierException;
 import net.minecraft.util.Util;
-import net.minecraft.util.Util.class_158;
+import net.minecraft.util.Util.OS;
 import org.rusherhack.client.api.Globals;
 import org.rusherhack.client.api.feature.command.Command;
 import org.rusherhack.client.api.utils.objects.PlayerMessage;

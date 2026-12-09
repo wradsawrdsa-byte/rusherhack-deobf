@@ -3,7 +3,7 @@ package org.rusherhack.mixin.util;
 import net.minecraft.client.gui.font.glyphs.BakedGlyph;
 import net.minecraft.network.chat.Style;
 import com.mojang.blaze3d.font.GlyphInfo;
-import net.minecraft.client.gui.font.TextRenderable.class_12238;
+import net.minecraft.client.gui.font.TextRenderable.Styled;
 
 public final class ControlCharacterGlyph implements BakedGlyph {
    private final GlyphInfo member_0169;

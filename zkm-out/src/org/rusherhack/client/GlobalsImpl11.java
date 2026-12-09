@@ -94,9 +94,9 @@ implements Globals {
         Object object2 = object;
         CollisionContext class_37262 = IMixinClipContext.getCollisionContext();
         Object object3 = object;
-        ClipContext.class_242 BlockListReport = IMixinClipContext.getFluid();
+        ClipContext.Fluid BlockListReport = IMixinClipContext.getFluid();
         Object object4 = object;
-        return member_0446.Rusherhack$53((Vec3)IMixinClipContext.getBlock(), (Vec3)object4, (ClipContext.class_3960)BlockListReport, (ClipContext.class_242)object3, class_37262);
+        return member_0446.Rusherhack$53((Vec3)IMixinClipContext.getBlock(), (Vec3)object4, (ClipContext.Block)BlockListReport, (ClipContext.Fluid)object3, class_37262);
     }
 
     public static BlockHitResult Module_C30314(ClipContext object, Predicate<BlockPos> predicate) {
@@ -122,7 +122,7 @@ implements Globals {
     /*
      * Exception decompiling
      */
-    public static BlockHitResult member_03CC(Vec3 var0, Vec3 var1, BlockPos var2, BlockState var3, ClipContext.class_3960 var4, ClipContext.class_242 var5, CollisionContext var6) {
+    public static BlockHitResult member_03CC(Vec3 var0, Vec3 var1, BlockPos var2, BlockState var3, ClipContext.Block var4, ClipContext.Fluid var5, CollisionContext var6) {
         /*
          * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
          * 
@@ -283,13 +283,13 @@ implements Globals {
         throw new IllegalStateException("Decompilation failed");
     }
 
-    public static BlockHitResult C_0271(Vec3 VanillaChestLoot, Vec3 PlayerWallHeadBlock, ClipContext.class_3960 class_39602, ClipContext.class_242 BlockListReport, Entity class_12972) {
+    public static BlockHitResult C_0271(Vec3 VanillaChestLoot, Vec3 PlayerWallHeadBlock, ClipContext.Block class_39602, ClipContext.Fluid BlockListReport, Entity class_12972) {
         Vec3 VanillaEntityLoot = VanillaChestLoot;
         VanillaChestLoot = class_12972;
         class_12972 = VanillaEntityLoot;
         CollisionContext class_37262 = CollisionContext.a((Entity)((Entity)VanillaChestLoot));
-        ClipContext.class_242 NetherPortalBlock = BlockListReport;
-        ClipContext.class_3960 class_39603 = class_39602;
+        ClipContext.Fluid NetherPortalBlock = BlockListReport;
+        ClipContext.Block class_39603 = class_39602;
         Vec3 PlayerHeadBlock = PlayerWallHeadBlock;
         return member_0446.Rusherhack$53((Vec3)class_12972, PlayerHeadBlock, class_39603, NetherPortalBlock, class_37262);
     }
@@ -297,7 +297,7 @@ implements Globals {
     /*
      * Exception decompiling
      */
-    public static BlockHitResult Rusherhack$53(Vec3 var0, Vec3 var1, ClipContext.class_3960 var2, ClipContext.class_242 var3, CollisionContext var4) {
+    public static BlockHitResult Rusherhack$53(Vec3 var0, Vec3 var1, ClipContext.Block var2, ClipContext.Fluid var3, CollisionContext var4) {
         /*
          * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
          * 
@@ -341,9 +341,9 @@ implements Globals {
     public static boolean Render$21(Vec3 VanillaChestLoot) {
         ClipContext class_39592;
         ClipContext class_39593 = class_39592;
-        Globals.mc.player(LocalPlayer.bV(), VanillaChestLoot, ClipContext.class_3960.OUTLINE, ClipContext.class_242.NONE, (Entity)Globals.mc.player);
+        Globals.mc.player(LocalPlayer.bV(), VanillaChestLoot, ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, (Entity)Globals.mc.player);
         BlockHitResult class_39652 = member_0446.C_03B6(class_39592);
-        if (BlockHitResult.getType() != HitResult.class_240.MISS) {
+        if (BlockHitResult.getType() != HitResult.Type.MISS) {
             return (2 ^ 3) != 0;
         }
         return false;

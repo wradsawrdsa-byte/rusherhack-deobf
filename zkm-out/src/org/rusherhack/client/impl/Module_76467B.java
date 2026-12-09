@@ -15,7 +15,7 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.client.multiplayer.ClientPacketListener;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.network.protocol.game.ServerboundMovePlayerPacket.class_2829;
+import net.minecraft.network.protocol.game.ServerboundMovePlayerPacket.Pos;
 import org.rusherhack.client.B;
 import org.rusherhack.client.api.Globals;
 import org.rusherhack.client.api.accessors.packet.IMixinServerboundInteractPacket;

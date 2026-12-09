@@ -5,7 +5,7 @@ import net.minecraft.client.multiplayer.PlayerInfo;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.gen.Invoker;
 
-@Mixin(class_640.class)
+@Mixin(PlayerInfo.class)
 public interface IMixinPlayerInfo {
    @Invoker("setGameMode")
    void invokeSetGameMode(GameType var1);

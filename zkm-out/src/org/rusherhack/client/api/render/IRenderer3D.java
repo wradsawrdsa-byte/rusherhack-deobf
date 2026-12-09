@@ -127,7 +127,7 @@ public interface IRenderer3D {
         IRenderer3D.drawLine(VanillaChestLoot.x, VanillaChestLoot.y, VanillaChestLoot.z, ((Vec3)iRenderer3D2).x, ((Vec3)iRenderer3D2).y, ((Vec3)iRenderer3D2).z, n);
     }
 
-    public void begin(PoseStack var1, MultiBufferSource.class_4598 var2, CameraRenderState var3);
+    public void begin(PoseStack var1, MultiBufferSource.BufferSource var2, CameraRenderState var3);
 
     default public void drawBox(double d2, double d3, double d4, double d5, double d6, double d7, DrawMode object) {
         IRenderer3D iRenderer3D = object2;
@@ -191,14 +191,14 @@ public interface IRenderer3D {
         IRenderer3D.drawBox((double)iRenderer3D2, AABB.getXsize(), (double)iRenderer3D2, AABB.getYsize(), (double)iRenderer3D2, AABB.getZsize(), bl, bl2, n, n2);
     }
 
-    default public void begin(PoseStack class_45872, MultiBufferSource.class_4598 object) {
+    default public void begin(PoseStack class_45872, MultiBufferSource.BufferSource object) {
         IRenderer3D iRenderer3D = iRenderer3D2;
         IRenderer3D iRenderer3D2 = object;
         Object object2 = object = iRenderer3D;
         PoseStack class_45873 = class_45872;
         CameraRenderState class_120752 = GameRenderer.getLevelRenderState().cameraRenderState;
         GameRenderer class_7572 = Globals.mc.gameRenderer;
-        IRenderer3D.begin((PoseStack)iRenderer3D2, (MultiBufferSource.class_4598)class_7572, class_120752);
+        IRenderer3D.begin((PoseStack)iRenderer3D2, (MultiBufferSource.BufferSource)class_7572, class_120752);
     }
 
     default public void drawBox(Entity class_12972, float f, DrawMode object) {
@@ -277,7 +277,7 @@ public interface IRenderer3D {
         Object object2 = object = iRenderer3D;
         IRenderer3D iRenderer3D3 = iRenderer3D2;
         Minecraft class_3102 = Globals.mc;
-        MultiBufferSource.class_4598 class_45982 = RenderBuffers.bufferSource();
+        MultiBufferSource.BufferSource class_45982 = RenderBuffers.bufferSource();
         IRenderer3D.begin((PoseStack)Minecraft.renderBuffers(), class_45982);
     }
 

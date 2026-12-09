@@ -1,6 +1,6 @@
 package org.rusherhack.client;
 
-import net.minecraft.world.phys.HitResult.class_240;
+import net.minecraft.world.phys.HitResult.Type;
 
 // $VF: synthetic class
 public final class Rusherhack$105 {

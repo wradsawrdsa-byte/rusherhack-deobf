@@ -6,7 +6,7 @@ import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.fog.FogData;
 import net.minecraft.client.renderer.fog.FogRenderer;
 import net.minecraft.client.DeltaTracker;
-import net.minecraft.client.renderer.fog.FogRenderer.class_4596;
+import net.minecraft.client.renderer.fog.FogRenderer.FogMode;
 import org.joml.Vector4f;
 import org.rusherhack.client.impl.events.game.render.EventRenderFog;
 import org.rusherhack.mixin.MixinHelper;

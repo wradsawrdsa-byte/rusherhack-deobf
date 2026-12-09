@@ -9,7 +9,7 @@ import net.minecraft.IdentifierException;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 import net.minecraft.network.chat.MutableComponent;
-import net.minecraft.network.chat.ClickEvent.class_10608;
+import net.minecraft.network.chat.ClickEvent.OpenUrl;
 import org.rusherhack.client.api.feature.command.Command;
 import org.rusherhack.client.api.ui.ElementBase;
 import org.rusherhack.client.api.utils.ItemUtils;

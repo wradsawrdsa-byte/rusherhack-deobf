@@ -7,7 +7,7 @@ import net.minecraft.core.Direction;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.game.ServerboundPlayerActionPacket;
 import net.minecraft.network.protocol.game.ServerboundUseItemOnPacket;
-import net.minecraft.network.protocol.game.ServerboundPlayerActionPacket.class_2847;
+import net.minecraft.network.protocol.game.ServerboundPlayerActionPacket.Action;
 import org.rusherhack.client.api.accessors.packet.IMixinServerboundUseItemOnPacket;
 import org.rusherhack.client.api.events.network.EventPacket;
 import org.rusherhack.client.api.events.network.EventPacket$Send;

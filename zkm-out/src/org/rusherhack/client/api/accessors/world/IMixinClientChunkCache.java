@@ -1,7 +1,7 @@
 package org.rusherhack.client.api.accessors.world;
 
 import net.minecraft.client.multiplayer.ClientChunkCache;
-import net.minecraft.client.multiplayer.ClientChunkCache.class_3681;
+import net.minecraft.client.multiplayer.ClientChunkCache.Storage;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.gen.Accessor;
 

@@ -9,7 +9,7 @@ import java.util.Optional;
 import net.minecraft.world.item.Item;
 import net.minecraft.resources.Identifier;
 import net.minecraft.core.DefaultedRegistry;
-import net.minecraft.core.Holder.class_6883;
+import net.minecraft.core.Holder.Reference;
 import org.rusherhack.client.api.feature.command.arg.BlockReference;
 import org.rusherhack.core.serialize.JsonSerializable;
 import org.rusherhack.core.setting.Setting;

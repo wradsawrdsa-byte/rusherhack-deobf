@@ -10,7 +10,7 @@ import net.minecraft.IdentifierException;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 import net.minecraft.network.chat.MutableComponent;
-import net.minecraft.network.chat.HoverEvent.class_10613;
+import net.minecraft.network.chat.HoverEvent.ShowText;
 import org.rusherhack.client.api.feature.command.arg.PlayerReference;
 import org.rusherhack.core.command.AbstractCommand;
 import org.rusherhack.core.command.annotations.CommandExecutor;

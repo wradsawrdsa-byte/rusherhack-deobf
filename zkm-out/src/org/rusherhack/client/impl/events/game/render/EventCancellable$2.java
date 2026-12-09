@@ -1,7 +1,7 @@
 package org.rusherhack.client.impl.events.game.render;
 
 import net.minecraft.client.gui.GuiGraphics;
-import net.minecraft.client.GuiMessage.class_7590;
+import net.minecraft.client.GuiMessage.Line;
 import org.rusherhack.core.event.type.EventCancellable;
 
 public final class EventCancellable$2 extends EventCancellable {

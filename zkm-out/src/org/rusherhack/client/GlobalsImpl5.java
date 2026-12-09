@@ -36,7 +36,7 @@ import net.minecraft.util.BitStorage;
 import net.minecraft.util.ZeroBitStorage;
 import net.minecraft.world.level.chunk.SingleValuePalette;
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.world.level.chunk.PalettedContainer.class_6561;
+import net.minecraft.world.level.chunk.PalettedContainer.Data;
 import org.rusherhack.client.api.Globals;
 import org.rusherhack.client.api.accessors.packet.IMixinClientboundSectionBlocksUpdatePacket;
 import org.rusherhack.client.api.accessors.world.IMixinPalettedContainer;

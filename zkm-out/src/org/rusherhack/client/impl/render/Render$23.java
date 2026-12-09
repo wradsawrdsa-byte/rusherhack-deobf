@@ -11,8 +11,8 @@ import net.minecraft.client.renderer.rendertype.RenderType;
 import net.minecraft.resources.Identifier;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import net.minecraft.client.renderer.OutlineBufferSource;
-import net.minecraft.client.renderer.rendertype.RenderSetup.class_12338;
-import net.minecraft.client.renderer.MultiBufferSource.class_4598;
+import net.minecraft.client.renderer.rendertype.RenderSetup.TextureBinding;
+import net.minecraft.client.renderer.MultiBufferSource.BufferSource;
 
 public final class Render$23 extends OutlineBufferSource {
    private final HashMap<RenderType, RenderType> member_0145;

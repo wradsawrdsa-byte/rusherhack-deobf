@@ -12,7 +12,7 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 import net.minecraft.network.chat.MutableComponent;
-import net.minecraft.network.chat.ClickEvent.class_10609;
+import net.minecraft.network.chat.ClickEvent.RunCommand;
 import org.rusherhack.client.api.utils.objects.PlayerInput;
 import org.rusherhack.client.api.utils.objects.PlayerMessage;
 import org.rusherhack.core.command.CommandData;

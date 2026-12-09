@@ -9,7 +9,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.block.model.BakedQuad;
 import net.minecraft.world.item.ItemDisplayContext;
-import net.minecraft.client.renderer.item.ItemStackRenderState.class_10445;
+import net.minecraft.client.renderer.item.ItemStackRenderState.FoilType;
 import org.rusherhack.mixin.MixinHelper;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

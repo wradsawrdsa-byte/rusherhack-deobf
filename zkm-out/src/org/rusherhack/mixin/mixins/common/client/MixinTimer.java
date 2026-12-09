@@ -1,14 +1,14 @@
 package org.rusherhack.mixin.mixins.common.client;
 
-import net.minecraft.client.DeltaTracker.class_9781;
 import org.rusherhack.mixin.MixinHelper;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
+import net.minecraft.client.DeltaTracker.Timer;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-@Mixin(class_9781.class)
+@Mixin(Timer.class)
 public class MixinTimer {
    @Shadow
    private float deltaTicks;

@@ -434,8 +434,8 @@ Globals {
         Vec3 LootTableProvider = Vec3.e((Vec3)Vec3.scale((double)Vec3.distanceTo((Vec3)Vec3.atCenterOf((Vec3i)((Vec3i)class_23382)))));
         BlockPos class_23383 = class_23382;
         CollisionContext class_37262 = CollisionContext.a((Entity)((Entity)Globals.mc.player));
-        ClipContext.class_242 BlockListReport = ClipContext.class_242.NONE;
-        ClipContext.class_3960 class_39602 = ClipContext.class_3960.OUTLINE;
+        ClipContext.Fluid BlockListReport = ClipContext.Fluid.NONE;
+        ClipContext.Block class_39602 = ClipContext.Block.OUTLINE;
         BlockPos class_23384 = class_23383;
         ClientLevel NarrationElementOutput = Globals.mc.level;
         BlockState class_26802 = ClientLevel.getBlockState((BlockPos)class_23383);

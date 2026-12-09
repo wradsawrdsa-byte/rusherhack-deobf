@@ -12,7 +12,7 @@ import com.mojang.blaze3d.textures.FilterMode;
 import com.mojang.blaze3d.textures.GpuTexture;
 import com.mojang.blaze3d.textures.GpuTextureView;
 import com.mojang.blaze3d.vertex.VertexFormat;
-import com.mojang.blaze3d.vertex.VertexFormat.class_5595;
+import com.mojang.blaze3d.vertex.VertexFormat.IndexType;
 import java.io.File;
 import java.io.IOException;
 import java.nio.ByteBuffer;

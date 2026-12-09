@@ -20,7 +20,7 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.client.Camera;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.GameRenderer;
-import net.minecraft.world.phys.HitResult.class_240;
+import net.minecraft.world.phys.HitResult.Type;
 import org.rusherhack.client.api.Globals;
 import org.rusherhack.client.api.accessors.render.IMixinGameRenderer;
 import org.rusherhack.client.api.events.client.EventUpdate;

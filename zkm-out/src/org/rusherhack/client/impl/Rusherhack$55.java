@@ -1,7 +1,7 @@
 package org.rusherhack.client.impl;
 
 import net.minecraft.resources.Identifier;
-import net.minecraft.core.ClientAsset.class_12081;
+import net.minecraft.core.ClientAsset.Texture;
 
 public final class Rusherhack$55 implements class_12081 {
    public Rusherhack$55(method_00C1 var1, Identifier var2) {

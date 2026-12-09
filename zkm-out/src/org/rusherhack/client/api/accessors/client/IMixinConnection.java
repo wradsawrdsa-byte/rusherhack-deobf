@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.gen.Accessor;
 import org.spongepowered.asm.mixin.gen.Invoker;
 
-@Mixin(class_2535.class)
+@Mixin(Connection.class)
 public interface IMixinConnection {
    @Accessor("channel")
    Channel getChannel();

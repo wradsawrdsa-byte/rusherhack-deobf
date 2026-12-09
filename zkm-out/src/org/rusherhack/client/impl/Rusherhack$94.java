@@ -11,7 +11,7 @@ import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.inventory.BookViewScreen;
 import net.minecraft.network.chat.FormattedText;
-import net.minecraft.client.gui.screens.inventory.BookViewScreen.class_3931;
+import net.minecraft.client.gui.screens.inventory.BookViewScreen.BookAccess;
 import org.joml.Matrix3x2fStack;
 import org.rusherhack.core.setting.Setting;
 

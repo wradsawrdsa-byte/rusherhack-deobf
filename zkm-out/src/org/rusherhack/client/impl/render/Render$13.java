@@ -1,6 +1,6 @@
 package org.rusherhack.client.impl.render;
 
-import net.minecraft.util.Util.class_158;
+import net.minecraft.util.Util.OS;
 
 // $VF: synthetic class
 public final class Render$13 {

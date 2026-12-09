@@ -5,7 +5,7 @@ import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import net.minecraft.client.renderer.EndFlashState;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.client.multiplayer.ClientLevel;
-import net.minecraft.world.entity.Entity.class_5529;
+import net.minecraft.world.entity.Entity.RemovalReason;
 import org.rusherhack.mixin.MixinHelper;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

@@ -1,7 +1,7 @@
 package org.rusherhack.client.api.accessors.gui;
 
 import net.minecraft.client.gui.screens.inventory.MerchantScreen;
-import net.minecraft.client.gui.screens.inventory.MerchantScreen.class_493;
+import net.minecraft.client.gui.screens.inventory.MerchantScreen.TradeOfferButton;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.gen.Accessor;
 

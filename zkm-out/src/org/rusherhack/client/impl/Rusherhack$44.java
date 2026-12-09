@@ -35,7 +35,7 @@ import net.minecraft.client.renderer.OutlineBufferSource;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.GameRenderer;
 import net.minecraft.world.item.ItemDisplayContext;
-import net.minecraft.client.renderer.MultiBufferSource.class_4598;
+import net.minecraft.client.renderer.MultiBufferSource.BufferSource;
 import org.rusherhack.client.api.Globals;
 import org.rusherhack.client.api.render.IRenderer3D;
 import org.rusherhack.core.utils.ColorUtils;

@@ -1,7 +1,7 @@
 package org.rusherhack.client.api.accessors.client;
 
 import net.minecraft.client.KeyMapping;
-import com.mojang.blaze3d.platform.InputConstants.class_306;
+import com.mojang.blaze3d.platform.InputConstants.Key;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.gen.Accessor;
 import org.spongepowered.asm.mixin.gen.Invoker;

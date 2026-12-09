@@ -38,7 +38,7 @@ import org.joml.Matrix4f;
 import org.rusherhack.mixin.util.field_03BC;
 
 public final class MixinImpl
-implements TextRenderable.class_12238 {
+implements TextRenderable.Styled {
     private final float oeaCommand;
     private final Style Module_406737;
     private static final RenderType member_0446;
@@ -108,12 +108,12 @@ implements TextRenderable.class_12238 {
         return this.member_0416;
     }
 
-    public RenderType renderType(Font.class_6415 object) {
+    public RenderType renderType(Font.DisplayMode object) {
         MixinImpl local_021F0032 = local_021F0033;
         MixinImpl local_021F0033 = object;
         object = local_021F0032;
         int[] nArray = field_03BC.X;
-        switch (local_021F0033[Font.class_6415.ordinal()]) {
+        switch (local_021F0033[Font.DisplayMode.ordinal()]) {
             default: {
                 throw new MatchException(null, null);
             }

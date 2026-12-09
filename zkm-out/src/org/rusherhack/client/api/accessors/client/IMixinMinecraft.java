@@ -8,7 +8,7 @@ import net.minecraft.client.main.GameConfig;
 import net.minecraft.client.gui.screens.social.PlayerSocialManager;
 import net.minecraft.client.multiplayer.chat.report.ReportingContext;
 import net.minecraft.client.multiplayer.ProfileKeyPairManager;
-import net.minecraft.client.DeltaTracker.class_9781;
+import net.minecraft.client.DeltaTracker.Timer;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Mutable;
 import org.spongepowered.asm.mixin.gen.Accessor;

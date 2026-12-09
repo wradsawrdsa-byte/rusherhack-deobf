@@ -26,7 +26,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.util.Mth;
 import net.minecraft.world.level.entity.LevelEntityGetter;
 import net.minecraft.client.multiplayer.ClientLevel;
-import net.minecraft.core.BlockPos.class_2339;
+import net.minecraft.core.BlockPos.MutableBlockPos;
 import org.rusherhack.client.api.Globals;
 import org.rusherhack.client.api.accessors.world.IMixinClientChunkCache;
 import org.rusherhack.client.api.accessors.world.IMixinLevel;

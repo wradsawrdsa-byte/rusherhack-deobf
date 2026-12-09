@@ -1,6 +1,6 @@
 package org.rusherhack.client.impl;
 
-import net.minecraft.world.entity.getHeadRotSpeed.attributes.AttributeModifier.class_1323;
+import net.minecraft.world.entity.getHeadRotSpeed.attributes.AttributeModifier.Operation;
 
 // $VF: synthetic class
 public final class Rusherhack$161 {

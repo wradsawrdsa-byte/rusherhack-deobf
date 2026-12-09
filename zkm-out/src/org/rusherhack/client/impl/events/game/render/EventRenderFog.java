@@ -1,6 +1,6 @@
 package org.rusherhack.client.impl.events.game.render;
 
-import net.minecraft.client.renderer.fog.FogRenderer.class_4596;
+import net.minecraft.client.renderer.fog.FogRenderer.FogMode;
 import org.rusherhack.core.event.type.Event;
 
 public final class EventRenderFog extends Event {

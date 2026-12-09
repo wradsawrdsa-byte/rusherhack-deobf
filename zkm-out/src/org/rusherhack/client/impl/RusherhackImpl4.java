@@ -19,7 +19,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.network.protocol.game.GamePacketTypes;
 import net.minecraft.network.protocol.PacketType;
 import net.minecraft.network.protocol.common.CommonPacketTypes;
-import net.minecraft.core.Holder.class_6883;
+import net.minecraft.core.Holder.Reference;
 import org.rusherhack.core.setting.Setting;
 
 public final class RusherhackImpl4 {

@@ -9,7 +9,7 @@ import java.util.stream.Stream;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.core.HolderLookup.class_7226;
+import net.minecraft.core.HolderLookup.RegistryLookup;
 import org.rusherhack.client.api.feature.command.arg.EnchantReference;
 import org.rusherhack.client.api.ui.window.context.ContextAction;
 import org.rusherhack.core.command.CommandData$ArgumentData;

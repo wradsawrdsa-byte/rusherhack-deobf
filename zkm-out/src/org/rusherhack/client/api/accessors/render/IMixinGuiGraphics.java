@@ -2,7 +2,7 @@ package org.rusherhack.client.api.accessors.render;
 
 import net.minecraft.client.gui.render.state.GuiRenderState;
 import net.minecraft.client.gui.GuiGraphics;
-import net.minecraft.client.gui.GuiGraphics.class_8214;
+import net.minecraft.client.gui.GuiGraphics.ScissorStack;
 import org.joml.Matrix3x2fStack;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Mutable;

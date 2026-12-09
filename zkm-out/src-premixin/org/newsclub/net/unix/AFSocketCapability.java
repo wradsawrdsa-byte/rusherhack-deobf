@@ -1,0 +1,49 @@
+package org.newsclub.net.unix;
+
+public enum AFSocketCapability {
+   CAPABILITY_PEER_CREDENTIALS(0),
+   CAPABILITY_ANCILLARY_MESSAGES(1),
+   CAPABILITY_FILE_DESCRIPTORS(2),
+   CAPABILITY_ABSTRACT_NAMESPACE(3),
+   CAPABILITY_UNIX_DATAGRAMS(4),
+   CAPABILITY_NATIVE_SOCKETPAIR(5),
+   CAPABILITY_FD_AS_REDIRECT(6),
+   CAPABILITY_TIPC(7),
+   CAPABILITY_UNIX_DOMAIN(8),
+   CAPABILITY_VSOCK(9),
+   CAPABILITY_VSOCK_DGRAM(10),
+   CAPABILITY_ZERO_LENGTH_SEND(11),
+   CAPABILITY_UNSAFE(12),
+   CAPABILITY_LARGE_PORTS(13),
+   CAPABILITY_DARWIN(14);
+
+   private final int bitmask;
+
+   AFSocketCapability(int bit) {
+      this.bitmask = 1 << bit;
+   }
+
+   public int getBitmask() {
+      return this.bitmask;
+   }
+
+   private static AFSocketCapability[] $values() {
+      return new AFSocketCapability[]{
+         CAPABILITY_PEER_CREDENTIALS,
+         CAPABILITY_ANCILLARY_MESSAGES,
+         CAPABILITY_FILE_DESCRIPTORS,
+         CAPABILITY_ABSTRACT_NAMESPACE,
+         CAPABILITY_UNIX_DATAGRAMS,
+         CAPABILITY_NATIVE_SOCKETPAIR,
+         CAPABILITY_FD_AS_REDIRECT,
+         CAPABILITY_TIPC,
+         CAPABILITY_UNIX_DOMAIN,
+         CAPABILITY_VSOCK,
+         CAPABILITY_VSOCK_DGRAM,
+         CAPABILITY_ZERO_LENGTH_SEND,
+         CAPABILITY_UNSAFE,
+         CAPABILITY_LARGE_PORTS,
+         CAPABILITY_DARWIN
+      };
+   }
+}

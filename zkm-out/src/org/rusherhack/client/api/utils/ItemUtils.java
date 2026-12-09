@@ -24,7 +24,7 @@ import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.item.component.ItemContainerContents;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.item.component.Tool;
-import net.minecraft.world.item.component.ItemAttributeModifiers.class_9287;
+import net.minecraft.world.item.component.ItemAttributeModifiers.Entry;
 
 public final class ItemUtils {
    private static String member_00FD;
